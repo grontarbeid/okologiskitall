@@ -26,7 +26,7 @@ Et forslag i FIL (ett objekt eller en liste med objekter) har feltene til biblio
   raad         agentens råd: «Legg inn», «Legg inn hvis …» eller «Bør ikke inn fordi …»
 «lagt_inn» settes til dagens dato. Forslag med feil eller som finnes fra før, legges ikke inn.
 Når et forslag flyttes inn i biblioteket, blir «lagt_til» dagens dato og «kontrollert» datoen lenken
-ble åpnet (lagt_inn).
+ble åpnet (lagt_inn). Forslag der «raad» begynner med «Ikke åpnet», får tomt «kontrollert».
 """
 import argparse, csv, datetime, io, json, os, re, sys, tempfile
 
@@ -128,7 +128,7 @@ def som_rad(p, lagt_til=None, kontrollert=None):
             'underkategori': str(p.get('underkategori', '')).strip(), 'tema': ';'.join(tema),
             'spraak': str(p.get('spraak', '')).strip() or 'no', 'tilgang': str(p.get('tilgang', '')).strip() or 'ukjent',
             'url': str(p.get('url', '')).strip(), 'lagt_til': lagt_til or I_DAG,
-            'kontrollert': kontrollert or str(p.get('lagt_inn', '')).strip() or I_DAG}
+            'kontrollert': kontrollert if kontrollert is not None else (str(p.get('lagt_inn', '')).strip() or I_DAG)}
 
 
 def feil_i(p):
@@ -299,7 +299,9 @@ def cmd_legg_inn(a):
         if feil or andre:
             sys.exit(f'Forslag {i + 1} ble ikke lagt inn: ' + '; '.join(feil + [f'finnes i {s}' for s, _, _ in andre])
                      + '. Ingenting er endret.')
-        rader.append(som_rad(p, lagt_til=I_DAG, kontrollert=p.get('lagt_inn') or I_DAG))
+        # «kontrollert» er datoen lenken ble åpnet. Forslag merket «Ikke åpnet» får tomt felt.
+        ikke_aapnet = str(p.get('raad', '')).strip().lower().startswith('ikke åpnet')
+        rader.append(som_rad(p, lagt_til=I_DAG, kontrollert='' if ikke_aapnet else (p.get('lagt_inn') or I_DAG)))
     with open(BIBLIOTEK, 'rb') as f:
         slutt = f.read()[-2:]
     with open(BIBLIOTEK, 'a', encoding='utf-8', newline='') as f:
