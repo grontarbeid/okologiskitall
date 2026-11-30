@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyheter om økologisk landbruk – Økologisk landbruk i Norge</title>
+<meta name="description" content="Nyheter og arrangementer om økologisk landbruk i Norge, Norden, Europa og resten av verden. Kort omtale på norsk og lenke til kilden.">
+<link rel="canonical" href="https://okologiskitall.no/nyheter/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tema.css">
+<link rel="stylesheet" href="../oko.css">
+<link rel="stylesheet" href="nyheter.css">
+</head>
+<body>
+<!-- Denne siden lages av dashbord/skript/lag_nyheter.py fra malen dashbord/side/nyheter.html
+     og listen data/nyheter.json. Endre malen eller listen, ikke denne filen. -->
+<main id="dash-root" class="oko-nettside">
+<div class="oko nyh" id="nyheter">
+  <header class="oko-head">
+    <div class="oko-topp">
+      <div class="oko-merkerad">
+        <nav class="oko-hovedmeny" aria-label="Nettstedet">
+          <a href="../">Statistikk</a>
+          <a href="../publikasjoner/">Publikasjoner</a>
+          <a href="./" aria-current="page">Nyheter</a>
+        </nav>
+        <a class="oko-logo" href="../" aria-label="Økologisk i tall og tekst – til statistikken">
+          <svg class="oko-logo-merke" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false">
+        <circle class="oko-logo-bunn" cx="24" cy="24" r="24"/>
+        <g class="oko-logo-figur">
+          <rect x="9" y="29" width="7" height="9" rx="1.9"/>
+          <rect x="18.5" y="23.5" width="7" height="14.5" rx="1.9"/>
+          <rect x="28" y="19" width="7" height="19" rx="1.9"/>
+          <g class="oko-logo-spire">
+            <path class="oko-logo-stilk" d="M31.5 19.5 V13.6"/>
+            <path d="M31.6 14.6 C31.9 10.2 34.9 7.4 39 7 C38.9 11.3 36 14.4 31.6 14.6 Z"/>
+            <path d="M31.4 16.6 C31.1 13.6 28.9 11.6 26.1 11.4 C26.2 14.3 28.3 16.5 31.4 16.6 Z"/>
+          </g>
+        </g>
+      </svg>
+          <span class="oko-logo-ord"><span class="oko-logo-ord-1">økologisk</span> <span class="oko-logo-ord-2">i tall og tekst</span></span>
+        </a>
+      </div>
+      <h1 class="oko-title">Nyheter om økologisk landbruk</h1>
+    </div>
+    <p class="oko-lede">Nytt om økologisk landbruk i Norge, Norden, Europa og resten av verden, hentet fra organisasjoner, forskningsmiljøer og myndigheter. Hver sak har en kort omtale på norsk og lenke til kilden, der hele saken står. Arrangementer har sin egen kategori.</p>
+    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Sist oppdatert <time datetime="2026-11-30">30. november 2026</time>.</p>
+  </header>
+
+  <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
+       vises nyhetene og arrangementene under hverandre. -->
+  <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">18</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">7</span></button>
+  </div>
+  <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">18</span></button>
+    <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">3</span></button>
+    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">2</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">3</span></button>
+    <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">1</span></button>
+    <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
+    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">4</span></button>
+    <button type="button" data-omrade="internasjonalt" aria-pressed="false">Internasjonalt <span class="nyh-antall">4</span></button>
+  </div>
+
+  <div class="nyh-oppsett">
+    <aside class="nyh-side" id="nyh-side" aria-label="Avgrensning" hidden>
+      <div id="nyh-tema-boks">
+        <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
+        <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">18</span></button>
+          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">3</span></button>
+          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">5</span></button>
+          <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">3</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">7</span></button>
+        </div>
+      </div>
+      <div id="nyh-arr-boks" hidden>
+        <h2 class="nyh-side-tittel">Om arrangementene</h2>
+        <p class="nyh-side-tekst">Første dato står øverst. Et arrangement tas bort når det er holdt.</p>
+      </div>
+    </aside>
+
+    <div class="nyh-innhold">
+      <p class="nyh-status" id="nyh-status" aria-live="polite" hidden></p>
+
+      <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
+        <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
+        <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="danmark" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-11-29">29. november 2026</time> · Danmark · Økologisk Landsforening</p>
+            <h3 class="nyh-tittel"><a href="https://via.ritzau.dk/pressemeddelelse/15316509/finansloven-2027-bliver-historisk-for-okologien?lang=da" target="_blank" rel="noopener" lang="da">Finansloven 2027 bliver historisk for økologien<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Den danske finanslovsavtalen for 2027 gir Fonden for Økologisk Landbrug 10 millioner danske kroner ekstra i året i 2027–2030, og Det Økologiske Spisemærke får fast bevilgning. Avtalen har også penger til eksportarbeid for økologiske varer.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="internasjonalt" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-11-25">25. november 2026</time> · Internasjonalt (Sveits og Sør-Korea) · FiBL</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/info-centre/news/farming-in-a-changing-climate-combining-practices-for-resilience" target="_blank" rel="noopener" lang="en">Farming in a changing climate: Combining practices for resilience<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">FiBL og sørkoreanske landbruksmyndigheter prøver ut kombinasjoner av klimatiltak på fire demonstrasjonsgårder som drives av unge bønder. Prosjektet varer til 2028 og har ikke lagt fram resultater ennå.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="regelverk">
+            <p class="nyh-meta"><time datetime="2026-11-24">24. november 2026</time> · Sverige · KRAV</p>
+            <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/krav/pressreleases/krav-bygger-framtidens-certifiering-inleder-ai-pilot-3481555" target="_blank" rel="noopener" lang="sv">KRAV bygger framtidens certifiering – inleder AI-pilot<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">KRAV prøver ut et KI-verktøy der sertifiserte bedrifter kan spørre om regelverket og få svar tilpasset egen drift. Forsøket evalueres tidlig i 2027, og den uavhengige kontrollen endres ikke.</p>
+            <p class="nyh-merker"><span>Regelverk</span><span>Avsender: merkeordning</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-11-24">24. november 2026</time> · Europa (Ukraina) · FiBL</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/info-centre/news/fibl-supports-ukraines-organic-and-dairy-sectors-on-the-path-to-eu-integration" target="_blank" rel="noopener" lang="en">FiBL supports Ukraine&#x27;s organic and dairy sectors on the path to EU integration<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Et sveitsisk-ukrainsk program skal øke verdiskapingen i Ukrainas handel med økologiske varer og meieriprodukter mens landet nærmer seg EU.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="norge" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-11-20">20. november 2026</time> · Norge · NORSØK</p>
+            <h3 class="nyh-tittel"><a href="https://www.norsok.no/nyheter/2026/staar-hoeyt-oppe-paa-lista-inn-mot-budsjettinnspurten" target="_blank" rel="noopener">Møre og Romsdal Ap: &quot;Står høyt oppe på lista inn mot budsjettinnspurten&quot;<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Stortingsrepresentant Per Vidar Kjølmoen (Ap) besøkte Tingvoll gard og sier NORSØK står høyt på lista til Møre og Romsdal Ap foran budsjettinnspurten. Regjeringen har foreslått å kutte bevilgningen for 2027 fra 9,9 til 5,8 millioner kroner.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: forskningssenter</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="internasjonalt" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-11-20">20. november 2026</time> · Internasjonalt · IFOAM – Organics International</p>
+            <h3 class="nyh-tittel"><a href="https://www.ifoam.bio/news/beyond-label-key-takeaways-webinar" target="_blank" rel="noopener" lang="en">Beyond the label–Key takeaways from the webinar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Rundt 200 deltok på et webinar 19. november om hvordan økologisk landbruk bidrar til bærekraftige matsystemer. Blant hovedpunktene var at langtidsforsøk viser høyere karbonlagring i jord ved økologisk drift.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: paraplyorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="internasjonalt" data-tema="regelverk">
+            <p class="nyh-meta"><time datetime="2026-11-17">17. november 2026</time> · Internasjonalt (Egypt) · IFOAM – Organics International</p>
+            <h3 class="nyh-tittel"><a href="https://www.ifoam.bio/news/egypts-economy-love-standard-approved-ifoam-family" target="_blank" rel="noopener" lang="en">Egypt&#x27;s Economy of Love Standard approved into the IFOAM Family of Standards<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Den egyptiske standarden Economy of Love er tatt opp blant standardene IFOAM anerkjenner som økologiske. Standarden forvaltes av Egyptian Biodynamic Association.</p>
+            <p class="nyh-merker"><span>Regelverk</span><span>Avsender: paraplyorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="norge" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-11-16">16. november 2026</time> · Norge · NORSØK</p>
+            <h3 class="nyh-tittel"><a href="https://www.norsok.no/nyheter/2026/dyrker-du-poteter-for-salg-vi-vil-gjerne-hoere-fra-deg" target="_blank" rel="noopener">Dyrker du poteter for salg? Vi vil gjerne høre fra deg!<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">NORSØK ber potetdyrkere som selger poteter, om å dele erfaringer med fangvekster i en spørreundersøkelse. Den er en del av EU-prosjektet DisCoverCrop og har svarfrist 30. desember.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningssenter</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-11-11">11. november 2026</time> · Danmark · Økologisk Landsforening</p>
+            <h3 class="nyh-tittel"><a href="https://via.ritzau.dk/pressemeddelelse/15281845/stor-optimisme-trods-lille-fald-i-eksporten?publisherId=13559491" target="_blank" rel="noopener" lang="da">Stor optimisme trods lille fald i eksporten<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Dansk eksport av økologiske varer falt med 2 prosent i 2025, til 3,57 milliarder danske kroner. Eksporten til Tyskland, det største markedet, gikk ned, mens eksporten til Sverige økte med 18 prosent.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="internasjonalt" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-11-06">6. november 2026</time> · Internasjonalt · FiBL</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/info-centre/news/securing-organic-cocoa-how-regulation-and-market-turmoil-are-reshaping-smallholder-value-chains" target="_blank" rel="noopener" lang="en">Securing organic cocoa: how regulation and market turmoil are reshaping smallholder value chains<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Importen av økologisk kakao til Europa falt med rundt 40 prosent fram til 2024, sammenlignet med 2018–2022, og tok seg kraftig opp i 2025. En FiBL-studie knytter fallet til strengere EU-regler for import og store prissvingninger.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-11-03">3. november 2026</time> · Sverige · KRAV</p>
+            <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/krav/pressreleases/nya-siffror-ekologiskt-vaexer-snabbare-aen-dagligvaruhandeln-och-tar-marknadsandel-3475534" target="_blank" rel="noopener" lang="sv">Nya siffror: Ekologiskt växer snabbare än dagligvaruhandeln och tar marknadsandel<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Salget av økologisk mat i svensk dagligvare økte med 5,4 prosent i verdi og 9,3 prosent i volum i første halvår 2026. Markedsandelen steg fra 4,4 til 4,5 prosent, ifølge tall fra NielsenIQ.</p>
+            <p class="nyh-ogsaa">Samme sak hos <a href="https://www.mynewsdesk.com/se/organic-sweden/pressreleases/efterlaengtat-trendbrott-ekologiskt-tar-tillbaka-marknadsandelar-3475561" target="_blank" rel="noopener">Organic Sweden</a></p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: merkeordning</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-10-29">29. oktober 2026</time> · Europa · FiBL</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/info-centre/news/ten-years-of-organic-farm-knowledge-practical-resources-for-organic-farming-across-europe" target="_blank" rel="noopener" lang="en">Ten years of Organic Farm Knowledge: practical resources for organic farming across Europe<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Nettstedet Organic Farm Knowledge, som FiBL driver sammen med IFOAM Organics Europe, har i ti år samlet praktiske ressurser for økologisk landbruk i Europa.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-10-28">28. oktober 2026</time> · Europa · FiBL</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/info-centre/news/new-online-training-tool-for-organic-farming-advisers" target="_blank" rel="noopener" lang="en">New online training tool for organic farming advisers<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">FiBL har lansert ti nettbaserte læringsløp for rådgivere i økologisk landbruk, utviklet av et internasjonalt team.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="regelverk">
+            <p class="nyh-meta"><time datetime="2026-10-22">22. oktober 2026</time> · Europa (EU) · Pro Luomu</p>
+            <h3 class="nyh-tittel"><a href="https://proluomu.fi/monet-suomen-ajamat-muutokset-lapi-eun-luomuasetuksesta-alustava-sopu/" target="_blank" rel="noopener" lang="fi">Monet Suomen ajamat muutokset läpi – EU:n luomuasetuksesta alustava sopu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-oversatt">På norsk: Mange av endringene Finland har arbeidet for, gikk gjennom – foreløpig enighet om EUs økologiforordning</p>
+            <p class="nyh-omtale">Europaparlamentet og Rådet er foreløpig enige om endringer som skal forenkle EUs økologiforordning. Blant dem er lempeligere regler for rengjøringsmidler og flere unntak fra sertifisering ved salg i liten skala. Teksten må vedtas formelt før den gjelder.</p>
+            <p class="nyh-merker"><span>Regelverk</span><span>Avsender: bransjeorganisasjon i Finland</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="norge" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-10-20">20. oktober 2026</time> · Norge · NORSØK</p>
+            <h3 class="nyh-tittel"><a href="https://www.norsok.no/nyheter/2026/avlingene-paa-tingvoll-er-ikke-halvert" target="_blank" rel="noopener">Avlingene på Tingvoll er ikke “halvert”<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">NORSØK svarer på en påstand i Norsk Landbruk om at 30 år med økologisk drift har nesten halvert avlingene på Tingvoll gard. Ifølge NORSØK er nedgangen 27 prosent når årene 1992–95 sammenlignes med 2016–21.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningssenter</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-10-20">20. oktober 2026</time> · Sverige · SLU Epok (Ekofakta)</p>
+            <h3 class="nyh-tittel"><a href="https://ekofakta.se/nyheter/2026-10-20/missvisande-resultat-i-studie-som-jaemfoer-miljoepaaverkan-mellan-ekologiska-och-konventionella-livsmedel" target="_blank" rel="noopener" lang="sv">Missvisande resultat i studie som jämför miljöpåverkan mellan ekologiska och konventionella livsmedel<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Forsker Rasmus Einarsson ved SLU mener en studie av matinnkjøpene i Östersund kommune gir inntrykk av større forskjeller mellom økologisk og konvensjonell mat enn resultatene viser. Han peker på at datagrunnlaget mangler for flere matvarer og miljøvirkninger.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: universitet</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="finland" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-10-01">1. oktober 2026</time> · Finland · Pro Luomu</p>
+            <h3 class="nyh-tittel"><a href="https://proluomu.fi/kokemaki-tuplavoittaja-luomun-kaytossa-yksityisista-eniten-luomua-lisasi-yli-puolen-miljoonan-kavijan-tampere-talo/" target="_blank" rel="noopener" lang="fi">Kokemäki tuplavoittaja luomun käytössä, yksityisistä eniten luomua lisäsi yli puolen miljoonan kävijän Tampere-talo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-oversatt">På norsk: Kokemäki vant dobbelt i bruk av økologisk; blant de private økte Tampere-talo, med over en halv million besøkende, mest</p>
+            <p class="nyh-omtale">Byen Kokemäki vant to klasser i den finske konkurransen om økologisk mat i storkjøkken. Blant private aktører vant kongresshuset Tampere-talo.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: bransjeorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="island" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-09-21">21. september 2026</time> · Island · Atvinnuvegaráðuneytið</p>
+            <h3 class="nyh-tittel"><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/modir-jord-hlaut-vidurkenningu-fyrir-lifraena-framleidslu" target="_blank" rel="noopener" lang="is">Móðir jörð hlaut viðurkenningu fyrir lífræna framleiðslu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-oversatt">På norsk: Móðir jörð fikk anerkjennelse for økologisk produksjon</p>
+            <p class="nyh-omtale">Eygló Björk Ólafsdóttir og Eymundur Magnússon, som driver Móðir jörð i Vallanes, fikk næringsministerens anerkjennelse for fremragende økologisk produksjon. Den ble delt ut på den islandske økodagen 19. september.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: departement</span></p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="nyh-panel" id="nyh-panel-arrangementer" role="tabpanel" aria-labelledby="nyh-panel-arrangementer-tittel">
+        <h2 class="nyh-panel-tittel" id="nyh-panel-arrangementer-tittel">Arrangementer</h2>
+        <ol class="nyh-liste" id="nyh-liste-arrangementer">
+          <li class="nyh-post nyh-arr" data-omrade="norge" data-til="2026-12-03">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2026-12-03">Torsdag 3. desember 2026, kl. 10–15</time><span>Kvithammar i Stjørdal</span></p>
+            <p class="nyh-meta">Arrangør: NORSØK og Norsk Landbruksrådgiving · Norge</p>
+            <h3 class="nyh-tittel"><a href="https://www.norsok.no/nyheter/2026/samling-for-oekoboender-i-troendelag-slik-kan-du-selge-mer-lokalt" target="_blank" rel="noopener">Meld deg på samling for økobønder i Trøndelag: Slik kan du selge mer lokalt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Samling for økobønder i Trøndelag om å selge mat lokalt: direkte, gjennom lokale kanaler og til storkjøkken.</p>
+            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: forskningssenter</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="danmark" data-til="2026-12-10">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2026-12-10">Torsdag 10. desember 2026</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Økologisk Landsforening · Danmark</p>
+            <h3 class="nyh-tittel"><a href="https://okologi.dk/arrangementer/webinar-oekologisk-graeskoed-koncept-og-markedspotentiale/" target="_blank" rel="noopener" lang="da">Webinar: Økologisk Græskød – koncept og markedspotentiale<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="danmark" data-til="2027-01-06">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-01-06">Onsdag 6. januar 2027</time><span>Ulstrup</span></p>
+            <p class="nyh-meta">Arrangør: Økologisk Landsforening · Danmark</p>
+            <h3 class="nyh-tittel"><a href="https://okologi.dk/arrangementer/til-den-oekologiske-landbruger-fag-og-plantedag/" target="_blank" rel="noopener" lang="da">Til den økologiske landbruger: Fag- og plantedag<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="danmark" data-til="2027-02-04">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-04">Torsdag 4. februar 2027</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Økologisk Landsforening · Danmark</p>
+            <h3 class="nyh-tittel"><a href="https://okologi.dk/arrangementer/webinar-oekologisk-markedsupdate-dagligvaremarkedet-2026-helaar-plus-q4/" target="_blank" rel="noopener" lang="da">Webinar: Økologisk Markedsupdate - Dagligvaremarkedet 2026 (helår + Q4)<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="europa" data-til="2027-02-19">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-16">16.–19. februar 2027</time><span>Nürnberg</span></p>
+            <p class="nyh-meta">Arrangør: NürnbergMesse · Europa (Tyskland)</p>
+            <h3 class="nyh-tittel"><a href="https://okologi.dk/arrangementer/biofach-2027/" target="_blank" rel="noopener">BIOFACH 2027<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Verdens største økologimesse. Økologisk Landsforening og Bio Aus Dänemark står bak den danske fellesstanden.</p>
+            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: interesseorganisasjon i Danmark</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="europa" data-til="2027-06-17">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-06-16">16.–17. juni 2027</time><span>Amelinghausen ved Lüneburg</span></p>
+            <p class="nyh-meta">Arrangør: FiBL · Europa (Tyskland)</p>
+            <h3 class="nyh-tittel"><a href="https://www.fibl.org/en/themes/projectdatabase/projectitem/project/3073" target="_blank" rel="noopener" lang="en">Organic Field Days 2027 (Öko-Feldtage)<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Feltdager for økologisk landbruk på gården Bauckhof Amelinghausen.</p>
+            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: forskningsinstitutt</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="internasjonalt" data-til="2027-11-25">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-11-23">23.–25. november 2027</time><span>Talisay City</span></p>
+            <p class="nyh-meta">Arrangør: IFOAM – Organics International · Internasjonalt (Filippinene)</p>
+            <h3 class="nyh-tittel"><a href="https://owc.ifoam.bio/22nd-owc-tickets/" target="_blank" rel="noopener" lang="en">The 22nd Organic World Congress and General Assembly<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Verdenskongressen er hovedarrangementet til IFOAM – Organics International og holdes sammen med generalforsamlingen.</p>
+            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: paraplyorganisasjon</span></p>
+          </li>
+        </ol>
+      </section>
+
+      <p class="nyh-tom" id="nyh-tom" hidden>Ingenting passer med disse valgene. <button type="button" class="nyh-nullstill" id="nyh-nullstill">Vis alle</button></p>
+
+      <section class="oko-card oko-prose nyh-om" id="om-nyhetene" aria-labelledby="om-nyhetene-tittel">
+        <h2 id="om-nyhetene-tittel">Om nyhetene</h2>
+        <p>Siden samler lenker til nyheter og arrangementer om økologisk landbruk. Sakene ligger hos kildene. Tittelen er kildens egen, og omtalen er skrevet av KI (Claude) for denne siden. Les hele saken hos kilden før du siterer den.</p>
+        <p>En KI-agent går gjennom en fast liste med kilder hver hverdag. Fra organisasjoner og fagmiljøer som bare arbeider med økologisk, legges sakene rett ut. Fra myndigheter og forskningsinstitusjoner med et bredere felt legges bare saker som tydelig handler om økologisk landbruk, ut. Saker fra andre kilder blir vurdert av redaktøren først.</p>
+        <p>Fra Europa og resten av verden tas bare saker om politikk og regelverk, marked og forskning som også er relevante i Norge, med.</p>
+        <p>Arrangementer står for seg, med dato og sted, og tas bort når de er holdt. Fra Norge tas alle arrangementer med. Fra resten av Norden, Europa og verden tas digitale arrangementer og større fagarrangementer med.</p>
+        <p>Mange av kildene er interesseorganisasjoner. Derfor står avsenderen på hver sak.</p>
+        <p>Kildelisten og reglene agenten følger, ligger åpent i <a href="https://github.com/grontarbeid/okologiskitall/blob/main/dashbord/NYHETSAGENT.md" target="_blank" rel="noopener">koden til nettstedet</a>.</p>
+        <p>Ser du en feil, eller savner du en kilde? Skriv til <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg" data-emne="Nyheter på okologiskitall.no">e-postadressen vises når siden er lastet</span>.</p>
+      </section>
+    </div>
+  </div>
+</div>
+<footer class="oko-bunn">
+<p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
+<p>Sakene ligger hos kildene; nyhetssiden lenker bare til dem. Omtalene er skrevet med Claude (Anthropic). Listen og koden: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
+<p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>
+</footer>
+</main>
+<script src="nyheter.js"></script>
+<!-- Besøkstelling uten informasjonskapsler: https://okologiskitall.goatcounter.com
+     Sidevisningen telles automatisk; valg av fane, område og tema, og åpnede saker, telles som hendelser «nyh-…». -->
+<script data-goatcounter="https://okologiskitall.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

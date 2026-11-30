@@ -26,7 +26,7 @@
 }
 .oko-topp .oko-title { margin: 0; }
 
-/* hovedmenyen (Statistikk | Publikasjoner) står til venstre for logoen */
+/* hovedmenyen (Statistikk | Publikasjoner | Nyheter) står til venstre for logoen */
 .oko-merkerad { display: flex; align-items: center; gap: var(--cds-gap-lg); flex: none; }
 .oko-hovedmeny { display: flex; align-items: center; gap: var(--cds-gap-md); }
 .oko-hovedmeny a {
@@ -48,10 +48,11 @@
    så tittelen ikke blir klemt (og kuttet) ved siden av dem. */
 @media (max-width: 900px) {
   .oko-topp { flex-direction: column; align-items: stretch; gap: var(--cds-gap-sm); }
-  .oko-topp .oko-merkerad { justify-content: space-between; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); }
+  /* wrap-reverse: får ikke meny og logo plass på én linje (smal mobil), står logoen øverst og menyen under */
+  .oko-topp .oko-merkerad { justify-content: space-between; flex-wrap: wrap-reverse; gap: var(--cds-gap-sm) var(--cds-gap-md); }
 }
 /* smal mobil: logoordene står over hverandre, så menyen og logoen får plass på én linje */
-@media (max-width: 520px) {
+@media (max-width: 600px) {
   .oko-merkerad .oko-logo { gap: 8px; }
   .oko-merkerad .oko-logo-merke { width: 36px; height: 36px; }
   .oko-merkerad .oko-logo-ord { font-size: 16px; line-height: 1.05; }

@@ -11,6 +11,11 @@ med lenker til norske publikasjoner om økologisk landbruk, sortert etter type o
 viser en nettverksanalyse hvordan publikasjonene henger sammen: hvem som siterer hvem, hvilke som bygger på
 de samme kildene, og hvem som skriver sammen. Analysen står i `data/publikasjonsnettverk.json`.
 
+På **[okologiskitall.no/nyheter](https://okologiskitall.no/nyheter/)** ligger nyheter og arrangementer om
+økologisk landbruk i Norge, Norden, Europa og resten av verden: kildens tittel, en kort omtale på norsk og
+lenke til kilden. Sakene står i `data/nyheter.json` og hentes av en KI-agent etter reglene i
+[`dashbord/NYHETSAGENT.md`](dashbord/NYHETSAGENT.md).
+
 Under hver figur kan du åpne «Vis tallene» og «Vis kildene». Kildene lenker til siden hos kilden der
 tallene ligger, så du kan sjekke dem selv. Tallene dashbordet bygger på, ligger i `data/`, og de ferdige
 datasettene i `dashbord/nettside/datasett/`.
@@ -35,6 +40,8 @@ datasettene i `dashbord/nettside/datasett/`.
 - **Én gang i året** (mars) legges tallene fra Landbruksdirektoratets rapport, Debio og FiBL inn for hånd.
 - **Publikasjonsbiblioteket** oppdateres for hånd: nye publikasjoner legges inn i `data/publikasjoner.csv`.
 - **Nettverksanalysen** av publikasjonene er et øyeblikksbilde fra 31. oktober 2026 og lages på nytt ved behov.
+- **Nyhetene** oppdateres på hverdager av en KI-agent (en planlagt oppgave i Claude). Saker fra en fast
+  kildeliste legges rett ut; andre saker legges i `data/nyheter_gjennomgang.json` til eieren har vurdert dem.
 
 Mer om oppdateringen, mappene og kontrollen av tallene står i [`dashbord/README.md`](dashbord/README.md).
 
@@ -42,7 +49,7 @@ Mer om oppdateringen, mappene og kontrollen av tallene står i [`dashbord/README
 
 | Mappe | Innhold |
 |---|---|
-| `data/` | Kildetallene dashbordet bygges fra (CSV), listen over publikasjonene i biblioteket (`publikasjoner.csv`) og nettverksanalysen av dem (`publikasjonsnettverk.json`) |
+| `data/` | Kildetallene dashbordet bygges fra (CSV), listen over publikasjonene i biblioteket (`publikasjoner.csv`), nettverksanalysen av dem (`publikasjonsnettverk.json`), og nyhetene (`nyheter.json`) med listen over saker som venter på vurdering (`nyheter_gjennomgang.json`) |
 | `dashbord/skript/` | Skriptene som henter tall og bygger datasettene og nettsiden (bare Python 3, ingen ekstra pakker) |
 | `dashbord/side/` | Sidekoden: HTML, CSS og JavaScript |
 | `dashbord/nettside/` | Den ferdige nettsiden som publiseres, med datasettene i `datasett/` |

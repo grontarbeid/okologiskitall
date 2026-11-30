@@ -1,0 +1,38 @@
+{
+  "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Se dashbord/NYHETSAGENT.md.",
+  "saker": [
+    {
+      "type": "nyhet", "lagt_inn": "2026-11-30", "dato": "2026-11-29", "omrade": "Norge", "kilde": "Driva", "avsender": "lokalavis", "tema": "Politikk og støtte",
+      "tittel": "– Dyr blir sjuke både kveld, helg og natt. Då må veterinærtenesta vere der",
+      "url": "https://www.driva.no/nyheter/n/r8gpA3/fekk-tre-millionar-til-norsoek",
+      "omtale": "Ifølge Møre og Romsdal SV får NORSØK tre millioner kroner gjennom budsjettavtalen for 2027.",
+      "hvorfor": "Lokalavis utenfor kildelisten. Opplysningen om NORSØK kommer fra en pressemelding fra et politisk parti, og tittelen handler om en annen sak. Artikkelen kan ligge bak betalingsmur.",
+      "raad": "Vent til NORSØK eller departementet bekrefter beløpet."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-11-30", "dato": "2026-11-29", "omrade": "Danmark", "kilde": "Landbrug & Fødevarer", "avsender": "interesseorganisasjon", "tema": "Politikk og støtte", "sprak": "da",
+      "tittel": "L&F: Bekymrende svækkelse af den grønne trepart, men positivt løft af økologi",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15319184/landf-bekymrende-svaekkelse-af-den-gronne-trepart-men-positivt-loft-af-okologi?lang=da",
+      "omtale": "",
+      "hvorfor": "Bred interesseorganisasjon utenfor kildelisten. Saken handler mest om den grønne trepartsavtalen, og økologidelen er allerede publisert fra Økologisk Landsforening.",
+      "raad": "Forkast, samme sak er allerede ute."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-11-30", "dato": "2026-11-12", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Marked",
+      "tittel": "Økning i hveteareal, nedgang i antall melkekyr i 2026",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19140995/okning-i-hveteareal-nedgang-i-antall-melkekyr-i-2026?publisherId=17848410",
+      "omtale": "Foreløpige tall fra søknadene om produksjonstilskudd viser 404 791 dekar økologisk areal i 2026, medregnet areal i andre og tredje års karens. Det er 7 100 dekar (1,8 prosent) mer enn de forrige endelige tallene. Det meste av økningen er kornareal.",
+      "hvorfor": "Kilden står på listen, men bare ett avsnitt handler om økologisk. Kilden skriver at arealet sammenlignes med endelige tall for 2026, som trolig er en skrivefeil for 2025.",
+      "raad": "Publiser, tallene er relevante for statistikksiden."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-11-30", "fra": "2027-01-19", "til": "2027-01-19", "tid": "kl. 11.30–12.45", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Lokalmatkoordinatoren i Akershus og Oslo, ved Norges Vel", "kilde": "Norges Vel", "avsender": "organisasjon",
+      "tittel": "19.01. - Økologisk: Marked og muligheter",
+      "url": "https://www.norgesvel.no/lokalmatkoordinator-arrangementer/2710-webinar-okologisk-omlegging",
+      "omtale": "Webinar for dem som vurderer å legge om hele eller deler av gården til økologisk drift. Påmeldingsfrist 18. januar.",
+      "hvorfor": "Arrangement fra en kilde utenfor listen. Funnet i et informasjonsbrev fra Statsforvalteren i Trøndelag.",
+      "raad": "Publiser under Arrangementer."
+    }
+  ]
+}

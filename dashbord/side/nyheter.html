@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyheter om økologisk landbruk – Økologisk landbruk i Norge</title>
+<meta name="description" content="Nyheter og arrangementer om økologisk landbruk i Norge, Norden, Europa og resten av verden. Kort omtale på norsk og lenke til kilden.">
+<link rel="canonical" href="https://okologiskitall.no/nyheter/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tema.css">
+<link rel="stylesheet" href="../oko.css">
+<link rel="stylesheet" href="nyheter.css">
+</head>
+<body>
+<!-- Denne siden lages av dashbord/skript/lag_nyheter.py fra malen dashbord/side/nyheter.html
+     og listen data/nyheter.json. Endre malen eller listen, ikke denne filen. -->
+<main id="dash-root" class="oko-nettside">
+<div class="oko nyh" id="nyheter">
+  <header class="oko-head">
+    <div class="oko-topp">
+      <div class="oko-merkerad">
+        <nav class="oko-hovedmeny" aria-label="Nettstedet">
+          <a href="../">Statistikk</a>
+          <a href="../publikasjoner/">Publikasjoner</a>
+          <a href="./" aria-current="page">Nyheter</a>
+        </nav>
+        <a class="oko-logo" href="../" aria-label="Økologisk i tall og tekst – til statistikken">
+          {{LOGO}}
+        </a>
+      </div>
+      <h1 class="oko-title">Nyheter om økologisk landbruk</h1>
+    </div>
+    <p class="oko-lede">Nytt om økologisk landbruk i Norge, Norden, Europa og resten av verden, hentet fra organisasjoner, forskningsmiljøer og myndigheter. Hver sak har en kort omtale på norsk og lenke til kilden, der hele saken står. Arrangementer har sin egen kategori.</p>
+    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Sist oppdatert <time datetime="{{OPPDATERT_ISO}}">{{OPPDATERT}}</time>.</p>
+  </header>
+
+  <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
+       vises nyhetene og arrangementene under hverandre. -->
+  <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">{{ANTALL_NYHETER}}</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">{{ANTALL_ARRANGEMENTER}}</span></button>
+  </div>
+  <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
+{{OMRADER}}
+  </div>
+
+  <div class="nyh-oppsett">
+    <aside class="nyh-side" id="nyh-side" aria-label="Avgrensning" hidden>
+      <div id="nyh-tema-boks">
+        <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
+        <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
+{{TEMAER}}
+        </div>
+      </div>
+      <div id="nyh-arr-boks" hidden>
+        <h2 class="nyh-side-tittel">Om arrangementene</h2>
+        <p class="nyh-side-tekst">Første dato står øverst. Et arrangement tas bort når det er holdt.</p>
+      </div>
+    </aside>
+
+    <div class="nyh-innhold">
+      <p class="nyh-status" id="nyh-status" aria-live="polite" hidden></p>
+
+      <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
+        <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
+        <ol class="nyh-liste" id="nyh-liste-nyheter">
+{{NYHETER}}
+        </ol>
+      </section>
+
+      <section class="nyh-panel" id="nyh-panel-arrangementer" role="tabpanel" aria-labelledby="nyh-panel-arrangementer-tittel">
+        <h2 class="nyh-panel-tittel" id="nyh-panel-arrangementer-tittel">Arrangementer</h2>
+        <ol class="nyh-liste" id="nyh-liste-arrangementer">
+{{ARRANGEMENTER}}
+        </ol>
+      </section>
+
+      <p class="nyh-tom" id="nyh-tom" hidden>Ingenting passer med disse valgene. <button type="button" class="nyh-nullstill" id="nyh-nullstill">Vis alle</button></p>
+
+      <section class="oko-card oko-prose nyh-om" id="om-nyhetene" aria-labelledby="om-nyhetene-tittel">
+        <h2 id="om-nyhetene-tittel">Om nyhetene</h2>
+        <p>Siden samler lenker til nyheter og arrangementer om økologisk landbruk. Sakene ligger hos kildene. Tittelen er kildens egen, og omtalen er skrevet av KI (Claude) for denne siden. Les hele saken hos kilden før du siterer den.</p>
+        <p>En KI-agent går gjennom en fast liste med kilder hver hverdag. Fra organisasjoner og fagmiljøer som bare arbeider med økologisk, legges sakene rett ut. Fra myndigheter og forskningsinstitusjoner med et bredere felt legges bare saker som tydelig handler om økologisk landbruk, ut. Saker fra andre kilder blir vurdert av redaktøren først.</p>
+        <p>Fra Europa og resten av verden tas bare saker om politikk og regelverk, marked og forskning som også er relevante i Norge, med.</p>
+        <p>Arrangementer står for seg, med dato og sted, og tas bort når de er holdt. Fra Norge tas alle arrangementer med. Fra resten av Norden, Europa og verden tas digitale arrangementer og større fagarrangementer med.</p>
+        <p>Mange av kildene er interesseorganisasjoner. Derfor står avsenderen på hver sak.</p>
+        <p>Kildelisten og reglene agenten følger, ligger åpent i <a href="https://github.com/grontarbeid/okologiskitall/blob/main/dashbord/NYHETSAGENT.md" target="_blank" rel="noopener">koden til nettstedet</a>.</p>
+        <p>Ser du en feil, eller savner du en kilde? Skriv til <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg" data-emne="Nyheter på okologiskitall.no">e-postadressen vises når siden er lastet</span>.</p>
+      </section>
+    </div>
+  </div>
+</div>
+<footer class="oko-bunn">
+<p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
+<p>Sakene ligger hos kildene; nyhetssiden lenker bare til dem. Omtalene er skrevet med Claude (Anthropic). Listen og koden: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
+<p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>
+</footer>
+</main>
+<script src="nyheter.js"></script>
+<!-- Besøkstelling uten informasjonskapsler: https://okologiskitall.goatcounter.com
+     Sidevisningen telles automatisk; valg av fane, område og tema, og åpnede saker, telles som hendelser «nyh-…». -->
+<script data-goatcounter="https://okologiskitall.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

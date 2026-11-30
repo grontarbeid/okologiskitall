@@ -3,7 +3,8 @@
 Sidekoden ligger i dashbord/side/ (index.html, oko.css, oko.js) og er den samme som i
 Claude-dashbordet. Dette skriptet pakker innholdet inn i et helt HTML-dokument og kopierer
 filene til dashbord/nettside/, sammen med dash-adapter.js, tema.css, d3 og datasettene.
-Til slutt lager det publikasjonsbiblioteket i dashbord/nettside/publikasjoner/ (se lag_bibliotek.py).
+Til slutt lager det publikasjonsbiblioteket i dashbord/nettside/publikasjoner/ (se lag_bibliotek.py)
+og nyhetssiden i dashbord/nettside/nyheter/ (se lag_nyheter.py).
 
 Kjør:  python3 dashbord/skript/lag_nettside.py
 Se resultatet lokalt:  cd dashbord/nettside && python3 -m http.server 8000   → http://localhost:8000
@@ -20,8 +21,9 @@ with open(os.path.join(SIDE, 'index.html'), encoding='utf-8') as f:
     innhold = f.read()
 innhold = re.sub(r'\s*<link rel="stylesheet" href="oko\.css">\s*', '\n', innhold)
 innhold = re.sub(r'\s*<script src="oko\.js"></script>\s*', '\n', innhold)
-# I Claude-dashbordet går «Publikasjoner» i menyen til nettsiden; på nettsiden er lenken relativ.
+# I Claude-dashbordet går «Publikasjoner» og «Nyheter» i menyen til nettsiden; på nettsiden er lenkene relative.
 innhold = innhold.replace('href="https://okologiskitall.no/publikasjoner/"', 'href="publikasjoner/"')
+innhold = innhold.replace('href="https://okologiskitall.no/nyheter/"', 'href="nyheter/"')
 
 DOKUMENT = """<!doctype html>
 <html lang="nb">
@@ -81,3 +83,5 @@ if mangler:
 runpy.run_path(os.path.join(HER, 'lag_bibliotek.py'), run_name='__main__')
 # Nettverksanalysen av publikasjonene (okologiskitall.no/publikasjoner/nettverk/) lages fra data/publikasjonsnettverk.json.
 runpy.run_path(os.path.join(HER, 'lag_nettverk_side.py'), run_name='__main__')
+# Nyhetssiden (okologiskitall.no/nyheter/) lages fra data/nyheter.json.
+runpy.run_path(os.path.join(HER, 'lag_nyheter.py'), run_name='__main__')

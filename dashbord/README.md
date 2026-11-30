@@ -18,20 +18,29 @@ Kampanjeadressen økologisk2032.no peker dit.
 
 Nettsiden har også et **publikasjonsbibliotek** på `okologiskitall.no/publikasjoner/` (mappen
 `nettside/publikasjoner/`), med lenker til norske publikasjoner om økologisk landbruk. Menyen øverst
-(«Statistikk | Publikasjoner») bytter mellom dashbordet og biblioteket. Under biblioteket ligger
-nettverksanalysen av publikasjonene, `okologiskitall.no/publikasjoner/nettverk/`. Se «Publikasjonsbiblioteket»
+(«Statistikk | Publikasjoner | Nyheter») bytter mellom dashbordet, biblioteket og nyhetene. Under biblioteket
+ligger nettverksanalysen av publikasjonene, `okologiskitall.no/publikasjoner/nettverk/`. Se «Publikasjonsbiblioteket»
 og «Nettverksanalysen av publikasjonene» under.
+
+**Nyhetssiden** `okologiskitall.no/nyheter/` (mappen `nettside/nyheter/`) viser nyheter og arrangementer om
+økologisk landbruk, med faner for de to, filter på område og tema, kildens tittel, en kort omtale på norsk og
+lenke til kilden. Sakene står i `../data/nyheter.json`, og siden lages av `skript/lag_nyheter.py` fra malen
+`side/nyheter.html`. En KI-agent (en planlagt oppgave i Claude) legger inn nye saker på hverdager etter reglene
+og kildelisten i [`NYHETSAGENT.md`](NYHETSAGENT.md). Saker som eieren må vurdere først, ligger i
+`../data/nyheter_gjennomgang.json` og vises ikke på nettsiden. Navnet i logoen er «Økologisk i tall og tekst».
 
 ## Mappene
 
 | Mappe / fil | Innhold |
 |---|---|
-| `side/` | Sidekoden: `index.html` (innhold og tekst), `oko.css` (utseende), `oko.js` (beregninger og figurer). Samme filer brukes i Claude-dashbordet. I tillegg malen `publikasjoner.html`, `bibliotek.css` og `bibliotek.js` for publikasjonsbiblioteket, og malen `nettverk.html`, `nettverk.css` og `nettverk.js` for nettverksanalysen (bare på nettsiden). |
+| `side/` | Sidekoden: `index.html` (innhold og tekst), `oko.css` (utseende), `oko.js` (beregninger og figurer). Samme filer brukes i Claude-dashbordet. I tillegg malen `publikasjoner.html`, `bibliotek.css` og `bibliotek.js` for publikasjonsbiblioteket, og malen `nettverk.html`, `nettverk.css` og `nettverk.js` for nettverksanalysen, og malen `nyheter.html`, `nyheter.css` og `nyheter.js` for nyhetssiden (bare på nettsiden). |
 | `nettside/` | Ferdig nettside: sidekoden + `dash-adapter.js`, `tema.css`, d3 (med lisensen i `d3-LICENSE.txt`), `2032/`, `publikasjoner/` (med `nettverk/`) og `datasett/`. Lages av `skript/lag_nettside.py`. |
 | `nettside/datasett/` | De 24 datasettene dashbordet viser (CSV + `fylkeskart.json`), og `datasett.json` med tittel, kilde og periode for hvert. |
 | `skript/oppdater_kilder.py` | Henter nye tall fra SSB (API-et PxWebApi v2) og Eurostat, og bygger datasett og nettside på nytt. |
 | `skript/bygg_datasett.py` | Lager datasettene i `nettside/datasett/` fra kildefilene i `../data/`. |
-| `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py` og `lag_nettverk_side.py`. |
+| `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py` og `lag_nyheter.py`. |
+| `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
+| `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
 | `skript/lag_bibliotek.py` | Lager publikasjonsbiblioteket i `nettside/publikasjoner/` fra `../data/publikasjoner.csv`. |
 | `skript/lag_nettverk_side.py` | Lager nettverkssiden i `nettside/publikasjoner/nettverk/` fra `../data/publikasjonsnettverk.json`. |
 | `skript/lag_fylkeskart.sh` | Lager fylkeskartet på nytt (bare ved ny fylkesreform). |
