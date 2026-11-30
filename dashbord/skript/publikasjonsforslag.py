@@ -12,6 +12,8 @@ Kommandoer (kjøres fra repoets rot):
   python3 dashbord/skript/publikasjonsforslag.py forkast 2 --grunn "..."   redaktøren sa nei til forslag 2
   python3 dashbord/skript/publikasjonsforslag.py endre 1 beskrivelse "..." endrer et felt i forslag 1
   python3 dashbord/skript/publikasjonsforslag.py rydd             forslag eldre enn tre uker går ut av listen
+  python3 dashbord/skript/publikasjonsforslag.py sist-sett orgprints 58447   husker hvor langt agenten har
+                                                                  kommet i en kilde (uten tall: vis alt)
 
 Numrene er plassen i listen slik «liste» viser den. «legg-inn» og «forkast» tar også «alle».
 
@@ -47,10 +49,11 @@ I_DAG = datetime.date.today().isoformat()
 # ---------------------------------------------------------------- lese og skrive
 def les_gjennomgang():
     if not os.path.exists(GJENNOMGANG):
-        return {'forklaring': FORKLARING, 'forslag': [], 'forkastet': []}
+        return {'forklaring': FORKLARING, 'sist_sett': {}, 'forslag': [], 'forkastet': []}
     with open(GJENNOMGANG, encoding='utf-8') as f:
         d = json.load(f)
     d.setdefault('forklaring', FORKLARING)
+    d.setdefault('sist_sett', {})
     d.setdefault('forslag', [])
     d.setdefault('forkastet', [])
     return d
@@ -60,8 +63,8 @@ def skriv_gjennomgang(d):
     d['forklaring'] = FORKLARING
     d['forslag'] = [{k: p.get(k, '') for k in FELT} for p in d['forslag']]
     with open(GJENNOMGANG, 'w', encoding='utf-8', newline='\n') as f:
-        json.dump({'forklaring': d['forklaring'], 'forslag': d['forslag'], 'forkastet': d['forkastet']},
-                  f, ensure_ascii=False, indent=1)
+        json.dump({'forklaring': d['forklaring'], 'sist_sett': d['sist_sett'], 'forslag': d['forslag'],
+                   'forkastet': d['forkastet']}, f, ensure_ascii=False, indent=1)
         f.write('\n')
 
 
@@ -143,8 +146,6 @@ def feil_i(p):
     beskr = str(p.get('beskrivelse', '')).strip()
     if beskr and (len(beskr) > 320 or beskr.count('. ') > 1):
         feil.append('beskrivelsen skal være én setning')
-    if str(p.get('url', '')).lower().split('?')[0].endswith('.pdf'):
-        feil.append('bruk lenken til siden publikasjonen ligger på, ikke PDF-en, når det finnes en slik side')
     for k in ('funnet_hos', 'hvorfor', 'raad'):
         if not str(p.get(k, '')).strip():
             feil.append(f'{k} mangler')
@@ -152,6 +153,14 @@ def feil_i(p):
     if pub and not re.fullmatch(r'\d{4}(-\d{2}){0,2}', pub):
         feil.append(f'publisert «{pub}» er ikke en dato (ÅÅÅÅ-MM-DD eller ÅÅÅÅ-MM)')
     return feil
+
+
+def merknader_i(p):
+    """Ting som ikke stopper et forslag, men som bør sjekkes."""
+    m = []
+    if str(p.get('url', '')).lower().split('?')[0].endswith('.pdf'):
+        m.append('lenken går til en PDF – bruk siden publikasjonen ligger på, hvis utgiveren har en slik side')
+    return m
 
 
 def utlopt(p):
@@ -177,8 +186,20 @@ def velg(d, nr):
 
 
 # ---------------------------------------------------------------- kommandoer
+def cmd_sist_sett(a):
+    d = les_gjennomgang()
+    if a.nokkel and a.verdi is not None:
+        d['sist_sett'][a.nokkel] = int(a.verdi) if re.fullmatch(r'\d+', a.verdi) else a.verdi
+        d['sist_sett']['oppdatert'] = I_DAG
+        skriv_gjennomgang(d)
+    for k, v in d['sist_sett'].items():
+        print(f'{k}: {v}')
+
+
 def cmd_liste(a):
     d = les_gjennomgang()
+    if d['sist_sett']:
+        print('Sist sett: ' + ', '.join(f'{k} {v}' for k, v in d['sist_sett'].items()))
     if not d['forslag']:
         print('Ingen forslag venter på vurdering.')
         return
@@ -206,6 +227,8 @@ def cmd_sjekk(a):
         for sted, t, u in finnes_fra_for(p.get('url'), p.get('tittel'), bib, d, hopp_over=p):
             print(f'forslag {i}: finnes fra før i {sted}: {t} ({u})')
             feil += 1
+        for m in merknader_i(p):
+            print(f'forslag {i}: merk: {m}')
         if utlopt(p):
             print(f'forslag {i}: eldre enn tre uker – kjør «rydd»')
     print(f'{len(d["forslag"])} forslag, {len(d["forkastet"])} forkastet, {feil} feil.')
@@ -258,6 +281,8 @@ def cmd_foreslaa(a):
         d['forslag'].append(p)
         lagt += 1
         print(f'Lagt til som forslag {len(d["forslag"])}: {navn}')
+        for m in merknader_i(p):
+            print(f'   merk: {m}')
     skriv_gjennomgang(d)
     print(f'{lagt} av {len(nye)} forslag lagt til. Listen har nå {len(d["forslag"])} forslag.')
 
@@ -349,6 +374,8 @@ def main(argv=None):
     s = sub.add_parser('endre'); s.add_argument('nr'); s.add_argument('felt'); s.add_argument('verdi')
     s.set_defaults(fn=cmd_endre)
     sub.add_parser('rydd').set_defaults(fn=cmd_rydd)
+    s = sub.add_parser('sist-sett'); s.add_argument('nokkel', nargs='?'); s.add_argument('verdi', nargs='?')
+    s.set_defaults(fn=cmd_sist_sett)
     a = ap.parse_args(argv)
     a.fn(a)
 

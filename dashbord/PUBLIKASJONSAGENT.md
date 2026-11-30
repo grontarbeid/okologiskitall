@@ -22,13 +22,16 @@ kjører på hverdager. Reglene kan bare endres av eieren.
 
 1. Hent siste versjon av `main`. Les denne filen. Kjør `python3 dashbord/skript/publikasjonsforslag.py rydd`
    (forslag som ikke er vurdert innen tre uker, går ut av listen) og deretter `… liste`.
-2. Gå gjennom kildene under «Hver dag». På mandager går du også gjennom kildene under «Hver mandag».
-   Se etter publikasjoner som er kommet ut eller lagt ut de siste 30 dagene.
-3. Gjør til slutt et åpent nettsøk etter nye publikasjoner (se «Åpent søk»).
+2. Gå gjennom kildene under «Hver dag». På mandager går du også gjennom kildene under «Hver mandag», og
+   den første mandagen i måneden også kildene under «Første mandag i måneden». Se etter publikasjoner som
+   er kommet ut eller lagt ut de siste 30 dagene.
+3. Gjør til slutt søkene under «Åpent søk».
 4. Sjekk hver kandidat med `python3 dashbord/skript/publikasjonsforslag.py finn "<lenke, DOI eller tittel>"`.
    Står den i biblioteket, blant forslagene eller blant de forkastede, hopper du over den.
-5. Åpne og les siden publikasjonen ligger på før du foreslår den. En publikasjon du ikke får åpnet,
-   foreslås ikke; nevn den i rapporten.
+5. Åpne og les siden publikasjonen ligger på før du foreslår den. Lenker til andre nettsteder enn det du
+   står på, kan bli avvist («URL_NOT_ON_ALLOWLIST»). Søk da opp tittelen med WebSearch og åpne lenken fra
+   søketreffet. Publikasjoner fra nettstedene under «Nettsteder agenten ikke får åpnet» kan foreslås med
+   «Ikke åpnet:» først i `raad`. Andre publikasjoner du ikke får åpnet, foreslås ikke; nevn dem i rapporten.
 6. Vurder kandidaten etter «Hva som skal med». Skriv forslagene i en JSON-fil i en midlertidig mappe utenfor
    repoet (feltene står under «Slik fylles et forslag ut»), og legg dem inn med
    `python3 dashbord/skript/publikasjonsforslag.py foreslaa <fil>`. Skriptet avviser forslag med feil eller
@@ -133,4 +136,59 @@ Finner du ingenting nytt, holder det med én setning om det, og hvilke kilder so
   byggeskriptet lager. Andre filer, også denne, endres bare når eieren ber om det.
 - Går byggingen eller publiseringen galt, legg ikke inn noe, og meld fra i rapporten.
 
-KILDENE
+## Kildene
+
+Listen ble laget og testet 30.11.2026. Lenkene står også i instruksen til den planlagte oppgaven, slik at
+de kan åpnes direkte. «Testet» betyr at listen kunne leses da; «ikke testet» betyr at den skal prøves ved
+første kjøring. Kilder som ikke lar seg lese tre kjøringer på rad, nevnes i rapporten.
+
+### Hver dag
+
+| Kilde | Lenke | Hva du ser etter | Status |
+|---|---|---|---|
+| NORSØK – publikasjoner | https://www.norsok.no/publikasjoner | Nye rapporter, faginfo og artikler | Ikke testet |
+| NORSØK – nyheter | https://www.norsok.no/nyheter | Saker om nye rapporter og artikler | Lest av nyhetsagenten |
+| NIBIO – nyheter (RSS) | https://nibio.no/utils/nibio-rss | Saker som nevner økologisk, økologi eller organic, og som omtaler en ny publikasjon | Testet |
+| NIBIO – alle publikasjoner | https://nibio.no/publikasjoner | Side 1, nyeste først. Kan ikke filtreres; se etter økologisk i tittelen | Testet |
+| Landbruksdirektoratet – pressemeldinger (RSS) | https://kommunikasjon.ntb.no/rss/releases/latest?publisherId=17848410 | Pressemeldinger om nye rapporter om økologisk | Testet |
+
+### Hver mandag
+
+| Kilde | Lenke | Hva du ser etter | Status |
+|---|---|---|---|
+| Organic Eprints – årets poster | https://orgprints.org/view/year/2026.html. Fra januar 2027 årssiden for 2027, som du finner via https://orgprints.org/view/year/ | Poster med eprint-nummer høyere enn `orgprints` under «Sist sett» (se `liste`), med norsk tilknytning: norsk språk, NORSØK, NIBIO, NMBU, Ruralis eller andre norske miljøer, eller norske tidsskrifter som Buskap, Bondevennen og Bonde og Småbruker. Siden er sortert etter forfatter og må hentes i tre deler (offset 0, 100000 og 200000). Åpne kandidatene på https://orgprints.org/id/eprint/NNNNN/. Kjør til slutt `publikasjonsforslag.py sist-sett orgprints <høyeste nummer du har gått gjennom>` | Testet |
+| NIBIO Rapport | https://nibio.no/publikasjoner/nibio-rapport | Side 1 | Testet |
+| NIBIO – flere publikasjoner | https://nibio.no/publikasjoner?page=2 til https://nibio.no/publikasjoner?page=5 | Det som har kommet siden forrige mandag | Testet |
+| Landbruksdirektoratet – rapporter | https://www.landbruksdirektoratet.no/nb/nyhetsrom/rapporter | Nye rapporter om økologisk | Ikke testet. Virker den ikke: søk «landbruksdirektoratet filarkiv rapporter økologisk» med årstallet |
+| NLR – fagartikler om økologisk | https://www.nlr.no/kunnskap/fagartikler/okologisk | Nye fagartikler | Ikke testet |
+| Agropub | https://www.agropub.no/fagartikler og https://www.agropub.no/publikasjoner | Nye fagartikler og publikasjoner om økologisk | Ikke testet |
+| SSB – jordbruk | https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk | Artikler om økologisk (artikkelen om økologisk areal kommer i juli) | Testet |
+| Økologisk Norge | https://www.mynewsdesk.com/no/okologisknorge/subjects/jordbruk-landbruk | Rapporter og andre dokumenter. Vanlige pressemeldinger tar nyhetsagenten | Testet |
+| Forskningsartikler (OpenAlex) | https://api.openalex.org/works?search=organic%20farming&filter=authorships.institutions.country_code:NO&sort=publication_date:desc&per_page=50 | Nye artikler med forfattere fra norske forskningsmiljøer, om økologisk drift | Ikke testet |
+
+### Første mandag i måneden
+
+| Kilde | Lenke | Hva du ser etter | Status |
+|---|---|---|---|
+| Organic Eprints – norskspråklige poster | https://orgprints.org/view/doclang/no.html | Poster med eldre årstall som er lagt inn nylig: eprint-nummer høyere enn `orgprints_norsk` under «Sist sett». Tre deler, som årssiden. Oppdater med `sist-sett orgprints_norsk <nummer>` | Testet |
+| Mattilsynet – økologisk landbruk | https://www.mattilsynet.no/planter-og-dyrking/okologisk-landbruk | Nye veiledere og rapporter. Sidene viser ofte ikke dato | Testet (tekst, men ikke datoer og lenker) |
+
+### Åpent søk
+
+WebSearch blander NORSØK med oljestandardene NORSOK. Søk heller på «Norsk senter for økologisk landbruk».
+
+- **Hver dag:** «økologisk landbruk rapport» og «Norsk senter for økologisk landbruk», med årstallet.
+- **Hver mandag:** «økologisk» regjeringen.no med måned og år (strategier, meldinger, høringer, EØS-notater),
+  «stortinget økologisk landbruk» med sesjonen (for eksempel 2026–2027), «organic farming Norway» med
+  årstallet, og «masteroppgave økologisk landbruk» med årstallet.
+- **Første mandag i måneden:** «debio.no content uploads», «statsforvalteren økologisk tiltaksplan»,
+  «mattilsynet høring økologi», «Ruralis økologisk» og «Agri Analyse økologisk», med årstallet, og
+  «2018/848 amending» og «europalov økologiforordningen» for endringer i EUs økologiregelverk.
+
+### Nettsteder agenten ikke får åpnet
+
+regjeringen.no, statsforvalteren.no, Debio på Mynewsdesk og Mattilsynets høringssider ga feil i testen
+30.11.2026, men søket finner dokumentene deres. Publikasjoner derfra kan foreslås når tittel, utgiver og
+lenke går tydelig fram av søketreffet. Skriv da «Ikke åpnet:» først i `raad`, og bygg beskrivelsen bare på
+det søketreffet sier. Listen over siste tillegg i Organic Eprints (`/cgi/latest`) er stengt for agenter;
+bruk årssiden.
