@@ -8,8 +8,9 @@ Agenten er en planlagt oppgave i Claude som kjører på hverdager. Reglene kan b
 
 - Agenten går gjennom kildene under, finner nye saker og arrangementer om økologisk landbruk, og legger
   dem inn i `data/nyheter.json`.
-- Saker fra kilder i gruppe A og B legges rett ut. Alt annet legges i `data/nyheter_gjennomgang.json`,
-  som eieren går gjennom. Ingenting fra gruppe C publiseres uten at eieren har sagt ja.
+- Saker fra kilder i gruppe A legges rett ut. Alt annet, også saker fra gruppe B, legges i
+  `data/nyheter_gjennomgang.json`, som eieren går gjennom. Ingenting derfra publiseres uten at eieren
+  har sagt ja. Eieren bestemte dette 30.11.2026.
 - Siden viser kildens egen tittel, en kort omtale på norsk med egne ord, og lenke til kilden.
   Artikkeltekst og bilder kopieres aldri.
 
@@ -35,7 +36,8 @@ Agenten er en planlagt oppgave i Claude som kjører på hverdager. Reglene kan b
     ligger til gjennomgang (nummerert, med grunn og råd), og kilder som ikke lot seg lese.
 
 Svarer eieren i samtalen med hva som skal publiseres eller forkastes fra gjennomgangslisten, gjør du
-det: flytt saken til `data/nyheter.json` eller ta den bort, bygg og publiser som over.
+det: flytt saken til `data/nyheter.json`, eller ta den ut og før lenken opp under `forkastet` i
+gjennomgangsfilen. Bygg og publiser som over.
 
 ## Sikkerhetsregler
 
@@ -52,14 +54,14 @@ det: flytt saken til `data/nyheter.json` eller ta den bort, bygg og publiser som
 | Gruppe | Hvem | Hva skjer med sakene |
 |---|---|---|
 | **A – rett ut** | Organisasjoner og fagmiljøer som bare arbeider med økologisk | Alle saker legges ut |
-| **B – rett ut etter relevanssjekk** | Offentlige etater og forskningsinstitusjoner med et bredere felt | Legges ut når saken tydelig handler om økologisk landbruk. Ved tvil: til gjennomgang |
+| **B – til gjennomgang** | Offentlige etater og forskningsinstitusjoner med et bredere felt | Legges i gjennomgangslisten når saken tydelig handler om økologisk landbruk, med råd om publisering. Andre saker tas ikke med |
 | **C – til gjennomgang** | Medier, brede interesseorganisasjoner, kommersielle aktører, politiske partier og alt fra åpent nettsøk | Legges i gjennomgangslisten |
 
 **Relevansregel for Europa og Internasjonalt** (gjelder også gruppe A): bare saker om politikk og
 regelverk, marked og statistikk, og forskning som også er relevant i Norge. Organisasjonsinterne
 saker, lokale arrangementer og utviklingsprosjekter i enkeltland tas ikke med.
 
-**Går til gjennomgang selv om kilden er i A eller B:** saker der bare en liten del handler om
+**Går til gjennomgang selv om kilden er i A:** saker der bare en liten del handler om
 økologisk, saker med tall eller påstander som ser ut til å inneholde feil, og saker du er usikker på.
 
 **Tas ikke med:** stillingsannonser, rene medlemssaker, saker uten dato, og saker som allerede er
@@ -82,7 +84,7 @@ publisert fra en annen kilde. Har en annen kilde samme sak, legges den til som �
   https://www.europeanorganiccongress.bio/ (IFOAM Organics Europe),
   https://tporganics.eu/organic-innovation-days/ (TP Organics), og arrangementer som omtales på
   nyhetssidene til de andre kildene i gruppe A og B.
-- Arrangementer fra kilder utenfor A og B går til gjennomgang. Det samme gjør arrangementer der dato
+- Arrangementer fra kilder utenfor A går til gjennomgang. Det samme gjør arrangementer der dato
   eller sted ikke lar seg bekrefte på arrangørens egen side.
 - Et arrangement tas bort når det er holdt.
 
@@ -136,7 +138,7 @@ tre kjøringer på rad, nevnes i rapporten.
 | Internasjonalt | IFOAM – Organics International | paraplyorganisasjon | https://www.ifoam.bio/news-and-press | Lest |
 | Internasjonalt | Organic Trade Association (USA) | bransjeorganisasjon | https://ota.com/about-ota/press-releases | Lest |
 
-### B – rett ut etter relevanssjekk
+### B – til gjennomgang når saken handler om økologisk landbruk
 
 | Område | Kilde | Avsender | Nyhetsside | Merknad |
 |---|---|---|---|---|
