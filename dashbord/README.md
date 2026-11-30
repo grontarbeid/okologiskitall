@@ -19,8 +19,9 @@ Kampanjeadressen økologisk2032.no peker dit.
 Nettsiden har også et **publikasjonsbibliotek** på `okologiskitall.no/publikasjoner/` (mappen
 `nettside/publikasjoner/`), med lenker til norske publikasjoner om økologisk landbruk. Menyen øverst
 («Statistikk | Publikasjoner | Nyheter») bytter mellom dashbordet, biblioteket og nyhetene. Under biblioteket
-ligger nettverksanalysen av publikasjonene, `okologiskitall.no/publikasjoner/nettverk/`. Se «Publikasjonsbiblioteket»
-og «Nettverksanalysen av publikasjonene» under.
+ligger nettverksanalysen av publikasjonene, `okologiskitall.no/publikasjoner/nettverk/`. En KI-agent (en planlagt
+oppgave i Claude) ser etter nye publikasjoner på hverdager og foreslår dem for eieren etter reglene og kildelisten i
+[`PUBLIKASJONSAGENT.md`](PUBLIKASJONSAGENT.md). Se «Publikasjonsbiblioteket» og «Nettverksanalysen av publikasjonene» under.
 
 **Nyhetssiden** `okologiskitall.no/nyheter/` (mappen `nettside/nyheter/`) viser nyheter og arrangementer om
 økologisk landbruk, med faner for de to, filter på område og tema, kildens tittel, en kort omtale på norsk og
@@ -41,7 +42,9 @@ og kildelisten i [`NYHETSAGENT.md`](NYHETSAGENT.md). Saker som eieren må vurder
 | `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py` og `lag_nyheter.py`. |
 | `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
 | `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
+| `PUBLIKASJONSAGENT.md` | Reglene og kildelisten for KI-agenten som foreslår nye publikasjoner til biblioteket. |
 | `skript/lag_bibliotek.py` | Lager publikasjonsbiblioteket i `nettside/publikasjoner/` fra `../data/publikasjoner.csv`. |
+| `skript/publikasjonsforslag.py` | Forslagene til biblioteket i `../data/publikasjoner_gjennomgang.json`: kontroll, dublettsjekk, og flytting inn i biblioteket når eieren har sagt ja. Kommandoene er forklart øverst i skriptet. |
 | `skript/lag_nettverk_side.py` | Lager nettverkssiden i `nettside/publikasjoner/nettverk/` fra `../data/publikasjonsnettverk.json`. |
 | `skript/lag_fylkeskart.sh` | Lager fylkeskartet på nytt (bare ved ny fylkesreform). |
 | `kart/` | Fylkesgrensene (2024) i UTM sone 33. Kartverket, CC BY 4.0. |
@@ -101,6 +104,11 @@ utgiver, år og lenken til utgiverens egen side.
   og Organisasjoner og næring, hver med underkategorier. En forskningsrapport som et direktorat har bestilt,
   er altså forskning. Kategoriene og de åtte temaene står i `KATEGORIER` og `TEMAER` i `skript/lag_bibliotek.py`.
   Underkategorier uten publikasjoner vises ikke i menyen.
+- **Publikasjonsagenten** (en planlagt oppgave i Claude) ser etter nye publikasjoner på hverdager etter reglene og
+  kildelisten i [`PUBLIKASJONSAGENT.md`](PUBLIKASJONSAGENT.md). Funnene legges som forslag i
+  `../data/publikasjoner_gjennomgang.json`, som ikke vises på nettsiden. Ingenting kommer inn i biblioteket før eieren
+  har sagt ja i samtalen kjøringen oppretter, for eksempel «legg inn 1 og 3, forkast 2». Forslag som ikke er vurdert
+  innen tre uker, går ut av listen. Forslag eieren sier nei til, foreslås ikke igjen.
 - **Ny publikasjon:** be Claude om å legge den inn (Claude kontrollerer lenken og skriver beskrivelsen),
   eller legg inn en rad selv. Bruk lenken til siden publikasjonen ligger på hos utgiveren heller enn en PDF,
   og skriv beskrivelsen med egne ord. Kjør så `python3 dashbord/skript/lag_nettside.py` og legg endringene

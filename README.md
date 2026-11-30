@@ -38,7 +38,9 @@ datasettene i `dashbord/nettside/datasett/`.
 - **Hver mandag** henter GitHub nye tall fra SSB og Eurostat, bygger datasettene på nytt og publiserer
   siden hvis noe er endret (`.github/workflows/oppdater.yml`).
 - **Én gang i året** (mars) legges tallene fra Landbruksdirektoratets rapport, Debio og FiBL inn for hånd.
-- **Publikasjonsbiblioteket** oppdateres for hånd: nye publikasjoner legges inn i `data/publikasjoner.csv`.
+- **Publikasjonsbiblioteket** (`data/publikasjoner.csv`) får forslag på hverdager fra en KI-agent (en planlagt
+  oppgave i Claude) etter reglene i [`dashbord/PUBLIKASJONSAGENT.md`](dashbord/PUBLIKASJONSAGENT.md). Forslagene
+  ligger i `data/publikasjoner_gjennomgang.json`, og ingenting legges inn før eieren har sagt ja.
 - **Nettverksanalysen** av publikasjonene er et øyeblikksbilde fra 31. oktober 2026 og lages på nytt ved behov.
 - **Nyhetene** oppdateres på hverdager av en KI-agent (en planlagt oppgave i Claude). Saker fra en fast
   kildeliste legges rett ut; andre saker legges i `data/nyheter_gjennomgang.json` til eieren har vurdert dem.
@@ -49,7 +51,7 @@ Mer om oppdateringen, mappene og kontrollen av tallene står i [`dashbord/README
 
 | Mappe | Innhold |
 |---|---|
-| `data/` | Kildetallene dashbordet bygges fra (CSV), listen over publikasjonene i biblioteket (`publikasjoner.csv`), nettverksanalysen av dem (`publikasjonsnettverk.json`), og nyhetene (`nyheter.json`) med listen over saker som venter på vurdering (`nyheter_gjennomgang.json`) |
+| `data/` | Kildetallene dashbordet bygges fra (CSV), listen over publikasjonene i biblioteket (`publikasjoner.csv`) med forslagene som venter på vurdering (`publikasjoner_gjennomgang.json`), nettverksanalysen av dem (`publikasjonsnettverk.json`), og nyhetene (`nyheter.json`) med listen over saker som venter på vurdering (`nyheter_gjennomgang.json`) |
 | `dashbord/skript/` | Skriptene som henter tall og bygger datasettene og nettsiden (bare Python 3, ingen ekstra pakker) |
 | `dashbord/side/` | Sidekoden: HTML, CSS og JavaScript |
 | `dashbord/nettside/` | Den ferdige nettsiden som publiseres, med datasettene i `datasett/` |

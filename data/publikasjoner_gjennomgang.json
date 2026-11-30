@@ -1,0 +1,5 @@
+{
+ "forklaring": "Forslag til publikasjonsbiblioteket som venter på redaktørens vurdering. De vises ikke på nettsiden. Forslag som ikke er vurdert innen tre uker etter «lagt_inn», går ut av listen og føres opp under «forkastet». Lenkene under «forkastet» skal ikke foreslås igjen. Se dashbord/PUBLIKASJONSAGENT.md.",
+ "forslag": [],
+ "forkastet": []
+}
