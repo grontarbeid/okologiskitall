@@ -50,6 +50,12 @@
       "omtale": "NORSØK ber potetdyrkere som selger poteter, om å dele erfaringer med fangvekster i en spørreundersøkelse. Den er en del av EU-prosjektet DisCoverCrop og har svarfrist 30. desember."
     },
     {
+      "dato": "2026-11-12", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Marked",
+      "tittel": "Økning i hveteareal, nedgang i antall melkekyr i 2026",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19140995/okning-i-hveteareal-nedgang-i-antall-melkekyr-i-2026?publisherId=17848410",
+      "omtale": "Foreløpige tall fra søknadene om produksjonstilskudd viser 404 791 dekar økologisk areal i 2026, medregnet areal i andre og tredje års karens. Det er 7 100 dekar (1,8 prosent) mer enn de forrige endelige tallene. Det meste av økningen er kornareal."
+    },
+    {
       "dato": "2026-11-11", "omrade": "Danmark", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "tema": "Marked", "sprak": "da",
       "tittel": "Stor optimisme trods lille fald i eksporten",
       "url": "https://via.ritzau.dk/pressemeddelelse/15281845/stor-optimisme-trods-lille-fald-i-eksporten?publisherId=13559491",
@@ -134,6 +140,13 @@
       "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Til den økologiske landbruger: Fag- og plantedag",
       "url": "https://okologi.dk/arrangementer/til-den-oekologiske-landbruger-fag-og-plantedag/"
+    },
+    {
+      "fra": "2027-01-19", "til": "2027-01-19", "tid": "kl. 11.30–12.45", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Lokalmatkoordinatoren i Akershus og Oslo, ved Norges Vel", "kilde": "Norges Vel", "avsender": "organisasjon",
+      "tittel": "19.01. - Økologisk: Marked og muligheter",
+      "url": "https://www.norgesvel.no/lokalmatkoordinator-arrangementer/2710-webinar-okologisk-omlegging",
+      "omtale": "Webinar for dem som vurderer å legge om hele eller deler av gården til økologisk drift. Påmeldingsfrist 18. januar."
     },
     {
       "fra": "2027-02-04", "til": "2027-02-04", "sted": "Digitalt", "format": "Digitalt", "omrade": "Danmark",
