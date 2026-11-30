@@ -17,8 +17,10 @@ Agenten er en planlagt oppgave i Claude som kjører på hverdager. Reglene kan b
 
 1. Hent siste versjon av `main`. Les denne filen, `data/nyheter.json` og `data/nyheter_gjennomgang.json`.
 2. Gå gjennom nyhetssidene til kildene i gruppe A og B. Se etter saker fra de siste 14 dagene som ikke
-   allerede står i en av de to filene (sammenlign lenkene). Gjør også et åpent nettsøk etter nyheter om
-   økologisk landbruk i Norge og Norden den siste uka; treff derfra hører til gruppe C.
+   allerede står i en av de to filene (sammenlign lenkene). Lenker under `forkastet` i
+   gjennomgangsfilen har eieren sagt nei til; de legges ikke inn igjen. Gå også gjennom kalenderne
+   under «Arrangementer». Gjør til slutt et åpent nettsøk etter nyheter om økologisk landbruk i Norge
+   og Norden den siste uka; treff derfra hører til gruppe C.
 3. Åpne og les hver sak før du omtaler den. En sak du ikke får åpnet, tas ikke med.
 4. Sorter hver sak etter reglene under: rett ut, til gjennomgang, eller ikke med.
 5. Skriv omtalen, sett område, tema og avsender, og legg saken i riktig fil.
@@ -68,10 +70,20 @@ publisert fra en annen kilde. Har en annen kilde samme sak, legges den til som �
 
 - Arrangementer er en egen kategori (`arrangementer` i `data/nyheter.json`), med dato, sted eller
   «Digitalt», arrangør, tittel og lenke. Omtale er valgfritt.
-- Fra Norge tas alle arrangementer om økologisk landbruk med. Fra resten av Norden, Europa og verden
-  tas digitale arrangementer og større fagarrangementer (fagdager, konferanser, messer) med.
-  Omvisninger, årsmøter og lokale kurs holdes utenfor.
-- Arrangementer fra kilder utenfor A og B går til gjennomgang.
+- Regelen under ble bestemt av eieren 30.11.2026.
+- Fra Norge tas alle arrangementer om økologisk landbruk med.
+- Fra resten av Norden, Europa og verden tas digitale arrangementer og større fagarrangementer med:
+  konferanser, kongresser, fagdager og messer. Eieren vil særlig ha med internasjonale konferanser
+  i Europa. Ta dem med også når de ligger langt fram i tid.
+- Holdes utenfor: omvisninger, årsmøter, lokale kurs, og nasjonale kurs og fagmøter i land utenfor
+  Norden (for eksempel de tyske og sveitsiske kursene i kalenderen til FiBL).
+- Kalendere som gås gjennom: https://okologi.dk/arrangementer/ (Økologisk Landsforening),
+  https://www.fibl.org/en/info-centre/events/events-overview (FiBL),
+  https://www.europeanorganiccongress.bio/ (IFOAM Organics Europe),
+  https://tporganics.eu/organic-innovation-days/ (TP Organics), og arrangementer som omtales på
+  nyhetssidene til de andre kildene i gruppe A og B.
+- Arrangementer fra kilder utenfor A og B går til gjennomgang. Det samme gjør arrangementer der dato
+  eller sted ikke lar seg bekrefte på arrangørens egen side.
 - Et arrangement tas bort når det er holdt.
 
 ## Områder, tema og avsender
