@@ -115,48 +115,54 @@ ligger i et åpent kodelager, så skriv nøkternt også der.
 
 ## Kildene
 
-«Lest» betyr at nyhetssiden lot seg lese da listen ble laget 30.11.2026. Kilder som ikke lar seg lese
-tre kjøringer på rad, nevnes i rapporten.
+«Lest» betyr at nyhetssiden lot seg lese på datoen som står i merknaden. Merknader uten dato er fra
+30.11.2026, da listen ble laget. Adressene og merknadene ble oppdatert 1.12.2026, etter første kjøring.
+Kilder som ikke lar seg lese tre kjøringer på rad, nevnes i rapporten.
+
+Erfaring fra kjøringen 1.12.2026: En adresse lot seg bare åpne når den først hadde kommet opp i et
+nettsøk i samme kjøring. Søk derfor etter kilden med domenet som avgrensning, og åpne oversiktssiden
+fra treffene. Der merknaden sier «søk opp hver sak», lot lenkene på oversiktssiden seg ikke åpne, og
+saken må finnes i et søk før den kan leses.
 
 ### A – rett ut
 
 | Område | Kilde | Avsender | Nyhetsside | Merknad |
 |---|---|---|---|---|
-| Norge | NORSØK | forskningssenter | https://www.norsok.no/nyheter | Lest |
-| Norge | Økologisk Norge | interesseorganisasjon | https://www.mynewsdesk.com/no/okologisknorge | Lest. Se også om okologisknorge.no har egne saker |
-| Norge | Debio | kontrollorgan | https://www.mynewsdesk.com/no/debio | Lot seg ikke lese. Prøv også debio.no |
-| Danmark | Økologisk Landsforening | interesseorganisasjon | https://via.ritzau.dk/nyhedsrum/13559491/okologisk-landsforening og https://okologi.dk/arrangementer/ | Lest |
-| Sverige | KRAV | merkeordning | https://www.mynewsdesk.com/se/krav | Lest |
-| Sverige | Organic Sweden | bransjeorganisasjon | https://www.mynewsdesk.com/se/organic-sweden | Lest |
-| Sverige | SLU Epok (Ekofakta) | universitet | https://ekofakta.se/nyheter | Lest |
-| Sverige | Ekologiska Lantbrukarna | interesseorganisasjon | https://www.ekolantbruk.se | Nyhetsside ikke funnet |
-| Finland | Pro Luomu | bransjeorganisasjon | https://proluomu.fi | Lest (finsk) |
-| Island | Vottunarstofan Tún | kontrollorgan | https://www.tun.is | Ikke lest |
-| Europa | FiBL | forskningsinstitutt | https://fibl.org/en/info-centre/news-archive | Lest |
-| Europa | IFOAM Organics Europe | paraplyorganisasjon | https://www.organicseurope.bio/news/ | Lest, men uten lenker til sakene |
-| Europa | TP Organics | forskningsplattform | https://tporganics.eu | Ikke lest |
-| Internasjonalt | IFOAM – Organics International | paraplyorganisasjon | https://www.ifoam.bio/news-and-press | Lest |
-| Internasjonalt | Organic Trade Association (USA) | bransjeorganisasjon | https://ota.com/about-ota/press-releases | Lest |
+| Norge | NORSØK | forskningssenter | https://www.norsok.no/nyheter og forsiden https://www.norsok.no | Lest 1.12.2026 via forsiden, som viser de nyeste sakene. Nyhetslisten lot seg ikke åpne |
+| Norge | Økologisk Norge | interesseorganisasjon | https://okologisknorge.no/aktuelt/artikler/2026/ (bytt årstall ved årsskiftet) og https://www.mynewsdesk.com/no/okologisknorge/pressreleases | Lest 1.12.2026. Egne saker ligger på okologisknorge.no. Oversikten viser ikke dato, så de øverste sakene må åpnes. Mynewsdesk har ikke hatt nye saker siden september 2026 |
+| Norge | Debio | kontrollorgan | https://debio.no/nyheter/ | Lest 1.12.2026. Mynewsdesk-siden (https://www.mynewsdesk.com/no/debio) lot seg ikke lese |
+| Danmark | Økologisk Landsforening | interesseorganisasjon | https://via.ritzau.dk/nyhedsrum/13559491/okologisk-landsforening/r og https://okologi.dk/arrangementer/ | Lest 1.12.2026. Sidene til de enkelte arrangementene lot seg ikke åpne fra kalenderen; søk opp hver sak |
+| Sverige | KRAV | merkeordning | https://www.krav.se/aktuellt/ og https://www.krav.se/press/ | Lest 1.12.2026. De samme sakene ligger på Mynewsdesk (https://www.mynewsdesk.com/se/krav), der listen manglet de nyeste. Sammenlign tittel og dato, ikke bare lenke, så samme sak ikke legges inn to ganger |
+| Sverige | Organic Sweden | bransjeorganisasjon | https://www.mynewsdesk.com/se/organic-sweden | Lest 1.12.2026 via https://www.mynewsdesk.com/se/organic-sweden/latest_news, men listen manglet de nyeste sakene. https://www.organicsweden.se/blog/category/nyheter ga feil |
+| Sverige | SLU Epok (Ekofakta) | universitet | https://ekofakta.se/nyheter | Lest 1.12.2026 |
+| Sverige | Ekologiska Lantbrukarna | interesseorganisasjon | https://www.ekolantbruk.se/nyheter | Lest 1.12.2026. Oversikten viser dag og måned uten årstall. Konferansen Ekodagarna har egen side: https://www.ekolantbruk.se/ekodagarna |
+| Finland | Pro Luomu | bransjeorganisasjon | https://proluomu.fi/ajankohtaista/ og arrangementer på https://proluomu.fi/category/tapahtumat/ | Lest 1.12.2026 (finsk) |
+| Island | Vottunarstofan Tún | kontrollorgan | https://www.tun.is | Lest 1.12.2026. Nettstedet har ingen nyhetsside |
+| Europa | FiBL | forskningsinstitutt | https://www.fibl.org/en/info-centre/news-archive | Lest 1.12.2026. Søk opp hver sak. Første side av arrangementskalenderen lot seg ikke åpne |
+| Europa | IFOAM Organics Europe | paraplyorganisasjon | https://www.organicseurope.bio/news/ | Lot seg ikke lese 1.12.2026: siden viste gammelt innhold (nyeste sak fra april 2026) uten lenker. Kongressens nettsted viste en eldre utgave |
+| Europa | TP Organics | forskningsplattform | https://tporganics.eu | Lest 1.12.2026. Viste bare innhold fra 2024 |
+| Internasjonalt | IFOAM – Organics International | paraplyorganisasjon | https://www.ifoam.bio/news-and-press | Lest 1.12.2026. Søk opp hver sak |
+| Internasjonalt | Organic Trade Association (USA) | bransjeorganisasjon | https://ota.com/about-ota/press-releases og https://ota.com/news-center | Lest 1.12.2026. De nyeste sakene ligger i News Center. Søk opp hver sak |
 
 ### B – til gjennomgang når saken handler om økologisk landbruk
 
 | Område | Kilde | Avsender | Nyhetsside | Merknad |
 |---|---|---|---|---|
-| Norge | Landbruksdirektoratet | offentlig etat | https://www.landbruksdirektoratet.no og https://kommunikasjon.ntb.no | Lest via NTB |
-| Norge | Landbruks- og matdepartementet | departement | https://www.regjeringen.no | Ikke lest systematisk |
-| Norge | Mattilsynet (økologisk regelverk) | offentlig etat | https://www.mattilsynet.no/planter-og-dyrking/okologisk-landbruk | Ikke lest systematisk |
-| Norge | NIBIO | forskningsinstitutt | https://www.nibio.no | Ikke kontrollert |
-| Norge | Norsk Landbruksrådgiving | rådgivingsorganisasjon | https://www.nlr.no | Ikke kontrollert |
-| Norge | SSB | offentlig etat | https://www.ssb.no | Ikke kontrollert |
-| Danmark | Landbrugsstyrelsen | offentlig etat | https://lbst.dk | Ikke lest |
-| Sverige | Jordbruksverket (EKObrev) | offentlig etat | https://jordbruksverket.se/ekobrev | Ikke lest |
-| Sverige | Länsstyrelsen (nyhetsbrevet Ekologiskt lantbruk) | offentlig etat | https://www.lansstyrelsen.se | Ikke lest |
-| Finland | Ruokavirasto | offentlig etat | https://www.ruokavirasto.fi | Ikke lest |
-| Finland | Maa- ja metsätalousministeriö | departement | https://valtioneuvosto.fi | Ikke lest |
+| Norge | Landbruksdirektoratet | offentlig etat | https://www.landbruksdirektoratet.no/nb/nyhetsrom og https://kommunikasjon.ntb.no | Nyhetsrommet lest 1.12.2026 |
+| Norge | Landbruks- og matdepartementet | departement | https://www.regjeringen.no | Nyhetslisten lot seg ikke lese 1.12.2026. Søkt opp |
+| Norge | Mattilsynet (økologisk regelverk) | offentlig etat | https://www.mattilsynet.no/planter-og-dyrking/okologisk-landbruk | Lot seg ikke lese 1.12.2026 |
+| Norge | NIBIO | forskningsinstitutt | https://www.nibio.no/nyheter | Lest 1.12.2026 |
+| Norge | Norsk Landbruksrådgiving | rådgivingsorganisasjon | https://www.nlr.no/nyhetsarkiv og kalenderen https://www.nlr.no/kalender | Lest 1.12.2026. Av kalenderen ble bare første side lest |
+| Norge | SSB | offentlig etat | https://www.ssb.no | Søkt opp 1.12.2026. Nyeste sak om økologisk jordbruk var fra 1.7.2026 |
+| Danmark | Landbrugsstyrelsen | offentlig etat | https://lbst.dk | Lot seg ikke lese 1.12.2026: nyhetslisten (https://lbst.dk/alle-nyheder/faglige-meddelelser/2026) viste ingen saker |
+| Sverige | Jordbruksverket (EKObrev) | offentlig etat | https://jordbruksverket.se/ekobrev | Lest 1.12.2026. Siden har ingen daterte saker; nyhetsbrevet sendes på e-post |
+| Sverige | Länsstyrelsen (nyhetsbrevet Ekologiskt lantbruk) | offentlig etat | https://www.lansstyrelsen.se | Søkt opp 1.12.2026. Nyeste nummer i søketreffene var nr. 4 2026, fra 19.10.2026 |
+| Finland | Ruokavirasto | offentlig etat | https://www.ruokavirasto.fi/teemat/luomu/ | Lest 1.12.2026 |
+| Finland | Maa- ja metsätalousministeriö | departement | https://valtioneuvosto.fi | Lot seg ikke lese 1.12.2026 |
 | Finland | Luke | forskningsinstitutt | https://www.luke.fi | Ikke lest |
-| Island | Atvinnuvegaráðuneytið | departement | https://www.stjornarradid.is | Lest via søk |
-| Europa | Rådet for Den europeiske union | EU-institusjon | https://www.consilium.europa.eu | Pressemeldinger ble ikke funnet med lenke |
-| Europa | Europakommisjonen (DG AGRI) | EU-institusjon | https://agriculture.ec.europa.eu/news_en | Lot seg ikke lese |
+| Island | Atvinnuvegaráðuneytið | departement | https://www.stjornarradid.is/efst-a-baugi/frettir/ | Lest 1.12.2026. Listen viser saker fra alle departementene |
+| Europa | Rådet for Den europeiske union | EU-institusjon | https://www.consilium.europa.eu/en/policies/organic-farming-1/ | Lest 1.12.2026. Temasiden om økologisk landbruk lenker til pressemeldingene |
+| Europa | Europakommisjonen (DG AGRI) | EU-institusjon | https://agriculture.ec.europa.eu/farming/organic-farming/future-organics_en | Temasiden lest 1.12.2026. Nyhetssiden (https://agriculture.ec.europa.eu/news_en) lot seg ikke åpne |
 | Internasjonalt | FAO | FN-organisasjon | https://www.fao.org | Ikke lest |
 | Internasjonalt | USDA National Organic Program | offentlig etat | https://www.ams.usda.gov | Ikke lest |
 
