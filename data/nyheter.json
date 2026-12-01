@@ -20,6 +20,12 @@
       "omtale": "FiBL og sørkoreanske landbruksmyndigheter prøver ut kombinasjoner av klimatiltak på fire demonstrasjonsgårder som drives av unge bønder. Prosjektet varer til 2028 og har ikke lagt fram resultater ennå."
     },
     {
+      "dato": "2026-11-24", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Politikk og støtte", "sprak": "da",
+      "tittel": "Lovet analyse af lavere moms på økologi blev aldrig lavet",
+      "url": "https://okonu.dk/politik-og-udvikling/aftale-om-foedevaremoms-lovede-analyse-af-nulmoms-paa-oekologi-men-analysen-blev-aldrig-lavet",
+      "omtale": "Den danske fødevareavtalen fra januar lovet en analyse av lavere eller ingen moms på økologiske varer, men analysen ble aldri laget, skriver Økologisk Nu. Ifølge nettavisen viser skatteministeriet til at rammene for arbeidet falt bort da en ny regjering tiltrådte. Økologisk Landsforening mener EUs momsdirektiv åpner for lavere moms på økologiske varer."
+    },
+    {
       "dato": "2026-11-24", "omrade": "Sverige", "kilde": "KRAV", "avsender": "merkeordning", "tema": "Regelverk", "sprak": "sv",
       "tittel": "KRAV bygger framtidens certifiering – inleder AI-pilot",
       "url": "https://www.mynewsdesk.com/se/krav/pressreleases/krav-bygger-framtidens-certifiering-inleder-ai-pilot-3481555",
@@ -135,6 +141,13 @@
   ],
   "arrangementer": [
     {
+      "fra": "2026-10-13", "til": "2026-12-08", "tid": "tirsdager fra kl. 18", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Norsk Landbruksrådgiving", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon",
+      "tittel": "Webinarserie: Allsidig økologisk grønnsaks- og markedshagedyrking",
+      "url": "https://www.nlr.no/kalender/2026/10/default/webinarserie-allsidig-intensiv-okologisk-gronnsaksdyrking-markedshagedyrking",
+      "omtale": "Webinarserie over sju kvelder. De to siste er 1. desember (kålvekster og salat) og 8. desember (gulrot, andre rotvekster og løkvekster). Påmeldingsfristen var 11. oktober."
+    },
+    {
       "fra": "2026-12-03", "til": "2026-12-03", "tid": "kl. 10–15", "sted": "Kvithammar i Stjørdal", "format": "Fysisk", "omrade": "Norge",
       "arrangor": "NORSØK og Norsk Landbruksrådgiving", "kilde": "NORSØK", "avsender": "forskningssenter",
       "tittel": "Meld deg på samling for økobønder i Trøndelag: Slik kan du selge mer lokalt",
@@ -186,6 +199,13 @@
       "tittel": "Ekodagarna 2027",
       "url": "https://www.ekolantbruk.se/ekodagarna",
       "omtale": "Den årlige konferansen til Ekologiska Lantbrukarna, med temadag, studiebesøk og foreningens årsmøte 18. mars. Påmeldingsfrist 5. februar."
+    },
+    {
+      "fra": "2027-06-08", "til": "2027-06-10", "sted": "Kaunas", "format": "Fysisk", "omrade": "Europa", "hvor": "Litauen",
+      "arrangor": "IFOAM Organics Europe", "kilde": "IFOAM Organics Europe", "avsender": "paraplyorganisasjon", "sprak": "en",
+      "tittel": "European Organic Congress 2027",
+      "url": "https://www.europeanorganiccongress.bio/",
+      "omtale": "Årlig kongress om politikk og utvikling for økologisk landbruk i Europa. Dato og sted er hentet fra søketreff og er ikke kontrollert mot kongressens egen side."
     },
     {
       "fra": "2027-06-16", "til": "2027-06-17", "sted": "Amelinghausen ved Lüneburg", "format": "Fysisk", "omrade": "Europa", "hvor": "Tyskland",
