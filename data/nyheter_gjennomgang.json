@@ -7,8 +7,33 @@
       "tittel": "European Organic Congress 2027",
       "url": "https://www.europeanorganiccongress.bio/",
       "omtale": "Årlig kongress om politikk og utvikling for økologisk landbruk i Europa. Arrangøren venter over 250 deltakere.",
-      "hvorfor": "Kilden står på listen, men dato og sted (8.–10. juni 2027 i Kaunas) er bare sett i søketreff fra kongressens nettsted. Selve siden viste en eldre utgave da den ble åpnet 30.11.2026.",
+      "hvorfor": "Kilden står på listen, men dato og sted (8.–10. juni 2027 i Kaunas) er bare sett i søketreff fra kongressens nettsted. Selve siden viste en eldre utgave da den ble åpnet 30.11. og 1.12.2026.",
       "raad": "Publiser når dato og sted er bekreftet på kongressens nettsted."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-01", "dato": "2026-11-19", "omrade": "Norge", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon", "tema": "Forskning og kunnskap",
+      "tittel": "Gårdsreportasjer om strategier mot høymole",
+      "url": "https://www.nlr.no/nyhetsarkiv/default/2026/gardsreportasjer-om-strategier-mot-hoymole",
+      "omtale": "NLR har lagt ut fem gårdsreportasjer fra et prosjekt om ikke-kjemisk kontroll av høymole i økologisk og konvensjonelt landbruk. NORSØK og NLR besøkte gårder i Steigen, Levanger, Tingvoll, Stryn og Lyngdal i vekstsesongen 2025.",
+      "hvorfor": "Kilden er i gruppe B. Saken gjelder både økologisk og konvensjonell drift, og den sier ikke hvor mange av de fem gårdene som er økologiske.",
+      "raad": "Publiser. Ikke-kjemisk kontroll av høymole er et kjernetema i økologisk drift, og NORSØK er med i prosjektet."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-01", "dato": "2026-11-24", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Politikk og støtte", "sprak": "da",
+      "tittel": "Lovet analyse af lavere moms på økologi blev aldrig lavet",
+      "url": "https://okonu.dk/politik-og-udvikling/aftale-om-foedevaremoms-lovede-analyse-af-nulmoms-paa-oekologi-men-analysen-blev-aldrig-lavet",
+      "omtale": "Den danske fødevareavtalen fra januar lovet en analyse av lavere eller ingen moms på økologiske varer, men analysen ble aldri laget, skriver Økologisk Nu. Ifølge nettavisen viser skatteministeriet til at rammene for arbeidet falt bort da en ny regjering tiltrådte. Økologisk Landsforening mener EUs momsdirektiv åpner for lavere moms på økologiske varer.",
+      "hvorfor": "Funnet i åpent nettsøk (gruppe C). Økologisk Nu utgis av Økologisk Landsforening, men har egen redaksjon og står ikke på kildelisten.",
+      "raad": "Publiser. Saken handler om dansk økologipolitikk og kan leses uten abonnement."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-01", "fra": "2026-10-13", "til": "2026-12-08", "tid": "tirsdager fra kl. 18", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Norsk Landbruksrådgiving", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon",
+      "tittel": "Webinarserie: Allsidig økologisk grønnsaks- og markedshagedyrking",
+      "url": "https://www.nlr.no/kalender/2026/10/default/webinarserie-allsidig-intensiv-okologisk-gronnsaksdyrking-markedshagedyrking",
+      "omtale": "Webinarserie over sju kvelder. De to siste er 1. desember (kålvekster og salat) og 8. desember (gulrot, andre rotvekster og løkvekster).",
+      "hvorfor": "Kilden er i gruppe B. Serien startet 13. oktober, og påmeldingsfristen var 11. oktober.",
+      "raad": "Forkast. Påmeldingsfristen er ute, og siste kveld er 8. desember."
     }
   ],
   "forkastet": [

@@ -1,11 +1,17 @@
 {
-  "oppdatert": "2026-11-30",
+  "oppdatert": "2026-12-01",
   "nyheter": [
     {
       "dato": "2026-11-29", "omrade": "Danmark", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "tema": "Politikk og støtte", "sprak": "da",
       "tittel": "Finansloven 2027 bliver historisk for økologien",
       "url": "https://via.ritzau.dk/pressemeddelelse/15316509/finansloven-2027-bliver-historisk-for-okologien?lang=da",
       "omtale": "Den danske finanslovsavtalen for 2027 gir Fonden for Økologisk Landbrug 10 millioner danske kroner ekstra i året i 2027–2030, og Det Økologiske Spisemærke får fast bevilgning. Avtalen har også penger til eksportarbeid for økologiske varer."
+    },
+    {
+      "dato": "2026-11-27", "omrade": "Norge", "kilde": "Debio", "avsender": "kontrollorgan", "tema": "Marked",
+      "tittel": "Positive signaler",
+      "url": "https://debio.no/nyheter/positive-signaler/",
+      "omtale": "Debio melder om en netto økning på 67 innmeldte landbruksvirksomheter nå mot slutten av året, mot 24 før sommeren. Ifølge foreløpige tall er grovfôr og sau de største gruppene blant de nye, fulgt av grønnsaker og markedshager."
     },
     {
       "dato": "2026-11-25", "omrade": "Internasjonalt", "hvor": "Sveits og Sør-Korea", "kilde": "FiBL", "avsender": "forskningsinstitutt", "tema": "Forskning og kunnskap", "sprak": "en",
@@ -36,6 +42,12 @@
       "tittel": "Beyond the label–Key takeaways from the webinar",
       "url": "https://www.ifoam.bio/news/beyond-label-key-takeaways-webinar",
       "omtale": "Rundt 200 deltok på et webinar 19. november om hvordan økologisk landbruk bidrar til bærekraftige matsystemer. Blant hovedpunktene var at langtidsforsøk viser høyere karbonlagring i jord ved økologisk drift."
+    },
+    {
+      "dato": "2026-11-19", "omrade": "Norge", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon", "tema": "Forskning og kunnskap",
+      "tittel": "Gina Digernes fikk Økoprisen Vestland 2026",
+      "url": "https://okologisknorge.no/aktuelt/artikler/2026/gina-digernes-fikk-oekoprisen-vestland-2026/",
+      "omtale": "Gina Digernes ved Sikje småbruk på Bømlo har fått Økoprisen Vestland 2026 for arbeidet med økologisk dyrking, kunnskapsdeling og lokale matprodusenter. Økologisk Vestland delte ut prisen 18. november under «Den store landbruksdebatten» i Bergen."
     },
     {
       "dato": "2026-11-17", "omrade": "Internasjonalt", "hvor": "Egypt", "kilde": "IFOAM – Organics International", "avsender": "paraplyorganisasjon", "tema": "Regelverk", "sprak": "en",
@@ -130,6 +142,13 @@
       "omtale": "Samling for økobønder i Trøndelag om å selge mat lokalt: direkte, gjennom lokale kanaler og til storkjøkken."
     },
     {
+      "fra": "2026-12-04", "til": "2026-12-04", "tid": "kl. 10–16", "sted": "Universitetet i Innlandet, Blæstad (Ridabu)", "format": "Fysisk", "omrade": "Norge",
+      "arrangor": "Økologisk Innlandet, med NLR og Statsforvalteren i Innlandet", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Spennende dagsseminar på Blæstad!",
+      "url": "https://okologisknorge.no/aktuelt/artikler/2026/spennende-dagsseminar-paa-blaestad/",
+      "omtale": "Dagsseminaret «10 % – drøm eller virkelighet?» handler om økologisk korn, verdikjeden og matberedskap i Innlandet. Åpent for alle, påmeldingsfrist 1. desember."
+    },
+    {
       "fra": "2026-12-10", "til": "2026-12-10", "sted": "Digitalt", "format": "Digitalt", "omrade": "Danmark",
       "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Webinar: Økologisk Græskød – koncept og markedspotentiale",
@@ -160,6 +179,13 @@
       "tittel": "BIOFACH 2027",
       "url": "https://okologi.dk/arrangementer/biofach-2027/",
       "omtale": "Verdens største økologimesse. Økologisk Landsforening og Bio Aus Dänemark står bak den danske fellesstanden."
+    },
+    {
+      "fra": "2027-03-16", "til": "2027-03-18", "sted": "Frösö Park Hotel ved Östersund", "format": "Fysisk", "omrade": "Sverige",
+      "arrangor": "Ekologiska Lantbrukarna", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Ekodagarna 2027",
+      "url": "https://www.ekolantbruk.se/ekodagarna",
+      "omtale": "Den årlige konferansen til Ekologiska Lantbrukarna, med temadag, studiebesøk og foreningens årsmøte 18. mars. Påmeldingsfrist 5. februar."
     },
     {
       "fra": "2027-06-16", "til": "2027-06-17", "sted": "Amelinghausen ved Lüneburg", "format": "Fysisk", "omrade": "Europa", "hvor": "Tyskland",
