@@ -8,6 +8,91 @@
       "omtale": "NLR har lagt ut fem gårdsreportasjer fra et prosjekt om ikke-kjemisk kontroll av høymole i økologisk og konvensjonelt landbruk. NORSØK og NLR besøkte gårder i Steigen, Levanger, Tingvoll, Stryn og Lyngdal i vekstsesongen 2025.",
       "hvorfor": "Kilden er i gruppe B. Saken gjelder både økologisk og konvensjonell drift, og den sier ikke hvor mange av de fem gårdene som er økologiske.",
       "raad": "Publiser. Ikke-kjemisk kontroll av høymole er et kjernetema i økologisk drift, og NORSØK er med i prosjektet."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-02", "dato": "2026-11-24", "omrade": "Europa", "hvor": "EU", "kilde": "Europaparlamentet", "avsender": "EU-institusjon", "tema": "Regelverk", "sprak": "en",
+      "tittel": "MEPs support new measures to protect the EU's organic agriculture sector",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48968/meps-support-new-measures-to-protect-the-eu-s-organic-agriculture-sector",
+      "omtale": "Europaparlamentet godkjente 24. november endringene i EUs økologiforordning med 486 mot 39 stemmer; 140 avsto. Importerte varer kan bare bruke EUs økologilogo når de oppfyller likeverdige krav, og små virksomheter som selger uemballerte økologiske varer direkte til forbruker, kan slippe sertifisering ved salg opp til 10 000 kilo og omsetning under 40 000 euro i året. Rådet må godkjenne teksten formelt før den trer i kraft.",
+      "hvorfor": "Kilden står ikke på kildelisten. Saken kom fram i åpent nettsøk, etter at forsiden til IFOAM Organics Europe viste en uttalelse om vedtaket som ikke lot seg åpne.",
+      "raad": "Publiser. Vedtaket følger opp den foreløpige enigheten som er omtalt fra Pro Luomu 22.10, og økologiforordningen gjelder også i Norge gjennom EØS-avtalen."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-02", "dato": "2026-11-25", "omrade": "Danmark", "kilde": "Styrelsen for Grøn Arealomlægning og Vandmiljø", "avsender": "offentlig etat", "tema": "Regelverk", "sprak": "da",
+      "tittel": "Vejledning om økologisk jordbrugsproduktion er nu i høring",
+      "url": "https://www.sgav.dk/alle-nyheder/nyheder/2026/nov/vejledning-om-oekologisk-jordbrugsproduktion-er-nu-i-hoering",
+      "omtale": "Den danske veiledningen om økologisk jordbruksproduksjon for 2027 er sendt på høring, med frist 14. desember. Den har endringer og presiseringer, blant annet i styrelsens praksis og i vedlegget om uorganisk mikronæringsgjødsel. Noen av endringene følger av forslaget om å forenkle EUs økologiforordning, og styrelsen opplyser at det kan komme flere justeringer.",
+      "hvorfor": "Kilden står ikke på kildelisten. Saken kom fram i åpent nettsøk.",
+      "raad": "Publiser. Saken handler tydelig om økologisk regelverk i Danmark. Nyhetslisten til Landbrugsstyrelsen, som står i gruppe B, viste ingen saker for 2026."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-02", "dato": "2026-11-30", "omrade": "Sverige", "kilde": "SLU Epok (Ekofakta)", "avsender": "universitet", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Gamla ärtsorter odlade som förr kan vara framtidens proteingrödor",
+      "url": "https://ekofakta.se/nyheter/2026-11-30/gamla-aertsorter-odlade-som-foerr-kan-vara-framtidens-proteingroedor",
+      "omtale": "En doktoravhandling av Dylan Wallman ved SLU viser at eldre ertesorter dyrket sammen med åkerbønne kan gi minst like høy frø- og biomasseavling som moderne sorter. Sortene ble funnet i genbanker og hos grupper som bytter frø.",
+      "hvorfor": "Kilden er i gruppe A, men økologisk nevnes bare i forbifarten, og saken sier ikke om forsøkene var økologiske.",
+      "raad": "Publiser. Samdyrking av erter og åkerbønner er aktuelt i økologisk planteproduksjon."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-02", "dato": "2026-11-30", "omrade": "Sverige", "kilde": "SLU Epok (Ekofakta)", "avsender": "universitet", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Virtuella stängsel som verktyg för naturvård i naturbetesmarker – ny studie från projektet BLANDSKAP",
+      "url": "https://ekofakta.se/nyheter/2026-11-30/virtuella-staengsel-som-verktyg-foer-naturvaard-i-naturbetesmarker-ny-studie-fraan-projektet-blandskap",
+      "omtale": "Prosjektet BLANDSKAP ved SLU har undersøkt virtuelle gjerder, der beitedyr med GPS-halsbånd holdes innenfor digitale grenser, som verktøy for naturvern i naturbeitemark. Forskerne kombinerte GPS-data om storfeets bevegelser med dronebilder av vegetasjonen og tellinger av blomstrende planter og pollinerende insekter.",
+      "hvorfor": "Kilden er i gruppe A, men saken nevner ikke økologisk landbruk.",
+      "raad": "Forkast. Saken handler om naturbeite og naturvern, ikke om økologisk drift."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-02", "dato": "2026-11-30", "omrade": "Sverige", "kilde": "SLU Epok (Ekofakta)", "avsender": "universitet", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Ny rapport: Restaurering av naturbetesmarker – Exempel från Skåne med fokus på lantbrukarnas erfarenheter",
+      "url": "https://ekofakta.se/nyheter/2026-11-30/ny-rapport-restaurering-av-naturbetesmarker-exempel-fraan-skaane-med-fokus-paa-lantbrukarnas-erfarenheter",
+      "omtale": "En rapport fra SustAinimal tar for seg tolv gårder i Skåne som har restaurert naturbeitemark. Mange av bøndene ønsker mer beiteareal, men restaureringen er kostbar og arbeidskrevende.",
+      "hvorfor": "Kilden er i gruppe A, men saken nevner ikke økologisk landbruk.",
+      "raad": "Forkast. Saken handler om naturbeite og naturvern, ikke om økologisk drift."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-02", "fra": "2026-12-06", "til": "2026-12-06", "tid": "kl. 12–15", "sted": "Søndre Sandås ved Sognsvann, Oslo", "format": "Fysisk", "omrade": "Norge",
+      "arrangor": "Naturvernforbundet i Oslo og Akershus", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Naturens Julemarked",
+      "url": "https://okologisknorge.no/hva-skjer/desember/naturens-julemarked/",
+      "omtale": "Julemarked der Oslo og Omegn økologiske hagebrukslag har stand med salg og informasjon om dyrking, lagring og frøsanking.",
+      "hvorfor": "Kilden er i gruppe A, men arrangementet er et julemarked for publikum der bare en liten del handler om økologisk dyrking. Arrangørens egen side er ikke lest.",
+      "raad": "Forkast. Markedet holdes søndag 6. desember, så det må avgjøres før helgen hvis det skal med."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-02", "fra": "2026-12-07", "til": "2026-12-07", "tid": "kl. 12.30–13.30", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Hushållningssällskapet Västra", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Ekologisk certifiering för djurhållare",
+      "url": "https://www.ekolantbruk.se/aktiviteter/ekologisk-certifiering-for-djurhallare",
+      "omtale": "Nettmøte for husdyrbønder som vurderer å legge om til økologisk drift. Påmeldingsfrist 7. desember kl. 12.",
+      "hvorfor": "Kilden er i gruppe A, men arrangøren er en annen, og dato og tid er ikke bekreftet på arrangørens egen side, som ikke lot seg åpne.",
+      "raad": "Publiser. Digitale arrangementer fra Norden skal med etter arrangementsregelen, og opplysningene står på arrangementssiden hos Ekologiska Lantbrukarna."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-02", "fra": "2026-12-09", "til": "2026-12-09", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Jordbruksverket", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Vad kostar vallen egentligen?",
+      "url": "https://www.ekolantbruk.se/aktiviteter/vad-kostar-vallen-egentligen",
+      "omtale": "Digitalt arbeidsmøte om kostnadene ved eng i økologisk produksjon. Påmeldingsfrist 7. desember.",
+      "hvorfor": "Kilden er i gruppe A, men arrangøren er en annen, og dato og tid er ikke bekreftet på arrangørens egen side, som ikke lot seg åpne.",
+      "raad": "Publiser. Digitale arrangementer fra Norden skal med etter arrangementsregelen, og opplysningene står på arrangementssiden hos Ekologiska Lantbrukarna."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-02", "fra": "2026-12-15", "til": "2026-12-15", "tid": "kl. 13–14", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Hushållningssällskapet Västra", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Ekologisk certifiering för grönsaksodlare",
+      "url": "https://www.ekolantbruk.se/aktiviteter/ekologisk-certifiering-for-gronsaksodlare",
+      "omtale": "Nettmøte for grønnsaksdyrkere som vurderer å legge om til økologisk drift. Påmeldingsfrist 14. desember.",
+      "hvorfor": "Kilden er i gruppe A, men arrangøren er en annen, og dato og tid er ikke bekreftet på arrangørens egen side, som ikke lot seg åpne.",
+      "raad": "Publiser. Digitale arrangementer fra Norden skal med etter arrangementsregelen, og opplysningene står på arrangementssiden hos Ekologiska Lantbrukarna."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-02", "fra": "2027-01-21", "til": "2027-01-21", "tid": "kl. 10–15", "sted": "Kulturhuset i Ytterjärna", "format": "Fysisk", "omrade": "Sverige",
+      "arrangor": "Ikke oppgitt", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "En hållbar framtid är möjlig - seminarie",
+      "url": "https://www.ekolantbruk.se/aktiviteter/en-hallbar-framtid-ar-mojlig-seminarie",
+      "omtale": "Seminar der Hans-Martin Krause fra FiBL legger fram resultater fra 45 år med DOK-forsøket, som sammenligner biodynamisk, økologisk og konvensjonell drift.",
+      "hvorfor": "Kilden er i gruppe A, men arrangøren er ikke oppgitt på siden. Lenken videre går til demeter.se, som ikke lot seg åpne.",
+      "raad": "Publiser. Fagseminar om et langvarig forsøk med økologisk drift. Arrangøren er ikke bekreftet, og seminaret holdes først 21. januar."
     }
   ],
   "forkastet": [
