@@ -75,8 +75,9 @@ Biblioteket samler **norske publikasjoner om økologisk landbruk**:
 partnere. Skriv «Utenlandsk:» først i `hvorfor`.
 
 **Tas ikke med:** nyheter og pressemeldinger uten et dokument bak (dem tar nyhetsagenten), arrangementer,
-reklame og salgsmateriell, stillingsannonser, rene medlemssaker, prosjektbeskrivelser uten resultater, og
-publikasjoner der økologisk bare er nevnt i forbifarten.
+reklame og salgsmateriell, stillingsannonser, rene medlemssaker, prosjektbeskrivelser uten resultater,
+presentasjoner og foredrag (lysbilder lagt ut etter et møte eller en konferanse), og publikasjoner der
+økologisk bare er nevnt i forbifarten. Presentasjoner nevnes heller ikke i rapporten.
 
 Er du i tvil, foreslå publikasjonen og skriv hva du er usikker på i `raad`.
 
