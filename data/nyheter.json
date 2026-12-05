@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-04",
+  "oppdatert": "2026-12-05",
   "nyheter": [
     {
       "dato": "2026-12-02", "omrade": "Finland", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "fi",
@@ -215,6 +215,13 @@
       "tittel": "Spennende dagsseminar på Blæstad!",
       "url": "https://okologisknorge.no/aktuelt/artikler/2026/spennende-dagsseminar-paa-blaestad/",
       "omtale": "Dagsseminaret «10 % – drøm eller virkelighet?» handler om økologisk korn, verdikjeden og matberedskap i Innlandet. Åpent for alle, påmeldingsfrist 1. desember."
+    },
+    {
+      "fra": "2026-12-06", "til": "2026-12-06", "tid": "kl. 12–15", "sted": "Søndre Sandås, Sognsveien 231, Oslo", "format": "Fysisk", "omrade": "Norge",
+      "arrangor": "Naturvernforbundet i Oslo og Akershus, med Oslo og Omegn økologiske hagebrukslag", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Naturens Julemarked",
+      "url": "https://okologisknorge.no/hva-skjer/desember/naturens-julemarked/",
+      "omtale": "Julemarked på den tidligere husmannsplassen Søndre Sandås ved Sognsvann, med boder fra natur- og miljøorganisasjoner. Oslo og Omegn økologiske hagebrukslag har stand."
     },
     {
       "fra": "2026-12-07", "til": "2026-12-07", "tid": "kl. 12.30–13.30", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",

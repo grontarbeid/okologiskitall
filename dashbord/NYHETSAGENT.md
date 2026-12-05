@@ -84,6 +84,14 @@ publisert fra en annen kilde. Har en annen kilde samme sak, legges den til som �
   https://www.europeanorganiccongress.bio/ (IFOAM Organics Europe),
   https://tporganics.eu/organic-innovation-days/ (TP Organics), og arrangementer som omtales på
   nyhetssidene til de andre kildene i gruppe A og B.
+- Kalenderen til Økologisk Norge, https://okologisknorge.no/hva-skjer/, skal også følges. Eieren ba
+  om det 5.12.2026. Arrangementer som står der, regnes som relevante og legges rett ut, også
+  publikumsarrangementer der økologisk dyrking bare er en del av programmet (eksempel: Naturens
+  Julemarked 6.12.2026). Sidene under /hva-skjer/ lar seg ikke åpne med WebFetch, fordi nettstedet
+  ikke tillater automatisk lesing der. Søk opp arrangementene i stedet, og legg dem bare ut når dato
+  og sted er bekreftet i søketreff fra Økologisk Norge eller hos arrangøren. Ikke prøv å hente
+  sidene på andre måter. Det som ikke lar seg bekrefte, går til gjennomgang med lenke, så eieren
+  kan se på det selv.
 - Arrangementer fra kilder utenfor A går til gjennomgang. Det samme gjør arrangementer der dato
   eller sted ikke lar seg bekrefte på arrangørens egen side.
 - Et arrangement tas bort når det er holdt.
@@ -129,7 +137,7 @@ saken må finnes i et søk før den kan leses.
 | Område | Kilde | Avsender | Nyhetsside | Merknad |
 |---|---|---|---|---|
 | Norge | NORSØK | forskningssenter | https://www.norsok.no/nyheter og forsiden https://www.norsok.no | Lest 1.12.2026 via forsiden, som viser de nyeste sakene. Nyhetslisten lot seg ikke åpne |
-| Norge | Økologisk Norge | interesseorganisasjon | https://okologisknorge.no/aktuelt/artikler/2026/ (bytt årstall ved årsskiftet) og https://www.mynewsdesk.com/no/okologisknorge/pressreleases | Lest 1.12.2026. Egne saker ligger på okologisknorge.no. Oversikten viser ikke dato, så de øverste sakene må åpnes. Mynewsdesk har ikke hatt nye saker siden september 2026 |
+| Norge | Økologisk Norge | interesseorganisasjon | https://okologisknorge.no/aktuelt/artikler/2026/ (bytt årstall ved årsskiftet) og https://www.mynewsdesk.com/no/okologisknorge/pressreleases | Lest 1.12.2026. Egne saker ligger på okologisknorge.no. Oversikten viser ikke dato, så de øverste sakene må åpnes. Mynewsdesk har ikke hatt nye saker siden september 2026. Arrangementskalenderen https://okologisknorge.no/hva-skjer/ lar seg ikke åpne med WebFetch, se «Arrangementer» |
 | Norge | Debio | kontrollorgan | https://debio.no/nyheter/ | Lest 1.12.2026. Mynewsdesk-siden (https://www.mynewsdesk.com/no/debio) lot seg ikke lese |
 | Danmark | Økologisk Landsforening | interesseorganisasjon | https://via.ritzau.dk/nyhedsrum/13559491/okologisk-landsforening/r og https://okologi.dk/arrangementer/ | Lest 1.12.2026. Sidene til de enkelte arrangementene lot seg ikke åpne fra kalenderen; søk opp hver sak |
 | Sverige | KRAV | merkeordning | https://www.krav.se/aktuellt/ og https://www.krav.se/press/ | Lest 1.12.2026. De samme sakene ligger på Mynewsdesk (https://www.mynewsdesk.com/se/krav), der listen manglet de nyeste. Sammenlign tittel og dato, ikke bare lenke, så samme sak ikke legges inn to ganger |
