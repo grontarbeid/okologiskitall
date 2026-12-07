@@ -1,6 +1,31 @@
 {
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
-  "saker": [],
+  "saker": [
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-07", "dato": "2026-11-25", "omrade": "Europa", "hvor": "EU", "kilde": "IFOAM Organics Europe", "avsender": "paraplyorganisasjon", "tema": "Politikk og støtte", "sprak": "en",
+      "tittel": "EU research and innovation framework takes shape: European Parliament vote moves Horizon Europe and ECF closer to negotiations.",
+      "url": "https://www.organicseurope.bio/news/eu-research-and-innovation-framework-takes-shape/",
+      "omtale": "Europaparlamentets industri-, forsknings- og energikomité (ITRE) vedtok 10. november sin posisjon om forskningsprogrammet Horizon Europe og konkurransekraftfondet ECF for 2028–2034. Særprogrammet for Horizon Europe nevner agroøkologi og økologiske driftsformer, og landbruksforskningen skal minst beholde sin andel av midlene, noe TP Organics anslår til rundt 7 milliarder euro. Forhandlingene mellom Parlamentet, Rådet og Kommisjonen gjenstår.",
+      "hvorfor": "Kilden er i gruppe A, men bare en liten del av saken handler om økologisk landbruk. Resten gjelder forskningsprogrammet og budsjettet generelt.",
+      "raad": "Publiser. Saken gjelder rammene for landbruksforskningen i EU 2028–2034, og økologiske driftsformer er nevnt i programmet. Forkast hvis nyhetene skal holdes til saker som i hovedsak handler om økologisk."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-07", "dato": "2026-12-03", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Dyrt foder og store pladskrav presser økonomien bag den økologiske slagtekylling",
+      "url": "https://okonu.dk/mark-og-stald/dyrt-foder-og-stort-pladskrav-presser-oekonomien-bag-den-oekologiske-slagtekylling",
+      "omtale": "Danske produsenter av økologisk slaktekylling har vanskelig for å oppnå tilfredsstillende inntjening, ifølge en gjennomgang fra Innovationscenter for Økologisk Landbrug som Økologisk Nu omtaler. Dekningsbidraget per kvadratmeter er 615 danske kroner i et økologisk kyllinghus, mot typisk 1 212 kroner i et konvensjonelt. Dyrt økologisk fôr og større plasskrav oppgis som hovedårsakene.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon.",
+      "raad": "Publiser. Saken har tall for økonomien i økologisk slaktekyllingproduksjon og oppgir kilden. Redaktøren godkjente en sak fra Økologisk Nu 1.12.2026."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-07", "dato": "2026-12-06", "omrade": "Sverige", "kilde": "Land", "avsender": "landbruksavis", "tema": "Marked", "sprak": "sv",
+      "tittel": "Rusning efter ekoäpplen: ”Vi hade gärna sålt två månader till”",
+      "url": "https://www.land.se/lantbruk/ekonomi/a/rusning-efter-ekoapplen",
+      "omtale": "Salget av økologisk mat øker igjen i Sverige, skriver Land. KRAV-produsentene Elin og Tony Åhlund forteller at kjøttet selges raskere, og at epleavlingen ventes å være utsolgt i desember.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Bare ingressen lot seg lese.",
+      "raad": "Forkast. Gårdsreportasje uten tall, og bare ingressen er lest. Markedsutviklingen i Sverige er dekket av saken fra KRAV 3. november."
+    }
+  ],
   "forkastet": [
     {
       "forkastet": "2026-11-30", "kilde": "Driva",

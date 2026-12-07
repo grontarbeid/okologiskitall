@@ -44,20 +44,20 @@
       <h1 class="oko-title">Nyheter om økologisk landbruk</h1>
     </div>
     <p class="oko-lede">Nytt om økologisk landbruk i Norge, Norden, Europa og resten av verden, hentet fra organisasjoner, forskningsmiljøer og myndigheter. Hver sak har en kort omtale på norsk og lenke til kilden, der hele saken står. Arrangementer har sin egen kategori.</p>
-    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Sist oppdatert <time datetime="2026-12-05">5. desember 2026</time>.</p>
+    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Sist oppdatert <time datetime="2026-12-07">7. desember 2026</time>.</p>
   </header>
 
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">32</span></button>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">15</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">33</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">14</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">32</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">33</span></button>
     <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">8</span></button>
     <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">4</span></button>
-    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">6</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">7</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">3</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
     <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">6</span></button>
@@ -69,8 +69,8 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">32</span></button>
-          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">5</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">33</span></button>
+          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">6</span></button>
           <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">9</span></button>
           <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">5</span></button>
           <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">13</span></button>
@@ -88,6 +88,13 @@
       <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
         <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
         <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="sverige" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-12-04">4. desember 2026</time> · Sverige · KRAV</p>
+            <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/krav/pressreleases/ekobranschen-vaelkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra-3486017" target="_blank" rel="noopener" lang="sv">Ekobranschen välkomnar regeringens livsmedelsambitioner – Ekologiskt kan bidra<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">KRAV, Ekologiska Lantbrukarna og Organic Sweden ønsker i en felles pressemelding velkommen at den nye svenske regjeringen vil lage en langsiktig plan for matproduksjonen, med høyere selvforsyning og flere beitedyr. KRAV mener planen må ha konkrete mål og tiltak for økologisk produksjon, og etterlyser en nasjonal handlingsplan for økologisk, som nesten alle andre EU-land har ifølge organisasjonen. Ekologiska Lantbrukarna ber om tiltak som gjør økologisk drift lønnsom, og Organic Sweden om bedre vilkår for økologisk mat i offentlige innkjøp.</p>
+            <p class="nyh-ogsaa">Samme sak hos <a href="https://www.ekolantbruk.se/nyheter/ekobranschen-valkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra" target="_blank" rel="noopener">Ekologiska Lantbrukarna</a></p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: merkeordning</span></p>
+          </li>
           <li class="nyh-post" data-omrade="finland" data-tema="marked">
             <p class="nyh-meta"><time datetime="2026-12-02">2. desember 2026</time> · Finland · Pro Luomu</p>
             <h3 class="nyh-tittel"><a href="https://proluomu.fi/luomukinkkujen-kysynta-on-ennallaan/" target="_blank" rel="noopener" lang="fi">Luomukinkkujen kysyntä on ennallaan<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
@@ -298,13 +305,6 @@
             <h3 class="nyh-tittel"><a href="https://www.nlr.no/kalender/2026/10/default/webinarserie-allsidig-intensiv-okologisk-gronnsaksdyrking-markedshagedyrking" target="_blank" rel="noopener">Webinarserie: Allsidig økologisk grønnsaks- og markedshagedyrking<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Webinarserie over sju kvelder. De to siste er 1. desember (kålvekster og salat) og 8. desember (gulrot, andre rotvekster og løkvekster). Påmeldingsfristen var 11. oktober.</p>
             <p class="nyh-merker"><span>Digitalt</span><span>Avsender: rådgivingsorganisasjon</span></p>
-          </li>
-          <li class="nyh-post nyh-arr" data-omrade="norge" data-til="2026-12-06">
-            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2026-12-06">Søndag 6. desember 2026, kl. 12–15</time><span>Søndre Sandås, Sognsveien 231, Oslo</span></p>
-            <p class="nyh-meta">Arrangør: Naturvernforbundet i Oslo og Akershus, med Oslo og Omegn økologiske hagebrukslag · Norge</p>
-            <h3 class="nyh-tittel"><a href="https://okologisknorge.no/hva-skjer/desember/naturens-julemarked/" target="_blank" rel="noopener">Naturens Julemarked<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
-            <p class="nyh-omtale">Julemarked på den tidligere husmannsplassen Søndre Sandås ved Sognsvann, med boder fra natur- og miljøorganisasjoner. Oslo og Omegn økologiske hagebrukslag har stand.</p>
-            <p class="nyh-merker"><span>Fysisk</span><span>Avsender: interesseorganisasjon</span></p>
           </li>
           <li class="nyh-post nyh-arr" data-omrade="sverige" data-til="2026-12-07">
             <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2026-12-07">Mandag 7. desember 2026, kl. 12.30–13.30</time><span>Digitalt</span></p>
