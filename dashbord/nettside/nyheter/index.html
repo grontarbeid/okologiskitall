@@ -50,17 +50,17 @@
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">33</span></button>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">13</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">38</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">14</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">33</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">38</span></button>
     <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">8</span></button>
-    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">4</span></button>
-    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">7</span></button>
+    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">6</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">8</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">3</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
-    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">6</span></button>
+    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">8</span></button>
     <button type="button" data-omrade="internasjonalt" aria-pressed="false">Internasjonalt <span class="nyh-antall">4</span></button>
   </div>
 
@@ -69,11 +69,11 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">33</span></button>
-          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">6</span></button>
-          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">9</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">38</span></button>
+          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">7</span></button>
+          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">11</span></button>
           <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">5</span></button>
-          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">13</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">15</span></button>
         </div>
       </div>
       <div id="nyh-arr-boks" hidden>
@@ -88,12 +88,36 @@
       <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
         <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
         <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-05">5. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/nemligcom" target="_blank" rel="noopener" lang="da">Økologien bidrager markant til onlinegigants første overskud efter 16 års drift<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Netthandelen Nemlig.com fikk sitt første overskudd, 20 millioner danske kroner før skatt, i regnskapsåret som endte 31. juli, med en omsetning på 3,3 milliarder kroner, skriver Økologisk Nu. Økologiandelen har økt fra 23 til 24 prosent på to år, som ifølge nettavisen er mer enn det dobbelte av snittet i dansk dagligvarehandel. Selskapet har som mål å nå 30 prosent i 2030 og vil øke antallet økologiske varer fra 1 536 til 1 800.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
+          </li>
           <li class="nyh-post" data-omrade="sverige" data-tema="politikk-og-stotte">
             <p class="nyh-meta"><time datetime="2026-12-04">4. desember 2026</time> · Sverige · KRAV</p>
             <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/krav/pressreleases/ekobranschen-vaelkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra-3486017" target="_blank" rel="noopener" lang="sv">Ekobranschen välkomnar regeringens livsmedelsambitioner – Ekologiskt kan bidra<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">KRAV, Ekologiska Lantbrukarna og Organic Sweden ønsker i en felles pressemelding velkommen at den nye svenske regjeringen vil lage en langsiktig plan for matproduksjonen, med høyere selvforsyning og flere beitedyr. KRAV mener planen må ha konkrete mål og tiltak for økologisk produksjon, og etterlyser en nasjonal handlingsplan for økologisk, som nesten alle andre EU-land har ifølge organisasjonen. Ekologiska Lantbrukarna ber om tiltak som gjør økologisk drift lønnsom, og Organic Sweden om bedre vilkår for økologisk mat i offentlige innkjøp.</p>
             <p class="nyh-ogsaa">Samme sak hos <a href="https://www.ekolantbruk.se/nyheter/ekobranschen-valkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra" target="_blank" rel="noopener">Ekologiska Lantbrukarna</a></p>
             <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: merkeordning</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-03">3. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/dyrt-foder-og-stort-pladskrav-presser-oekonomien-bag-den-oekologiske-slagtekylling" target="_blank" rel="noopener" lang="da">Dyrt foder og store pladskrav presser økonomien bag den økologiske slagtekylling<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Danske produsenter av økologisk slaktekylling har vanskelig for å oppnå tilfredsstillende inntjening, ifølge en gjennomgang fra Innovationscenter for Økologisk Landbrug som Økologisk Nu omtaler. Dekningsbidraget per kvadratmeter er 615 danske kroner i et økologisk kyllinghus, mot typisk 1 212 kroner i et konvensjonelt. Dyrt økologisk fôr og større plasskrav oppgis som hovedårsakene.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-02">2. desember 2026</time> · Sverige · Jordbruksverket</p>
+            <h3 class="nyh-tittel"><a href="https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-nollrutans-potential-i-ekologiskt-hostvete" target="_blank" rel="noopener" lang="sv">Nollrutans potential i ekologiskt höstvete<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Jordbruksverket har i årene 2022–2026 målt nitrogenopptaket i ugjødslede nullruter i økologisk høsthvete i Uppsala, Östergötland og Västergötland. Rundt flaggbladstadiet varierte opptaket fra 10 til 72 kilo nitrogen per hektar. Det var lavest etter korn og raps og høyest etter hvitkløver og åkerbønne, og også etter samme forgrøde varierte det mye. Artikkelen anbefaler nullruter på egen gård, og skriver at sjansen for å nå kvalitetskravet på 10,5 prosent protein er størst etter en nitrogenrik forgrøde.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: offentlig etat</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-02">2. desember 2026</time> · Europa (Ungarn) · Jordbruksverket</p>
+            <h3 class="nyh-tittel"><a href="https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-lovkompost-kan-minska-beroendet-av-torv-vid-plantuppdragning" target="_blank" rel="noopener" lang="sv">Lövkompost kan minska beroendet av torv vid plantuppdragning<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Frø av bladgrønnsaker spirte minst like godt i løvkompost som i vanlig oppalsjord i en studie fra det ungarske forskningsinstituttet for økologisk landbruk, som Jordbruksverket omtaler. 105 hobbydyrkere og småskala yrkesdyrkere vurderte over 2 500 frø og rundt 750 planter av grønnkål, knutekål, pak choi og salat. Jordbruksverket skriver at løvkompost kan gjøre grønnsaksdyrkere mindre avhengige av torv, og at resultatene er særlig interessante for økologiske dyrkere.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: offentlig etat</span></p>
           </li>
           <li class="nyh-post" data-omrade="finland" data-tema="marked">
             <p class="nyh-meta"><time datetime="2026-12-02">2. desember 2026</time> · Finland · Pro Luomu</p>
@@ -143,6 +167,12 @@
             <h3 class="nyh-tittel"><a href="https://debio.no/nyheter/positive-signaler/" target="_blank" rel="noopener">Positive signaler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Debio melder om en netto økning på 67 innmeldte landbruksvirksomheter nå mot slutten av året, mot 24 før sommeren. Ifølge foreløpige tall er grovfôr og sau de største gruppene blant de nye, fulgt av grønnsaker og markedshager.</p>
             <p class="nyh-merker"><span>Marked</span><span>Avsender: kontrollorgan</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-11-25">25. november 2026</time> · Europa (EU) · IFOAM Organics Europe</p>
+            <h3 class="nyh-tittel"><a href="https://www.organicseurope.bio/news/eu-research-and-innovation-framework-takes-shape/" target="_blank" rel="noopener" lang="en">EU research and innovation framework takes shape: European Parliament vote moves Horizon Europe and ECF closer to negotiations.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Europaparlamentets industri-, forsknings- og energikomité (ITRE) vedtok 10. november sin posisjon om forskningsprogrammet Horizon Europe og konkurransekraftfondet ECF for 2028–2034. Særprogrammet for Horizon Europe nevner agroøkologi og økologiske driftsformer, og landbruksforskningen skal minst beholde sin andel av midlene, noe TP Organics anslår til rundt 7 milliarder euro. Forhandlingene mellom Parlamentet, Rådet og Kommisjonen gjenstår.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: paraplyorganisasjon</span></p>
           </li>
           <li class="nyh-post" data-omrade="internasjonalt" data-tema="forskning-og-kunnskap">
             <p class="nyh-meta"><time datetime="2026-11-25">25. november 2026</time> · Internasjonalt (Sveits og Sør-Korea) · FiBL</p>
@@ -351,6 +381,13 @@
             <p class="nyh-meta">Arrangør: Økologisk Landsforening · Danmark</p>
             <h3 class="nyh-tittel"><a href="https://okologi.dk/arrangementer/webinar-oekologisk-markedsupdate-dagligvaremarkedet-2026-helaar-plus-q4/" target="_blank" rel="noopener" lang="da">Webinar: Økologisk Markedsupdate - Dagligvaremarkedet 2026 (helår + Q4)<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="norge" data-til="2027-02-04">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-04">Torsdag 4. februar 2027, kl. 11–12</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Statsforvalteren i Østfold, Buskerud, Oslo og Akershus, Debio og Debio Marked · Norge</p>
+            <h3 class="nyh-tittel"><a href="https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/arrangementer-kurs-og-ovelser/2027/02/okologisk-landbruk--sertifisering-regelverk-og-marked/" target="_blank" rel="noopener">Økologisk landbruk – sertifisering, regelverk og marked<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Gratis webinar om grunnleggende økologisk produksjon, sertifisering og omlegging, og status og utvikling i markedet.</p>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: offentlig etat</span></p>
           </li>
           <li class="nyh-post nyh-arr" data-omrade="europa" data-til="2027-02-19">
             <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-16">16.–19. februar 2027</time><span>Nürnberg</span></p>

@@ -2,12 +2,36 @@
   "oppdatert": "2026-12-08",
   "nyheter": [
     {
+      "dato": "2026-12-05", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Økologien bidrager markant til onlinegigants første overskud efter 16 års drift",
+      "url": "https://okonu.dk/mad-og-marked/nemligcom",
+      "omtale": "Netthandelen Nemlig.com fikk sitt første overskudd, 20 millioner danske kroner før skatt, i regnskapsåret som endte 31. juli, med en omsetning på 3,3 milliarder kroner, skriver Økologisk Nu. Økologiandelen har økt fra 23 til 24 prosent på to år, som ifølge nettavisen er mer enn det dobbelte av snittet i dansk dagligvarehandel. Selskapet har som mål å nå 30 prosent i 2030 og vil øke antallet økologiske varer fra 1 536 til 1 800."
+    },
+    {
       "dato": "2026-12-04", "omrade": "Sverige", "kilde": "KRAV", "avsender": "merkeordning", "tema": "Politikk og støtte", "sprak": "sv",
       "tittel": "Ekobranschen välkomnar regeringens livsmedelsambitioner – Ekologiskt kan bidra",
       "url": "https://www.mynewsdesk.com/se/krav/pressreleases/ekobranschen-vaelkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra-3486017",
       "omtale": "KRAV, Ekologiska Lantbrukarna og Organic Sweden ønsker i en felles pressemelding velkommen at den nye svenske regjeringen vil lage en langsiktig plan for matproduksjonen, med høyere selvforsyning og flere beitedyr. KRAV mener planen må ha konkrete mål og tiltak for økologisk produksjon, og etterlyser en nasjonal handlingsplan for økologisk, som nesten alle andre EU-land har ifølge organisasjonen. Ekologiska Lantbrukarna ber om tiltak som gjør økologisk drift lønnsom, og Organic Sweden om bedre vilkår for økologisk mat i offentlige innkjøp.",
       "ogsaa_navn": "Ekologiska Lantbrukarna",
       "ogsaa_url": "https://www.ekolantbruk.se/nyheter/ekobranschen-valkomnar-regeringens-livsmedelsambitioner-ekologiskt-kan-bidra"
+    },
+    {
+      "dato": "2026-12-03", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Dyrt foder og store pladskrav presser økonomien bag den økologiske slagtekylling",
+      "url": "https://okonu.dk/mark-og-stald/dyrt-foder-og-stort-pladskrav-presser-oekonomien-bag-den-oekologiske-slagtekylling",
+      "omtale": "Danske produsenter av økologisk slaktekylling har vanskelig for å oppnå tilfredsstillende inntjening, ifølge en gjennomgang fra Innovationscenter for Økologisk Landbrug som Økologisk Nu omtaler. Dekningsbidraget per kvadratmeter er 615 danske kroner i et økologisk kyllinghus, mot typisk 1 212 kroner i et konvensjonelt. Dyrt økologisk fôr og større plasskrav oppgis som hovedårsakene."
+    },
+    {
+      "dato": "2026-12-02", "omrade": "Sverige", "kilde": "Jordbruksverket", "avsender": "offentlig etat", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Nollrutans potential i ekologiskt höstvete",
+      "url": "https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-nollrutans-potential-i-ekologiskt-hostvete",
+      "omtale": "Jordbruksverket har i årene 2022–2026 målt nitrogenopptaket i ugjødslede nullruter i økologisk høsthvete i Uppsala, Östergötland og Västergötland. Rundt flaggbladstadiet varierte opptaket fra 10 til 72 kilo nitrogen per hektar. Det var lavest etter korn og raps og høyest etter hvitkløver og åkerbønne, og også etter samme forgrøde varierte det mye. Artikkelen anbefaler nullruter på egen gård, og skriver at sjansen for å nå kvalitetskravet på 10,5 prosent protein er størst etter en nitrogenrik forgrøde."
+    },
+    {
+      "dato": "2026-12-02", "omrade": "Europa", "hvor": "Ungarn", "kilde": "Jordbruksverket", "avsender": "offentlig etat", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Lövkompost kan minska beroendet av torv vid plantuppdragning",
+      "url": "https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-lovkompost-kan-minska-beroendet-av-torv-vid-plantuppdragning",
+      "omtale": "Frø av bladgrønnsaker spirte minst like godt i løvkompost som i vanlig oppalsjord i en studie fra det ungarske forskningsinstituttet for økologisk landbruk, som Jordbruksverket omtaler. 105 hobbydyrkere og småskala yrkesdyrkere vurderte over 2 500 frø og rundt 750 planter av grønnkål, knutekål, pak choi og salat. Jordbruksverket skriver at løvkompost kan gjøre grønnsaksdyrkere mindre avhengige av torv, og at resultatene er særlig interessante for økologiske dyrkere."
     },
     {
       "dato": "2026-12-02", "omrade": "Finland", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "fi",
@@ -57,6 +81,12 @@
       "tittel": "Positive signaler",
       "url": "https://debio.no/nyheter/positive-signaler/",
       "omtale": "Debio melder om en netto økning på 67 innmeldte landbruksvirksomheter nå mot slutten av året, mot 24 før sommeren. Ifølge foreløpige tall er grovfôr og sau de største gruppene blant de nye, fulgt av grønnsaker og markedshager."
+    },
+    {
+      "dato": "2026-11-25", "omrade": "Europa", "hvor": "EU", "kilde": "IFOAM Organics Europe", "avsender": "paraplyorganisasjon", "tema": "Politikk og støtte", "sprak": "en",
+      "tittel": "EU research and innovation framework takes shape: European Parliament vote moves Horizon Europe and ECF closer to negotiations.",
+      "url": "https://www.organicseurope.bio/news/eu-research-and-innovation-framework-takes-shape/",
+      "omtale": "Europaparlamentets industri-, forsknings- og energikomité (ITRE) vedtok 10. november sin posisjon om forskningsprogrammet Horizon Europe og konkurransekraftfondet ECF for 2028–2034. Særprogrammet for Horizon Europe nevner agroøkologi og økologiske driftsformer, og landbruksforskningen skal minst beholde sin andel av midlene, noe TP Organics anslår til rundt 7 milliarder euro. Forhandlingene mellom Parlamentet, Rådet og Kommisjonen gjenstår."
     },
     {
       "dato": "2026-11-25", "omrade": "Internasjonalt", "hvor": "Sveits og Sør-Korea", "kilde": "FiBL", "avsender": "forskningsinstitutt", "tema": "Forskning og kunnskap", "sprak": "en",
@@ -262,6 +292,13 @@
       "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Webinar: Økologisk Markedsupdate - Dagligvaremarkedet 2026 (helår + Q4)",
       "url": "https://okologi.dk/arrangementer/webinar-oekologisk-markedsupdate-dagligvaremarkedet-2026-helaar-plus-q4/"
+    },
+    {
+      "fra": "2027-02-04", "til": "2027-02-04", "tid": "kl. 11–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus, Debio og Debio Marked", "kilde": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus", "avsender": "offentlig etat",
+      "tittel": "Økologisk landbruk – sertifisering, regelverk og marked",
+      "url": "https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/arrangementer-kurs-og-ovelser/2027/02/okologisk-landbruk--sertifisering-regelverk-og-marked/",
+      "omtale": "Gratis webinar om grunnleggende økologisk produksjon, sertifisering og omlegging, og status og utvikling i markedet."
     },
     {
       "fra": "2027-02-16", "til": "2027-02-19", "sted": "Nürnberg", "format": "Fysisk", "omrade": "Europa", "hvor": "Tyskland",
