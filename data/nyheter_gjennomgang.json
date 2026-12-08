@@ -24,6 +24,39 @@
       "omtale": "Salget av økologisk mat øker igjen i Sverige, skriver Land. KRAV-produsentene Elin og Tony Åhlund forteller at kjøttet selges raskere, og at epleavlingen ventes å være utsolgt i desember.",
       "hvorfor": "Fra åpent nettsøk (gruppe C). Bare ingressen lot seg lese.",
       "raad": "Forkast. Gårdsreportasje uten tall, og bare ingressen er lest. Markedsutviklingen i Sverige er dekket av saken fra KRAV 3. november."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-08", "dato": "2026-12-02", "omrade": "Sverige", "kilde": "Jordbruksverket", "avsender": "offentlig etat", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Nollrutans potential i ekologiskt höstvete",
+      "url": "https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-nollrutans-potential-i-ekologiskt-hostvete",
+      "omtale": "Jordbruksverket har i årene 2022–2026 målt nitrogenopptaket i ugjødslede nullruter i økologisk høsthvete i Uppsala, Östergötland og Västergötland. Rundt flaggbladstadiet varierte opptaket fra 10 til 72 kilo nitrogen per hektar. Det var lavest etter korn og raps og høyest etter hvitkløver og åkerbønne, og også etter samme forgrøde varierte det mye. Artikkelen anbefaler nullruter på egen gård, og skriver at sjansen for å nå kvalitetskravet på 10,5 prosent protein er størst etter en nitrogenrik forgrøde.",
+      "hvorfor": "Kilden er i gruppe B. Saken handler om nitrogenforsyning i økologisk høsthvete.",
+      "raad": "Publiser. Fagartikkel med måletall fra fem år med økologisk høsthvete."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-08", "dato": "2026-12-02", "omrade": "Europa", "hvor": "Ungarn", "kilde": "Jordbruksverket", "avsender": "offentlig etat", "tema": "Forskning og kunnskap", "sprak": "sv",
+      "tittel": "Lövkompost kan minska beroendet av torv vid plantuppdragning",
+      "url": "https://jordbruksverket.se/jordbruket-miljon-och-klimatet/forskning-och-fakta-om-ekologisk-produktion/arkiv/2026-12-02-lovkompost-kan-minska-beroendet-av-torv-vid-plantuppdragning",
+      "omtale": "Frø av bladgrønnsaker spirte minst like godt i løvkompost som i vanlig oppalsjord i en studie fra det ungarske forskningsinstituttet for økologisk landbruk, som Jordbruksverket omtaler. 105 hobbydyrkere og småskala yrkesdyrkere vurderte over 2 500 frø og rundt 750 planter av grønnkål, knutekål, pak choi og salat. Jordbruksverket skriver at løvkompost kan gjøre grønnsaksdyrkere mindre avhengige av torv, og at resultatene er særlig interessante for økologiske dyrkere.",
+      "hvorfor": "Kilden er i gruppe B. Saken står blant Jordbruksverkets artikler om økologisk produksjon, men handler om torvfri oppalsjord i både økologisk og konvensjonell dyrking.",
+      "raad": "Forkast. Økologisk dyrking er nevnt, men er ikke hovedtema, og forsøket ble gjort blant hobbydyrkere og småskaladyrkere."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-08", "dato": "2026-12-05", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Økologien bidrager markant til onlinegigants første overskud efter 16 års drift",
+      "url": "https://okonu.dk/mad-og-marked/nemligcom",
+      "omtale": "Netthandelen Nemlig.com fikk sitt første overskudd, 20 millioner danske kroner før skatt, i regnskapsåret som endte 31. juli, med en omsetning på 3,3 milliarder kroner, skriver Økologisk Nu. Økologiandelen har økt fra 23 til 24 prosent på to år, som ifølge nettavisen er mer enn det dobbelte av snittet i dansk dagligvarehandel. Selskapet har som mål å nå 30 prosent i 2030 og vil øke antallet økologiske varer fra 1 536 til 1 800.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon.",
+      "raad": "Publiser. Markedssak med tall for økologiandelen hos en stor dansk dagligvareaktør. Forkast hvis saker om enkeltbedrifter ikke skal med."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-08", "fra": "2027-02-04", "til": "2027-02-04", "tid": "kl. 11–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
+      "arrangor": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus, Debio og Debio Marked", "kilde": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus", "avsender": "offentlig etat",
+      "tittel": "Økologisk landbruk – sertifisering, regelverk og marked",
+      "url": "https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/arrangementer-kurs-og-ovelser/2027/02/okologisk-landbruk--sertifisering-regelverk-og-marked/",
+      "omtale": "Gratis webinar om grunnleggende økologisk produksjon, sertifisering og omlegging, og status og utvikling i markedet.",
+      "hvorfor": "Fra åpent nettsøk. Arrangementet står hos en regional myndighet (gruppe C). Debio er medarrangør, men arrangementet står ikke på nyhetssiden til Debio.",
+      "raad": "Publiser. Norsk webinar om økologisk landbruk. Dato, tid og sted er bekreftet på arrangørens side."
     }
   ],
   "forkastet": [
