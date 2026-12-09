@@ -1,6 +1,13 @@
 {
-  "oppdatert": "2026-12-08",
+  "oppdatert": "2026-12-09",
   "nyheter": [
+    {
+      "dato": "2026-12-07", "omrade": "Finland", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "fi",
+      "tittel": "Luomukampanja vauhdikkaasti käyntiin",
+      "oversatt": "Økologikampanjen har fått en rask start",
+      "url": "https://proluomu.fi/luomukampanja-vauhdikkaasti-kayntiin/",
+      "omtale": "Pro Luomu oppsummerer den første høsten med forbrukerkampanjen «Luomun paluu», som går i årene 2026–2028 og har et samlet budsjett på 1,3 millioner euro. I september ble det holdt ti smaksdager i dagligvarebutikker i Nyland (Uusimaa), og i løpet av høsten ble det delt ut 3 565 smaksprøver. Annonser på Meta, TikTok og YouTube nådde ifølge organisasjonen 3,5 millioner finner, og kampanjen fortsetter i 2027."
+    },
     {
       "dato": "2026-12-05", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
       "tittel": "Økologien bidrager markant til onlinegigants første overskud efter 16 års drift",
@@ -246,13 +253,6 @@
     }
   ],
   "arrangementer": [
-    {
-      "fra": "2026-10-13", "til": "2026-12-08", "tid": "tirsdager fra kl. 18", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
-      "arrangor": "Norsk Landbruksrådgiving", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon",
-      "tittel": "Webinarserie: Allsidig økologisk grønnsaks- og markedshagedyrking",
-      "url": "https://www.nlr.no/kalender/2026/10/default/webinarserie-allsidig-intensiv-okologisk-gronnsaksdyrking-markedshagedyrking",
-      "omtale": "Webinarserie over sju kvelder. De to siste er 1. desember (kålvekster og salat) og 8. desember (gulrot, andre rotvekster og løkvekster). Påmeldingsfristen var 11. oktober."
-    },
     {
       "fra": "2026-12-09", "til": "2026-12-09", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
       "arrangor": "Jordbruksverket", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
