@@ -1,6 +1,12 @@
 {
-  "oppdatert": "2026-12-09",
+  "oppdatert": "2026-12-10",
   "nyheter": [
+    {
+      "dato": "2026-12-08", "omrade": "Sverige", "kilde": "KRAV", "avsender": "merkeordning", "tema": "Regelverk", "sprak": "sv",
+      "tittel": "KRAV vässar regelverket – förenklar och förtydligar",
+      "url": "https://www.mynewsdesk.com/se/krav/pressreleases/krav-vaessar-regelverket-foerenklar-och-foertydligar-3486247",
+      "omtale": "KRAV har lagt fram regelverket for 2027 og sier at reglene skal bli tydeligere uten å gi mer administrasjon enn nødvendig. Blant endringene er at gårder som kjøper inn under 1 prosent av fôret, slipper næringsbalanse og gjødslingsplan, at dyr som går fra EU-økologisk til KRAV, får seks måneders omleggingstid, og at reglene for restaurant og storkjøkken kuttes fra 31 til 12. De fleste endringene gjelder fra 1. januar 2027, en ny regel om vannhusholdning ved vanning kontrolleres fra 2028, og fra 2029 kan råfosfat ikke lenger brukes i KRAV-sertifisert planteproduksjon."
+    },
     {
       "dato": "2026-12-07", "omrade": "Finland", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "fi",
       "tittel": "Luomukampanja vauhdikkaasti käyntiin",
@@ -254,13 +260,6 @@
   ],
   "arrangementer": [
     {
-      "fra": "2026-12-09", "til": "2026-12-09", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
-      "arrangor": "Jordbruksverket", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
-      "tittel": "Vad kostar vallen egentligen?",
-      "url": "https://www.ekolantbruk.se/aktiviteter/vad-kostar-vallen-egentligen",
-      "omtale": "Digitalt arbeidsmøte om kostnadene ved eng i økologisk produksjon. Påmeldingsfrist 7. desember."
-    },
-    {
       "fra": "2026-12-10", "til": "2026-12-10", "tid": "kl. 13–14.30", "sted": "Digitalt", "format": "Digitalt", "omrade": "Danmark",
       "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Webinar: Økologisk Græskød – koncept og markedspotentiale",
@@ -333,6 +332,13 @@
       "tittel": "Organic Field Days 2027 (Öko-Feldtage)",
       "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/3073",
       "omtale": "Feltdager for økologisk landbruk på gården Bauckhof Amelinghausen."
+    },
+    {
+      "fra": "2027-10-26", "til": "2027-10-27", "sted": "Organic House i Brussel", "format": "Fysisk", "omrade": "Europa", "hvor": "Belgia",
+      "arrangor": "TP Organics", "kilde": "TP Organics", "avsender": "forskningsplattform", "sprak": "en",
+      "tittel": "Organic Innovation Days 2027",
+      "url": "https://tporganics.eu/organic-innovation-days/",
+      "omtale": "Årlig arrangement om forskning og innovasjon i økologisk landbruk i Europa. TP Organics har kunngjort dato og sted, men ikke program eller påmelding."
     },
     {
       "fra": "2027-11-23", "til": "2027-11-25", "sted": "Talisay City", "format": "Fysisk", "omrade": "Internasjonalt", "hvor": "Filippinene",

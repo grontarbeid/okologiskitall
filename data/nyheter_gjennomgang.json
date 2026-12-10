@@ -21,6 +21,15 @@
       "raad": "Publiser. Konferanser i Norden skal med etter arrangementsregelen. Se på lenken først, siden programmet ikke er lest."
     },
     {
+      "type": "arrangement", "lagt_inn": "2026-12-10", "fra": "2027-01-27", "til": "2027-01-27", "tid": "kl. 18–19.30", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Naturskyddsföreningen", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Webbinarieserie - Robust utsäde",
+      "url": "https://www.ekolantbruk.se/aktiviteter/webbinarieserie-robust-utsade",
+      "omtale": "Webinar i Naturskyddsföreningens serie om matsystemet. Per Modig fra Ekologiska Lantbrukarna snakker om robust såvare og om å utvikle og bevare sorter som er tilpasset økologiske dyrkingssystemer.",
+      "hvorfor": "Kilden er i gruppe A, men arrangøren er Naturskyddsföreningen, og dato og tid er ikke bekreftet på arrangørens egen side, som ikke lot seg åpne. Siden hos Ekologiska Lantbrukarna oppgir ikke pris eller påmeldingsfrist.",
+      "raad": "Publiser. Digitale arrangementer fra Norden skal med etter arrangementsregelen, temaet er sorter til økologisk dyrking, og opplysningene står på arrangementssiden hos Ekologiska Lantbrukarna."
+    },
+    {
       "type": "arrangement", "lagt_inn": "2026-12-09", "fra": "2027-11-04", "til": "2027-11-05", "sted": "Ikaalinen", "format": "Fysisk", "omrade": "Finland",
       "arrangor": "Ikke oppgitt", "kilde": "Luomuliitto", "avsender": "interesseorganisasjon", "sprak": "fi",
       "tittel": "Valtakunnalliset Luomupäivät",
