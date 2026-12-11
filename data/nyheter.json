@@ -1,6 +1,12 @@
 {
-  "oppdatert": "2026-12-10",
+  "oppdatert": "2026-12-11",
   "nyheter": [
+    {
+      "dato": "2026-12-10", "omrade": "Danmark", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "tema": "Marked", "sprak": "da",
+      "tittel": "Roskilde Festivals direktør træder ind i Økologisk Landsforenings bestyrelse",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15338388/roskilde-festivals-direktor-traeder-ind-i-okologisk-landsforenings-bestyrelse?lang=da",
+      "omtale": "Signe Lopdrup, administrerende direktør i Roskilde Festival Gruppen, går inn i styret i Økologisk Landsforening. Styreleder Michael Kjerkegaard sier at hennes blikk for hva som får en stor innkjøper til å velge økologisk, vil styrke arbeidet med å bygge bro mellom bøndene og dem som kjøper varene deres. Foreningen og festivalen inngikk tidligere i år et strategisk partnerskap, som skal hjelpe festivalen å nå målet om 100 prosent økologisk mat og drikke."
+    },
     {
       "dato": "2026-12-08", "omrade": "Sverige", "kilde": "KRAV", "avsender": "merkeordning", "tema": "Regelverk", "sprak": "sv",
       "tittel": "KRAV vässar regelverket – förenklar och förtydligar",
@@ -260,12 +266,6 @@
   ],
   "arrangementer": [
     {
-      "fra": "2026-12-10", "til": "2026-12-10", "tid": "kl. 13–14.30", "sted": "Digitalt", "format": "Digitalt", "omrade": "Danmark",
-      "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
-      "tittel": "Webinar: Økologisk Græskød – koncept og markedspotentiale",
-      "url": "https://okologi.dk/arrangementer/webinar-oekologisk-graeskoed-koncept-og-markedspotentiale/"
-    },
-    {
       "fra": "2026-12-15", "til": "2026-12-15", "tid": "kl. 13–14", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
       "arrangor": "Hushållningssällskapet Västra", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
       "tittel": "Ekologisk certifiering för grönsaksodlare",
@@ -324,7 +324,7 @@
       "arrangor": "IFOAM Organics Europe", "kilde": "IFOAM Organics Europe", "avsender": "paraplyorganisasjon", "sprak": "en",
       "tittel": "European Organic Congress 2027",
       "url": "https://www.europeanorganiccongress.bio/",
-      "omtale": "Årlig kongress om politikk og utvikling for økologisk landbruk i Europa. Dato og sted er hentet fra søketreff og er ikke kontrollert mot kongressens egen side."
+      "omtale": "Årlig kongress om politikk og utvikling for økologisk landbruk i Europa. Program og påmelding er ikke lagt ut ennå."
     },
     {
       "fra": "2027-06-16", "til": "2027-06-17", "sted": "Amelinghausen ved Lüneburg", "format": "Fysisk", "omrade": "Europa", "hvor": "Tyskland",
