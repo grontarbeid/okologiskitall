@@ -1,6 +1,31 @@
 {
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
-  "saker": [],
+  "saker": [
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-14", "dato": "2026-12-11", "omrade": "Sverige", "kilde": "Land", "avsender": "landbruksavis", "tema": "Politikk og støtte", "sprak": "sv",
+      "tittel": "Öppet brev till regeringen: Behövs plan för ekologiskt",
+      "url": "https://www.land.se/opinion/debatt/a/oppet-brev-sverige-behover-plan-for-ekomat-nu",
+      "omtale": "Representanter for Ekologiska Lantbrukarna, KRAV, Organic Sweden, Axfood, Coop Sverige, ICA, Martin & Servera og Menigo ber i et åpent brev den svenske regjeringen om å lage en nasjonal handlingsplan for økologisk produksjon og markedsutvikling, i dialog med verdikjeden. De skriver at salget av økologisk mat og drikke i dagligvarehandelen økte med 5,4 prosent i verdi og 9,3 prosent i volum i første halvår 2026, og at Sverige er ett av bare tre EU-land uten en slik plan. De ber om tydelige og langsiktige mål, forutsigbare vilkår for omlegging og investeringer, at økologisk produksjon regnes med i arbeidet med matberedskap, og sikret finansiering med klar ansvarsdeling og jevnlig oppfølging.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Land er en svensk landbruksavis. Saken er et debattinnlegg i form av et åpent brev. Tre av de åtte som har skrevet under, leder Ekologiska Lantbrukarna, KRAV og Organic Sweden, som er kilder i gruppe A, men brevet er ikke funnet på nyhetssidene deres. Hele teksten lot seg lese. Brevet oppgir ikke kilde for salgstallene. Sidens metadata har en annen tittel: «Öppet brev: Sverige behöver plan för ekomat nu».",
+      "raad": "Publiser. Brevet er et felles utspill fra økologiorganisasjonene og de store dagligvare- og grossistkjedene i Sverige, og det har tall for markedet. Forkast hvis debattinnlegg ikke skal med."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-14", "dato": "2026-12-11", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Kan man måle jordens sundhed? 20 indikatorer skal give landmændene nye svar",
+      "url": "https://okonu.dk/mark-og-stald/kan-man-score-jordens-sundhed-naesten-20-indikatorer-skal-give-landmaendene-nye-svar",
+      "omtale": "I prosjektet «Scor din Jordsundhed» måles jordhelsen på rundt 30 skifter med nesten 20 indikatorer, blant annet motstand i jorda, jordtemperatur, jordstruktur og antall meitemark. Målet er et poengsystem som lar bonden sammenligne et skifte med tilsvarende skifter, forteller konsulent Jonas Holm Rasmussen i Innovationscenter for Økologisk Landbrug. Prosjektet prøver ut og tilpasser den amerikanske CASH-protokollen for jordhelse til danske forhold, og kunnskapen skal formidles til både økologiske og konvensjonelle bønder og rådgiverne deres.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken er en reportasje om et pågående prosjekt og gjengir planer, ikke resultater. Den handler om jordhelse i jordbruket generelt. Økologisk drift nevnes bare ved at kunnskapen skal ut til både økologiske og konvensjonelle bønder.",
+      "raad": "Publiser. Jordhelse er et kjernetema i økologisk landbruk, og metoden kan være relevant også i Norge. Forkast hvis nyhetene skal holdes til saker som i hovedsak handler om økologisk, eller til saker med resultater."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-14", "dato": "2026-12-09", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Forskere simulerer livet på markerne: Nu skal landmændenes naturindsats kunne måles",
+      "url": "https://okonu.dk/mark-og-stald/forskere-simulerer-livet-paa-markerne-nu-skal-landmaendenes-naturindsats-kunne-maales",
+      "omtale": "Forskere ved Aarhus Universitet har laget en datamodell som simulerer hvordan insekter beveger seg mellom skiftene i et jordbrukslandskap, og som beregner virkningen av skiftenes størrelse og form, andelen varig gras og antallet hekker og andre faste landskapselementer. I modellen sprer løpebiller seg godt i små skifter, men har vanskelig for å nå midten av store. Modellen inngår i en «Marknaturindeks» som universitetet utvikler sammen med Innovationscenter for Økologisk Landbrug; den skal gi hver gård ett tall for vilkårene for biologisk mangfold, og en prototyp skal nå prøves ut på mange gårder.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken handler om måling av biologisk mangfold på gårder generelt og nevner ikke økologisk drift, bortsett fra at Innovationscenter for Økologisk Landbrug er med på utviklingen. Den bygger på forskernes egne opplysninger.",
+      "raad": "Forkast. Saken nevner ikke økologisk landbruk ut over navnet på innovasjonssenteret. Publiser hvis saker om natur og biologisk mangfold i jordbruket skal med når et økologisk fagmiljø står bak."
+    }
+  ],
   "forkastet": [
     {
       "forkastet": "2026-11-30", "kilde": "Driva",
