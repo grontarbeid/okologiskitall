@@ -2,10 +2,24 @@
   "oppdatert": "2026-12-15",
   "nyheter": [
     {
+      "dato": "2026-12-11", "omrade": "Sverige", "kilde": "Land", "avsender": "landbruksavis", "tema": "Politikk og støtte", "sprak": "sv",
+      "tittel": "Öppet brev till regeringen: Behövs plan för ekologiskt",
+      "url": "https://www.land.se/opinion/debatt/a/oppet-brev-sverige-behover-plan-for-ekomat-nu",
+      "omtale": "Representanter for Ekologiska Lantbrukarna, KRAV, Organic Sweden, Axfood, Coop Sverige, ICA, Martin & Servera og Menigo ber i et åpent brev den svenske regjeringen om å lage en nasjonal handlingsplan for økologisk produksjon og markedsutvikling, i dialog med verdikjeden. De skriver at salget av økologisk mat og drikke i dagligvarehandelen økte med 5,4 prosent i verdi og 9,3 prosent i volum i første halvår 2026, og at Sverige er ett av bare tre EU-land uten en slik plan. De ber om tydelige og langsiktige mål, forutsigbare vilkår for omlegging og investeringer, at økologisk produksjon regnes med i arbeidet med matberedskap, og sikret finansiering med klar ansvarsdeling og jevnlig oppfølging."
+    },
+    {
+      "dato": "2026-12-11", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Kan man måle jordens sundhed? 20 indikatorer skal give landmændene nye svar",
+      "url": "https://okonu.dk/mark-og-stald/kan-man-score-jordens-sundhed-naesten-20-indikatorer-skal-give-landmaendene-nye-svar",
+      "omtale": "I prosjektet «Scor din Jordsundhed» måles jordhelsen på rundt 30 skifter med nesten 20 indikatorer, blant annet motstand i jorda, jordtemperatur, jordstruktur og antall meitemark. Målet er et poengsystem som lar bonden sammenligne et skifte med tilsvarende skifter, forteller konsulent Jonas Holm Rasmussen i Innovationscenter for Økologisk Landbrug. Prosjektet prøver ut og tilpasser den amerikanske CASH-protokollen for jordhelse til danske forhold, og kunnskapen skal formidles til både økologiske og konvensjonelle bønder og rådgiverne deres."
+    },
+    {
       "dato": "2026-12-10", "omrade": "Europa", "hvor": "EU", "kilde": "Rådet for Den europeiske union", "avsender": "EU-institusjon", "tema": "Regelverk", "sprak": "en",
       "tittel": "Organic farming: Council adopts updated rules to simplify requirements and support EU producers",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/",
-      "omtale": "Rådet vedtok 10. desember formelt de oppdaterte EU-reglene for økologisk produksjon og handel, som trer i kraft dagen etter kunngjøring i EU-tidende. Importerte varer fra land med likeverdige regler kan fortsatt selges som økologiske, men får bare bruke EUs økologilogo når de også oppfyller tilleggskrav om levende jord, dyrevelferd og foredlingsmetoder, og godkjenningen av elleve land utenfor EU forlenges til 31. desember 2036. Grensene for at små virksomheter som selger uemballerte økologiske varer direkte til forbruker, slipper sertifisering, heves fra 20 000 til 40 000 euro i årsomsetning og fra 5 000 til 10 000 kilo i året."
+      "omtale": "Rådet vedtok 10. desember formelt de oppdaterte EU-reglene for økologisk produksjon og handel, som trer i kraft dagen etter kunngjøring i EU-tidende. Importerte varer fra land med likeverdige regler kan fortsatt selges som økologiske, men får bare bruke EUs økologilogo når de også oppfyller tilleggskrav om levende jord, dyrevelferd og foredlingsmetoder, og godkjenningen av elleve land utenfor EU forlenges til 31. desember 2036. Grensene for at små virksomheter som selger uemballerte økologiske varer direkte til forbruker, slipper sertifisering, heves fra 20 000 til 40 000 euro i årsomsetning og fra 5 000 til 10 000 kilo i året.",
+      "ogsaa_navn": "Effektivt Landbrug",
+      "ogsaa_url": "https://effektivtlandbrug.landbrugnet.dk/artikler/oekologi/126805/48-timersregel-fjernes"
     },
     {
       "dato": "2026-12-10", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Politikk og støtte",
@@ -30,6 +44,12 @@
       "tittel": "Discountbananens comeback i danske supermarkeder er dårligt nyt",
       "url": "https://okonu.dk/mennesker-og-meninger/discountbananens-comeback-i-danske-supermarkeder-er-daarligt-nyt",
       "omtale": "Konvensjonelle bananer er tilbake i flere danske supermarkeder og brukes som lokkevare i priskrigen, skriver Rasmus Prehn, administrerende direktør i Økologisk Landsforening, og Camilla Lerberg, direktør for Fairtrade-mærket, i et debattinnlegg. De mener prisen ikke viser kostnadene ved sprøytemidler, dårlige arbeidsforhold og påvirkning på natur og biologisk mangfold, og skriver at de fleste supermarkedene faset ut konvensjonelle bananer i 2020."
+    },
+    {
+      "dato": "2026-12-09", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Forskere simulerer livet på markerne: Nu skal landmændenes naturindsats kunne måles",
+      "url": "https://okonu.dk/mark-og-stald/forskere-simulerer-livet-paa-markerne-nu-skal-landmaendenes-naturindsats-kunne-maales",
+      "omtale": "Forskere ved Aarhus Universitet har laget en datamodell som simulerer hvordan insekter beveger seg mellom skiftene i et jordbrukslandskap, og som beregner virkningen av skiftenes størrelse og form, andelen varig gras og antallet hekker og andre faste landskapselementer. I modellen sprer løpebiller seg godt i små skifter, men har vanskelig for å nå midten av store. Modellen inngår i en «Marknaturindeks» som universitetet utvikler sammen med Innovationscenter for Økologisk Landbrug; den skal gi hver gård ett tall for vilkårene for biologisk mangfold, og en prototyp skal nå prøves ut på mange gårder."
     },
     {
       "dato": "2026-12-08", "omrade": "Sverige", "kilde": "KRAV", "avsender": "merkeordning", "tema": "Regelverk", "sprak": "sv",

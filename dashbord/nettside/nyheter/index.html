@@ -50,14 +50,14 @@
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">47</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">50</span></button>
     <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">15</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">47</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">50</span></button>
     <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">10</span></button>
-    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">8</span></button>
-    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">10</span></button>
+    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">10</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">11</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">4</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
     <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">10</span></button>
@@ -69,11 +69,11 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">47</span></button>
-          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">10</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">50</span></button>
+          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">11</span></button>
           <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">15</span></button>
           <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">7</span></button>
-          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">15</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">17</span></button>
         </div>
       </div>
       <div id="nyh-arr-boks" hidden>
@@ -88,10 +88,23 @@
       <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
         <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
         <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="sverige" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-12-11">11. desember 2026</time> · Sverige · Land</p>
+            <h3 class="nyh-tittel"><a href="https://www.land.se/opinion/debatt/a/oppet-brev-sverige-behover-plan-for-ekomat-nu" target="_blank" rel="noopener" lang="sv">Öppet brev till regeringen: Behövs plan för ekologiskt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Representanter for Ekologiska Lantbrukarna, KRAV, Organic Sweden, Axfood, Coop Sverige, ICA, Martin &amp; Servera og Menigo ber i et åpent brev den svenske regjeringen om å lage en nasjonal handlingsplan for økologisk produksjon og markedsutvikling, i dialog med verdikjeden. De skriver at salget av økologisk mat og drikke i dagligvarehandelen økte med 5,4 prosent i verdi og 9,3 prosent i volum i første halvår 2026, og at Sverige er ett av bare tre EU-land uten en slik plan. De ber om tydelige og langsiktige mål, forutsigbare vilkår for omlegging og investeringer, at økologisk produksjon regnes med i arbeidet med matberedskap, og sikret finansiering med klar ansvarsdeling og jevnlig oppfølging.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: landbruksavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-11">11. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/kan-man-score-jordens-sundhed-naesten-20-indikatorer-skal-give-landmaendene-nye-svar" target="_blank" rel="noopener" lang="da">Kan man måle jordens sundhed? 20 indikatorer skal give landmændene nye svar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I prosjektet «Scor din Jordsundhed» måles jordhelsen på rundt 30 skifter med nesten 20 indikatorer, blant annet motstand i jorda, jordtemperatur, jordstruktur og antall meitemark. Målet er et poengsystem som lar bonden sammenligne et skifte med tilsvarende skifter, forteller konsulent Jonas Holm Rasmussen i Innovationscenter for Økologisk Landbrug. Prosjektet prøver ut og tilpasser den amerikanske CASH-protokollen for jordhelse til danske forhold, og kunnskapen skal formidles til både økologiske og konvensjonelle bønder og rådgiverne deres.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
           <li class="nyh-post" data-omrade="europa" data-tema="regelverk">
             <p class="nyh-meta"><time datetime="2026-12-10">10. desember 2026</time> · Europa (EU) · Rådet for Den europeiske union</p>
             <h3 class="nyh-tittel"><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/" target="_blank" rel="noopener" lang="en">Organic farming: Council adopts updated rules to simplify requirements and support EU producers<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Rådet vedtok 10. desember formelt de oppdaterte EU-reglene for økologisk produksjon og handel, som trer i kraft dagen etter kunngjøring i EU-tidende. Importerte varer fra land med likeverdige regler kan fortsatt selges som økologiske, men får bare bruke EUs økologilogo når de også oppfyller tilleggskrav om levende jord, dyrevelferd og foredlingsmetoder, og godkjenningen av elleve land utenfor EU forlenges til 31. desember 2036. Grensene for at små virksomheter som selger uemballerte økologiske varer direkte til forbruker, slipper sertifisering, heves fra 20 000 til 40 000 euro i årsomsetning og fra 5 000 til 10 000 kilo i året.</p>
+            <p class="nyh-ogsaa">Samme sak hos <a href="https://effektivtlandbrug.landbrugnet.dk/artikler/oekologi/126805/48-timersregel-fjernes" target="_blank" rel="noopener">Effektivt Landbrug</a></p>
             <p class="nyh-merker"><span>Regelverk</span><span>Avsender: EU-institusjon</span></p>
           </li>
           <li class="nyh-post" data-omrade="norge" data-tema="politikk-og-stotte">
@@ -117,6 +130,12 @@
             <h3 class="nyh-tittel"><a href="https://okonu.dk/mennesker-og-meninger/discountbananens-comeback-i-danske-supermarkeder-er-daarligt-nyt" target="_blank" rel="noopener" lang="da">Discountbananens comeback i danske supermarkeder er dårligt nyt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Konvensjonelle bananer er tilbake i flere danske supermarkeder og brukes som lokkevare i priskrigen, skriver Rasmus Prehn, administrerende direktør i Økologisk Landsforening, og Camilla Lerberg, direktør for Fairtrade-mærket, i et debattinnlegg. De mener prisen ikke viser kostnadene ved sprøytemidler, dårlige arbeidsforhold og påvirkning på natur og biologisk mangfold, og skriver at de fleste supermarkedene faset ut konvensjonelle bananer i 2020.</p>
             <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-09">9. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/forskere-simulerer-livet-paa-markerne-nu-skal-landmaendenes-naturindsats-kunne-maales" target="_blank" rel="noopener" lang="da">Forskere simulerer livet på markerne: Nu skal landmændenes naturindsats kunne måles<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Forskere ved Aarhus Universitet har laget en datamodell som simulerer hvordan insekter beveger seg mellom skiftene i et jordbrukslandskap, og som beregner virkningen av skiftenes størrelse og form, andelen varig gras og antallet hekker og andre faste landskapselementer. I modellen sprer løpebiller seg godt i små skifter, men har vanskelig for å nå midten av store. Modellen inngår i en «Marknaturindeks» som universitetet utvikler sammen med Innovationscenter for Økologisk Landbrug; den skal gi hver gård ett tall for vilkårene for biologisk mangfold, og en prototyp skal nå prøves ut på mange gårder.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
           </li>
           <li class="nyh-post" data-omrade="sverige" data-tema="regelverk">
             <p class="nyh-meta"><time datetime="2026-12-08">8. desember 2026</time> · Sverige · KRAV</p>
