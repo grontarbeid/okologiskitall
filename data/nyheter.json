@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-15",
+  "oppdatert": "2026-12-16",
   "nyheter": [
     {
       "dato": "2026-12-11", "omrade": "Sverige", "kilde": "Land", "avsender": "landbruksavis", "tema": "Politikk og støtte", "sprak": "sv",
@@ -316,24 +316,17 @@
   ],
   "arrangementer": [
     {
-      "fra": "2026-12-15", "til": "2026-12-15", "tid": "kl. 13–14", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
-      "arrangor": "Hushållningssällskapet Västra", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
-      "tittel": "Ekologisk certifiering för grönsaksodlare",
-      "url": "https://www.ekolantbruk.se/aktiviteter/ekologisk-certifiering-for-gronsaksodlare",
-      "omtale": "Nettmøte for grønnsaksdyrkere som vurderer å legge om til økologisk drift. Påmeldingsfrist 14. desember."
-    },
-    {
       "fra": "2027-01-06", "til": "2027-01-06", "sted": "Ulstrup", "format": "Fysisk", "omrade": "Danmark",
       "arrangor": "Økologisk Landsforening", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Til den økologiske landbruger: Fag- og plantedag",
       "url": "https://okologi.dk/arrangementer/til-den-oekologiske-landbruger-fag-og-plantedag/"
     },
     {
-      "fra": "2027-01-15", "til": "2027-01-15", "sted": "København", "format": "Fysisk", "omrade": "Danmark",
-      "arrangor": "Ikke bekreftet", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
+      "fra": "2027-01-15", "til": "2027-01-15", "tid": "kl. 9–11", "sted": "Christiansborg, København", "format": "Fysisk", "omrade": "Danmark",
+      "arrangor": "Dansk Gartneri, Økologisk Landsforening og Socialdemokratiet", "kilde": "Økologisk Landsforening", "avsender": "interesseorganisasjon", "sprak": "da",
       "tittel": "Konference om flere danske grøntsager",
       "url": "https://okologi.dk/arrangementer/konference-om-flere-danske-groentsager/",
-      "omtale": "Konferanse om hvordan det kan komme flere danske og økologiske grønnsaker på tallerkenen."
+      "omtale": "Gratis konferanse om hvordan det kan komme flere danske og økologiske grønnsaker på tallerkenen. Det er ikke flere ledige plasser, men det er venteliste."
     },
     {
       "fra": "2027-01-19", "til": "2027-01-19", "tid": "kl. 11.30–12.45", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
