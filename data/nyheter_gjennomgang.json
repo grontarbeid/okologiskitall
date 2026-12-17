@@ -15,8 +15,35 @@
       "tittel": "Dyrking av potet i mindre skala – for direkte salg og matberedskap",
       "url": "https://www.nlr.no/kalender/2027/02/innlandet/dyrking-av-potet-i-mindre-skala-for-direkte-salg-og-matberedskap",
       "omtale": "Tre nettmøter (8. og 22. februar og 1. mars) om potetdyrking i mindre skala uten kjemisk plantevern. Påmeldingsfrist 1. februar; 600 kroner for medlemmer i NLR og 1200 kroner for andre, pluss merverdiavgift.",
-      "hvorfor": "Arrangøren er Norsk Landbruksrådgiving (gruppe B), og arrangementer fra kilder utenfor gruppe A går til gjennomgang. Funnet i kalenderen til NORSØK under «Andres arrangementer» og lest på NLRs egen side. NLR har merket webinaret «Økologisk» og viser til «økopotet-webinarene» i mars 2026, men teksten sier bare «uten kjemisk plantevern». Bare siden for 8. februar ble lest; den beskriver alle tre kveldene. NORSØKs kalender oppgir 22. desember 2026 for den andre kvelden, mens NLRs side oppgir 22. februar 2027.",
+      "hvorfor": "Arrangøren er Norsk Landbruksrådgiving (gruppe B), og arrangementer fra kilder utenfor gruppe A går til gjennomgang. Funnet i kalenderen til NORSØK under «Andres arrangementer» og lest på NLRs egen side. NLR har merket webinaret «Økologisk» og viser til «økopotet-webinarene» i mars 2026, men teksten sier bare «uten kjemisk plantevern». Bare siden for 8. februar ble lest; den beskriver alle tre kveldene. NORSØKs kalender oppgir 22. desember 2026 for den andre kvelden, mens NLRs side oppgir 22. februar 2027. Kontrollert 17.12.2026: NLRs kalender, som ble lest fram til 1. februar 2027, har ikke noe slikt nettmøte 22. desember 2026.",
       "raad": "Publiser. Norsk, digitalt arrangement som NLR har merket som økologisk, med påmeldingsfrist 1. februar."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-17", "dato": "2026-12-15", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Grises forkærlighed for cikorie sætter græsblandinger på prøve",
+      "url": "https://okonu.dk/mennesker-og-meninger/grises-forkaerlighed-for-cikorie-saetter-graesblandinger-paa-proeve",
+      "omtale": "På en økologisk mark sør for Holstebro prøver Innovationscenter for Økologisk Landbrug og SEGES Innovation ut blandinger av gras og urter som drektige purker beiter på i tillegg til det vanlige fôret. Noen steder blir beitestripene svarte fordi grisene roter opp jorda, og en stor andel sikori i blandingen kan være en utfordring; store bare flekker kan bli et miljøproblem, sier konsulent Marie Buus. Tar purkene opp mer næring fra marka, kan det trolig spares kraftfôr, ifølge sjefkonsulent Sarah-Lina Aagaard Schild.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken er en feltreportasje med video om et forsøk med økologiske purker på beite. Forsøket er ikke avsluttet, og saken har ingen tall, bare foreløpige erfaringer. Artikkelen omtaler konsulenten både som Marie Buus og Marie Lund Buus. Hele teksten lot seg lese.",
+      "raad": "Publiser. Saken handler om økologisk husdyrhold i praksis og ligner sakene fra Økologisk Nu som er godkjent tidligere."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-17", "fra": "2027-01-15", "til": "2027-01-15", "tid": "kl. 10–11", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Landsbygdsnätverket, sammen med länsstyrelsene, Eldrimner og LRF Mat & Dryck", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Förädlar du livsmedel? Det finns stöd att söka!",
+      "url": "https://www.ekolantbruk.se/aktiviteter/foradlar-du-livsmedel-det-finns-stod-att-soka",
+      "omtale": "Nettmøte om investeringsstøtte til foredling av jordbruksprodukter i Sverige og vilkårene for å søke. Påmeldingsfrist 13. januar.",
+      "hvorfor": "Kilden er i gruppe A, og arrangementet står i aktivitetskalenderen til Ekologiska Lantbrukarna. Teksten nevner ikke økologisk produksjon, og Ekologiska Lantbrukarna er ikke blant arrangørene. Dato og tid er lest på siden hos Ekologiska Lantbrukarna; påmeldingen skjer hos Landsbygdsnätverket.",
+      "raad": "Forkast. Arrangementet handler ikke om økologisk landbruk, og støtteordningen er svensk."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-17", "fra": "2027-04-20", "til": "2027-05-19", "sted": "Digitalt og Mikkeli", "format": "Fysisk og digitalt", "omrade": "Finland",
+      "arrangor": "Pellervon taloustutkimus (PTT) og Pro Luomu", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "sprak": "fi",
+      "tittel": "Hyödynnä käyttäytymistieteen keinoja työssäsi – tule Tuuppaustislaamoon!",
+      "oversatt": "Bruk virkemidler fra atferdsvitenskapen i arbeidet ditt – kom til Tuuppaustislaamo!",
+      "url": "https://proluomu.fi/hyodynna-kayttaytymistieteen-keinoja-tyossasi-tule-tuuppaustislaamoon/",
+      "omtale": "Idéverksted i to deler om dulting (nudging) i miljøarbeid: nettmøte 20. april kl. 13–15.45 og samling 18.–19. mai ved Xamk i Mikkeli. Gratis, høyst 25 deltakere, påmeldingsfrist 16. mars.",
+      "hvorfor": "Kilden er i gruppe A, og Pro Luomu er medarrangør. Teksten handler om atferdsvitenskap og dulting i miljøarbeid og nevner ikke økologisk landbruk eller økologisk mat. Lagt ut hos Pro Luomu 10. desember 2026. Deltakerne må være med på begge delene, og reise og opphold betales av deltakerens arbeidsgiver.",
+      "raad": "Forkast. Arrangementet handler ikke om økologisk landbruk, og det er et finsk verksted med fysisk del i Mikkeli."
     }
   ],
   "forkastet": [
