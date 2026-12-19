@@ -147,7 +147,7 @@ første kjøring. Kilder som ikke lar seg lese tre kjøringer på rad, nevnes i 
 
 | Kilde | Lenke | Hva du ser etter | Status |
 |---|---|---|---|
-| NORSØK – publikasjoner | https://www.norsok.no/publikasjoner | Nye rapporter, faginfo og artikler | Ikke testet |
+| NORSØK – publikasjoner | https://www.norsok.no/publikasjoner | Nye rapporter, faginfo og artikler. Les listen og postene med `les_nva.js`, se «NORSØK og NVA» | Testet 19.12.2026 med `les_nva.js` |
 | NORSØK – nyheter | https://www.norsok.no/nyheter | Saker om nye rapporter og artikler | Lest av nyhetsagenten |
 | NIBIO – nyheter (RSS) | https://nibio.no/utils/nibio-rss | Saker som nevner økologisk, økologi eller organic, og som omtaler en ny publikasjon | Testet |
 | NIBIO – alle publikasjoner | https://nibio.no/publikasjoner | Side 1, nyeste først. Kan ikke filtreres; se etter økologisk i tittelen | Testet |
@@ -185,6 +185,25 @@ WebSearch blander NORSØK med oljestandardene NORSOK. Søk heller på «Norsk se
 - **Første mandag i måneden:** «debio.no content uploads», «statsforvalteren økologisk tiltaksplan»,
   «mattilsynet høring økologi», «Ruralis økologisk» og «Agri Analyse økologisk», med årstallet, og
   «2018/848 amending» og «europalov økologiforordningen» for endringer i EUs økologiregelverk.
+
+### NORSØK og NVA
+
+NORSØK legger nå publikasjonene sine i Nasjonalt vitenarkiv (NVA, nva.sikt.no) i stedet for i Organic Eprints.
+Publikasjonslisten på norsok.no og postene i NVA viser innholdet bare med JavaScript, så WebFetch ser et tomt
+sideskall. Les dem med nettleseren uten skjerm i arbeidsområdet, gjennom skriptet `dashbord/skript/les_nva.js`
+(kommandoene står øverst i skriptet). Bruk en midlertidig mappe utenfor repoet:
+
+1. `node dashbord/skript/les_nva.js liste <mappe>` skriver alle publikasjonene fra NORSØK til
+   `<mappe>/norsok_liste.tsv` (dato, tittel, NVA-lenke), nyeste først. Ta for deg dem fra de siste 30 dagene
+   og dem uten fullstendig dato fra i år, og sjekk hver av dem med `publikasjonsforslag.py finn "<tittel>"`.
+2. `node dashbord/skript/les_nva.js post <mappe> <NVA-lenke> …` skriver teksten i posten (type, forfattere,
+   dato, serie, handle, sammendrag) til `<id>.txt` og laster ned PDF-en til `<id>.pdf` når den finnes. Les
+   PDF-en med `pdftotext` når det er uklart hvor stor den økologiske delen er.
+3. Bruk `https://hdl.handle.net/…`-lenken fra posten som `url`, eller `https://doi.org/…` for vitenskapelige
+   artikler. Har posten en «Link to original version» hos et annet nettsted (for eksempel Agropub), bruk den.
+4. Plakater, foredrag og andre presentasjoner («Other presentation», «Conference lecture») tas ikke med.
+   Samme artikkel kan stå flere ganger (for eksempel i Buskap og på Agropub); foreslå den bare én gang.
+5. At NORSØK er utgiver, er ikke nok. Vurder den økologiske delen etter «Hva som skal med».
 
 ### Nettsteder agenten ikke får åpnet
 
