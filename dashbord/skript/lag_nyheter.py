@@ -40,7 +40,7 @@ Feltene i data/nyheter.json:
 Arrangementer som er holdt, tas ikke med. Poster med feil hoppes over med en advarsel, så resten av
 siden blir laget. Reglene for hvilke saker som skal med, står i dashbord/NYHETSAGENT.md.
 """
-import argparse, datetime, html, json, os, re, shutil
+import argparse, datetime, html, json, os, re, shutil, sys
 
 HER = os.path.dirname(os.path.abspath(__file__))
 DASH = os.path.abspath(os.path.join(HER, '..'))
@@ -258,7 +258,11 @@ def main(argv=None):
     with open(os.path.join(SIDE, 'nyheter.html'), encoding='utf-8') as f:
         mal = f.read()
     ingen_arr = '          <li class="nyh-post nyh-ingen">Ingen kommende arrangementer er lagt inn.</li>'
+    if HER not in sys.path:
+        sys.path.insert(0, HER)
+    import lag_sok  # søkefeltet i menyen. Her, ikke øverst: lag_sok.py bruker funksjonene i denne filen
     side = (mal.replace('{{LOGO}}', logo_html())
+               .replace('{{SOKEFELT}}', lag_sok.sokefelt_html('../'))
                .replace('{{OMRADER}}', omrader_html(nyheter))
                .replace('{{TEMAER}}', temaer_html(nyheter))
                .replace('{{NYHETER}}', '\n'.join(nyhet_html(p) for p in nyheter))

@@ -60,6 +60,48 @@
   .oko-hovedmeny { gap: var(--cds-gap-sm); }
 }
 
+/* Søkefeltet i menyen. Finnes bare på nettsiden (settes inn av skriptene i dashbord/skript/, se lag_sok.py)
+   og sender til søkesiden okologiskitall.no/sok/. */
+.oko-skjult {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.oko-sokefelt { position: relative; flex: none; margin: 0 0 0 calc(var(--cds-gap-md) - var(--cds-gap-lg)); }
+.oko-sokefelt input {
+  width: 9.5rem;
+  font: inherit;
+  font-size: var(--cds-font-size-body);
+  line-height: 1.3;
+  color: var(--color-fg);
+  background: var(--color-panel);
+  border: 1px solid var(--cds-border);
+  border-radius: 999px;
+  padding: 5px 10px 5px 31px;
+  appearance: none;
+}
+.oko-sokefelt input::placeholder { color: var(--color-fg-muted); }
+.oko-sokefelt input:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.oko-sokefelt input::-webkit-search-decoration { display: none; }
+.oko-sokefelt svg {
+  position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+  width: 15px; height: 15px; color: var(--color-fg-muted); pointer-events: none;
+}
+/* 16 px på berøringsskjermer, ellers zoomer iPhone inn når feltet får fokus */
+@media (pointer: coarse) { .oko-sokefelt input { font-size: 16px; } }
+/* Med søkefeltet er menyraden bredere. Får ikke tittelen plass ved siden av den, går tittelen på egen
+   linje under, i stedet for å bli delt over flere linjer. Menyen og logoen blir stående øverst til høyre. */
+.oko-nettside .oko-topp { flex-wrap: wrap; }
+.oko-nettside .oko-topp .oko-title { flex: 1 1 auto; }
+/* Smal skjerm (meny og logo på egen rad): feltet står rett etter menyen og fyller plassen som er ledig. */
+@media (max-width: 900px) {
+  .oko-sokefelt { flex: 1 1 5rem; max-width: 11rem; margin: 0 auto 0 0; }
+  .oko-sokefelt input { width: 100%; }
+}
+@media (max-width: 600px) {
+  .oko-nettside .oko-topp .oko-merkerad { column-gap: var(--cds-gap-sm); }
+}
+@media print { .oko-sokefelt { display: none; } }
+
 /* logo – også knapp tilbake til Oversikt */
 .oko-logo {
   display: inline-flex;
@@ -160,6 +202,11 @@
   flex-direction: column;
 }
 .oko-card.oko-wide { grid-column: 1 / -1; }
+/* Kortet en lenke peker rett på (#kort-…, for eksempel fra søket på nettsiden) får litt luft over seg og
+   en ramme, så det går fram hvilket kort det gjelder. Rammen blir stående til en annen fane velges. */
+.oko-card, .oko-kpis { scroll-margin-top: var(--cds-gap-md); }
+.oko-funnet { outline: 2px solid var(--oko-logo-farge, #217a3c); outline-offset: 2px; }
+.oko-kpis.oko-funnet { outline-offset: 5px; border-radius: var(--cds-radius); }
 .oko-card-title {
   font-size: var(--cds-font-size-heading);
   font-weight: var(--cds-font-weight-medium);

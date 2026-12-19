@@ -30,6 +30,10 @@ lenke til kilden. Sakene står i `../data/nyheter.json`, og siden lages av `skri
 og kildelisten i [`NYHETSAGENT.md`](NYHETSAGENT.md). Saker som eieren må vurdere først, ligger i
 `../data/nyheter_gjennomgang.json` og vises ikke på nettsiden. Navnet i logoen er «Økologisk i tall og tekst».
 
+**Søket** `okologiskitall.no/sok/` (mappen `nettside/sok/`) søker i statistikken, publikasjonene, nyhetene og
+arrangementene på én gang. Søkefeltet står i menyen øverst på alle sidene. Søkeregisteret lages på nytt hver gang
+nettsiden bygges, av `skript/lag_sok.py`. Se «Søket» under.
+
 ## Mappene
 
 | Mappe / fil | Innhold |
@@ -39,7 +43,8 @@ og kildelisten i [`NYHETSAGENT.md`](NYHETSAGENT.md). Saker som eieren må vurder
 | `nettside/datasett/` | De 24 datasettene dashbordet viser (CSV + `fylkeskart.json`), og `datasett.json` med tittel, kilde og periode for hvert. |
 | `skript/oppdater_kilder.py` | Henter nye tall fra SSB (API-et PxWebApi v2) og Eurostat, og bygger datasett og nettside på nytt. |
 | `skript/bygg_datasett.py` | Lager datasettene i `nettside/datasett/` fra kildefilene i `../data/`. |
-| `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py` og `lag_nyheter.py`. |
+| `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py`, `lag_nyheter.py` og `lag_sok.py`. |
+| `skript/lag_sok.py` | Lager søkeregisteret `nettside/sok/sok.json` og søkesiden i `nettside/sok/` fra malen `side/sok.html` (med `sok.css` og `sok.js`), og søkefeltet i menyen på alle sidene. |
 | `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
 | `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
 | `PUBLIKASJONSAGENT.md` | Reglene og kildelisten for KI-agenten som foreslår nye publikasjoner til biblioteket. |
@@ -135,6 +140,35 @@ og hver visning kan lenkes til direkte, for eksempel `okologiskitall.no/publikas
   fra analysen (blant annet alle referanselistene) ligger i den lokale mappen, i `kilder/nettverksanalyse/`.
 - Siden teller bytte av visning som hendelser `nett-fane-…` i GoatCounter.
 
+## Søket
+
+Søket på `okologiskitall.no/sok/` dekker hele nettstedet. Søkefeltet i menyen øverst på hver side sender dit, og
+treffene deles inn i Statistikk, Publikasjoner, Nyheter og Arrangementer.
+
+- **Registeret** `nettside/sok/sok.json` lages av `skript/lag_sok.py`, som `lag_nettside.py` kjører til slutt.
+  Det lages altså på nytt ved hver publisering, så nye publikasjoner, nyheter og arrangementer blir søkbare
+  uten at noen trenger å gjøre noe. Registeret har ingen dato i seg og endres bare når innholdet endres.
+- **Statistikken:** én post per fane, per rad med nøkkeltall og per kort (figur eller tekst) i `side/index.html`,
+  med tittel, forklaring, utregning og kilder. I tillegg kan figurene søkes fram på navnene som finnes i tallene:
+  fylker, land, vekster, varer, dyreslag, varegrupper og salgskanaler. Hvilke navn som hører til hvilken figur,
+  står i `NAVN_I_FIGUR` øverst i `skript/lag_sok.py`. **Kommer det en ny figur, må den få en linje der** hvis den
+  skal kunne søkes fram på navnene i tallene; tittel og forklaring kommer med av seg selv. Enkelttall er ikke med.
+- **Publikasjonene, nyhetene og arrangementene** leses med de samme funksjonene som lager biblioteket og
+  nyhetssiden, så søket har nøyaktig de samme postene. Det søkes i tittel, beskrivelse eller omtale, forfattere,
+  utgiver, kilde, arrangør, sted, kategori og tema. Teksten i selve rapportene og artiklene er ikke med.
+- **Selve søket** skjer i nettleseren (`side/sok.js`); det finnes ingen søketjeneste bak. Alle ordene må finnes i
+  posten. Bokstavene brettes (ø → o, å → a, æ → ae), vanlige endelser tas med («poteter» finner «potet»), og
+  treff i tittelen teller mer enn treff i omtalen. Reglene står øverst i `side/sok.js`.
+- **Treff i statistikken** lenker rett til kortet, for eksempel `okologiskitall.no/#kort-melk`. Siden åpner da
+  fanen kortet ligger i, ruller dit og setter en ramme rundt kortet (`aapneLenke` i `side/oko.js`).
+- Et søk kan deles som lenke, for eksempel `okologiskitall.no/sok/?q=gulrot&vis=publikasjoner`.
+- **Søkefeltet i menyen** lages av `sokefelt_html()` i `skript/lag_sok.py` og settes inn av skriptene som lager
+  hver side (plassholderen `{{SOKEFELT}}` i malene). Det finnes bare på nettsiden, ikke i Claude-dashbordet.
+  Utseendet står i `side/oko.css`.
+- **Søkeordene telles ikke** i besøksstatistikken. Bare sidevisningen av `/sok/` telles (adressen i
+  `<link rel="canonical">`), og siden har `<meta name="referrer" content="strict-origin">`, så søkeordene i
+  adressen ikke følger med som henvisning når noen åpner et treff.
+
 ## Den automatiske oppdateringen på GitHub
 
 Arbeidsflyten `.github/workflows/oppdater.yml` i repoet:
@@ -158,6 +192,7 @@ Besøk på nettsiden telles med GoatCounter, uten informasjonskapsler: https://o
 `skript/lag_nettside.py`). Sidevisninger telles automatisk. Når noen bytter fane, telles det som en
 hendelse med navnet `fane-<fane>` (se `setLink` i `nettside/dash-adapter.js`). Besøk som kommer via
 økologisk2032.no, vises med denne adressen som henvisning (referrer) og siden `/?fane=maal`.
+Søkesiden telles som `/sok/`; søkeordene telles ikke (se «Søket»).
 
 ## Rettelser etter kontroll
 

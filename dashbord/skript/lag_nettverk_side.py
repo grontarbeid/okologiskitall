@@ -15,6 +15,7 @@ ROT = os.path.abspath(os.path.join(DASH, '..'))
 SIDE = os.path.join(DASH, 'side')
 sys.path.insert(0, HER)
 import lag_bibliotek  # noqa: E402  (logoen hentes på samme måte som i biblioteket)
+import lag_sok        # noqa: E402  (søkefeltet i menyen)
 
 MAANEDER = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember']
 e = html.escape
@@ -74,6 +75,7 @@ def main(argv=None):
         mal = f.read()
     data = json.dumps(n['data'], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     side = (mal.replace('{{LOGO}}', lag_bibliotek.logo_html())
+               .replace('{{SOKEFELT}}', lag_sok.sokefelt_html('../../'))
                .replace('{{KPIS}}', kpis)
                .replace('{{FUNN}}', ''.join('<li>' + e(t) + '</li>' for t in n['funn']))
                .replace('{{HVEM}}', hvem_tabell(n['hvem']))

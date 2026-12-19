@@ -2022,6 +2022,7 @@ function visSide(side, fokus) {
     if (paa && fokus) f.focus();
   }
   for (const s of sider) document.getElementById(s).hidden = s !== side;
+  document.querySelector('.oko-funnet')?.classList.remove('oko-funnet');
   tegnSide(side);
 }
 
@@ -2078,9 +2079,14 @@ for (const b of document.querySelectorAll('#karens-valg button')) {
   });
 }
 
+// Elementet en #lenke peker på. Det rulles fram igjen etter hvert som figurene over det blir tegnet,
+// helt til brukeren selv gjør noe på siden.
+let lenkeMaal = null;
+
 function aapneLenke() {
   // ?fane=maal åpner en fane og viser siden fra toppen (brukes av kampanjeadressen, se nettside/2032/).
   // #maal åpner fanen og ruller ned til den; #<id> åpner fanen elementet ligger i og ruller dit.
+  // Lenker rett til et kort (#kort-melk) brukes av søket på nettsiden; kortet får en ramme (oko-funnet).
   const fane = new URLSearchParams(location.search).get('fane');
   if (fane && sider.includes(fane)) {
     visSide(fane);
@@ -2093,7 +2099,14 @@ function aapneLenke() {
   const side = sider.includes(navn) ? navn : el.closest('.oko-page')?.id;
   if (!side) return;
   visSide(side);
-  if (side !== navn) el.scrollIntoView({ block: 'start' });
+  if (side === navn) return;
+  el.classList.add('oko-funnet');
+  el.scrollIntoView({ block: 'start' });
+  lenkeMaal = el;
+  const slipp = () => { lenkeMaal = null; };
+  for (const hendelse of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
+    window.addEventListener(hendelse, slipp, { once: true, passive: true });
+  }
 }
 
 fyllKilder();
@@ -2102,4 +2115,5 @@ aapneLenke();
 dash.onData(() => {
   fyllTekster();
   tegnSide(aktivSide);
+  if (lenkeMaal) lenkeMaal.scrollIntoView({ block: 'start' });
 });

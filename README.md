@@ -16,6 +16,10 @@ På **[okologiskitall.no/nyheter](https://okologiskitall.no/nyheter/)** ligger n
 lenke til kilden. Sakene står i `data/nyheter.json` og hentes av en KI-agent etter reglene i
 [`dashbord/NYHETSAGENT.md`](dashbord/NYHETSAGENT.md).
 
+På **[okologiskitall.no/sok](https://okologiskitall.no/sok/)** kan du søke i statistikken, publikasjonene,
+nyhetene og arrangementene på én gang. Søkefeltet står i menyen øverst på alle sidene. Søket skjer i
+nettleseren, og søkeregisteret lages på nytt hver gang siden publiseres.
+
 Under hver figur kan du åpne «Vis tallene» og «Vis kildene». Kildene lenker til siden hos kilden der
 tallene ligger, så du kan sjekke dem selv. Tallene dashbordet bygger på, ligger i `data/`, og de ferdige
 datasettene i `dashbord/nettside/datasett/`.

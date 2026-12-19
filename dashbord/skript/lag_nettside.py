@@ -3,14 +3,14 @@
 Sidekoden ligger i dashbord/side/ (index.html, oko.css, oko.js) og er den samme som i
 Claude-dashbordet. Dette skriptet pakker innholdet inn i et helt HTML-dokument og kopierer
 filene til dashbord/nettside/, sammen med dash-adapter.js, tema.css, d3 og datasettene.
-Til slutt lager det publikasjonsbiblioteket i dashbord/nettside/publikasjoner/ (se lag_bibliotek.py)
-og nyhetssiden i dashbord/nettside/nyheter/ (se lag_nyheter.py).
+Til slutt lager det publikasjonsbiblioteket i dashbord/nettside/publikasjoner/ (se lag_bibliotek.py),
+nyhetssiden i dashbord/nettside/nyheter/ (se lag_nyheter.py) og søket i dashbord/nettside/sok/ (se lag_sok.py).
 
 Kjør:  python3 dashbord/skript/lag_nettside.py
 Se resultatet lokalt:  cd dashbord/nettside && python3 -m http.server 8000   → http://localhost:8000
 (Siden må vises via en webserver – nettlesere slipper ikke til datafilene fra file://.)
 """
-import os, re, runpy, shutil
+import os, re, runpy, shutil, sys
 
 HER = os.path.dirname(os.path.abspath(__file__))
 DASH = os.path.abspath(os.path.join(HER, '..'))
@@ -24,6 +24,13 @@ innhold = re.sub(r'\s*<script src="oko\.js"></script>\s*', '\n', innhold)
 # I Claude-dashbordet går «Publikasjoner» og «Nyheter» i menyen til nettsiden; på nettsiden er lenkene relative.
 innhold = innhold.replace('href="https://okologiskitall.no/publikasjoner/"', 'href="publikasjoner/"')
 innhold = innhold.replace('href="https://okologiskitall.no/nyheter/"', 'href="nyheter/"')
+# Søkefeltet i menyen finnes bare på nettsiden (søket ligger på okologiskitall.no/sok/, se lag_sok.py).
+sys.path.insert(0, HER)
+import lag_sok  # noqa: E402
+innhold, satt_inn = re.subn(r'(<nav class="oko-hovedmeny".*?</nav>)', lambda m: m.group(1) + '\n    ' + lag_sok.sokefelt_html(''),
+                            innhold, count=1, flags=re.S)
+if not satt_inn:
+    print('ADVARSEL: fant ikke hovedmenyen i dashbord/side/index.html – søkefeltet ble ikke satt inn.')
 
 DOKUMENT = """<!doctype html>
 <html lang="nb">
@@ -85,3 +92,5 @@ runpy.run_path(os.path.join(HER, 'lag_bibliotek.py'), run_name='__main__')
 runpy.run_path(os.path.join(HER, 'lag_nettverk_side.py'), run_name='__main__')
 # Nyhetssiden (okologiskitall.no/nyheter/) lages fra data/nyheter.json.
 runpy.run_path(os.path.join(HER, 'lag_nyheter.py'), run_name='__main__')
+# Søket (okologiskitall.no/sok/) lages til slutt, fra sidekoden, datasettene, publikasjonene og nyhetene.
+runpy.run_path(os.path.join(HER, 'lag_sok.py'), run_name='__main__')

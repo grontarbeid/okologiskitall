@@ -179,6 +179,17 @@ def les_liste(sti):
     return poster, advarsler
 
 
+def les_med_id(sti):
+    """Leser listen, sorterer den slik den står på siden, og gir hver publikasjon id-en den har der.
+    Brukes også av lag_sok.py, så søket kan lenke til riktig publikasjon i biblioteket."""
+    poster, advarsler = les_liste(sti)
+    poster.sort(key=lambda p: (-p['aar'], sorteringsnokkel(p['tittel'])))
+    brukt = set()
+    for p in poster:
+        p['id'] = lag_id(p['tittel'], brukt)
+    return poster, advarsler
+
+
 def post_html(p):
     meta = [e(x) for x in (p['forfattere'], p['utgiver'], p['aar']) if x != '']
     if p['spraak'] == 'en':
@@ -289,21 +300,21 @@ def main(argv=None):
     ap.add_argument('--ut', default=os.path.join(DASH, 'nettside', 'publikasjoner'))
     a = ap.parse_args(argv)
 
-    poster, advarsler = les_liste(a.data)
+    poster, advarsler = les_med_id(a.data)
     for adv in advarsler:
         print('ADVARSEL publikasjoner:', adv)
     if not poster:
         print('Publikasjonsbiblioteket ble ikke laget: ingen gyldige publikasjoner.')
         return
-    poster.sort(key=lambda p: (-p['aar'], sorteringsnokkel(p['tittel'])))
-    brukt = set()
-    for p in poster:
-        p['id'] = lag_id(p['tittel'], brukt)
     kontrollert = max((p['kontrollert'] for p in poster if p['kontrollert']), default=max(p['lagt_til'] for p in poster))
 
     with open(os.path.join(SIDE, 'publikasjoner.html'), encoding='utf-8') as f:
         mal = f.read()
+    if HER not in sys.path:
+        sys.path.insert(0, HER)
+    import lag_sok  # søkefeltet i menyen. Her, ikke øverst: lag_sok.py bruker funksjonene i denne filen
     side = (mal.replace('{{LOGO}}', logo_html())
+               .replace('{{SOKEFELT}}', lag_sok.sokefelt_html('../'))
                .replace('{{FANER}}', faner_html())
                .replace('{{UNDERRADER}}', underrader_html(poster))
                .replace('{{TEMAER}}', temaer_html(poster))
@@ -311,7 +322,7 @@ def main(argv=None):
                .replace('{{POSTER}}', '\n'.join(post_html(p) for p in poster))
                .replace('{{ANTALL}}', str(len(poster)))
                .replace('{{KONTROLLERT}}', dato_tekst(kontrollert)))
-    igjen = re.findall(r'\{\{[A-Z]+\}\}', side)
+    igjen = re.findall(r'\{\{[A-Z_]+\}\}', side)
     if igjen:
         raise SystemExit('Malen har plassholdere uten innhold: ' + ', '.join(sorted(set(igjen))))
 

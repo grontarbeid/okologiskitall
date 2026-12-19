@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Søk – Økologisk landbruk i Norge</title>
+<meta name="description" content="Søk i statistikken, publikasjonene, nyhetene og arrangementene om økologisk landbruk på okologiskitall.no.">
+<link rel="canonical" href="https://okologiskitall.no/sok/">
+<!-- Søkeordene står i adressen (?q=…). Med «strict-origin» følger de ikke med videre som henvisning når
+     noen åpner et treff, verken til andre nettsteder eller til besøkstelleren på våre egne sider. -->
+<meta name="referrer" content="strict-origin">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tema.css">
+<link rel="stylesheet" href="../oko.css">
+<link rel="stylesheet" href="sok.css">
+</head>
+<body>
+<!-- Denne siden lages av dashbord/skript/lag_sok.py fra malen dashbord/side/sok.html. Søkeregisteret
+     (sok.json) lages av samme skript. Endre malen eller skriptet, ikke denne filen. -->
+<main id="dash-root" class="oko-nettside">
+<div class="oko sok" id="sok">
+  <header class="oko-head">
+    <div class="oko-topp">
+      <div class="oko-merkerad">
+        <nav class="oko-hovedmeny" aria-label="Nettstedet">
+          <a href="../">Statistikk</a>
+          <a href="../publikasjoner/">Publikasjoner</a>
+          <a href="../nyheter/">Nyheter</a>
+        </nav>
+        <a class="oko-logo" href="../" aria-label="Økologisk i tall og tekst – til statistikken">
+          {{LOGO}}
+        </a>
+      </div>
+      <h1 class="oko-title">Søk</h1>
+    </div>
+    <p class="oko-lede">Søk i statistikken, publikasjonene, nyhetene og arrangementene på én gang.</p>
+  </header>
+
+  <!-- Samme oppsett som i publikasjonsbiblioteket: menyen til venstre, søkefeltet og treffene til høyre.
+       Knappene, treffene og forslagene fylles inn av sok.js. -->
+  <div class="sok-oppsett">
+    <form class="sok-felt" role="search" id="sok-skjema" action="./" method="get">
+      <label class="oko-skjult" for="sok-q">Søk på hele nettstedet</label>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="sok-q" name="q" placeholder="Søk etter et ord eller et navn" maxlength="100" autocomplete="off" enterkeyhint="search">
+    </form>
+
+    <aside class="sok-side" aria-label="Avgrensning">
+      <h2 class="sok-side-tittel" id="sok-grupper-tittel">Søk i</h2>
+      <div class="sok-grupper" id="sok-grupper" role="group" aria-labelledby="sok-grupper-tittel"></div>
+    </aside>
+
+    <div class="sok-innhold">
+      <noscript><p class="sok-melding">Søket trenger JavaScript. Uten JavaScript kan du bla i <a href="../">statistikken</a>, <a href="../publikasjoner/">publikasjonene</a> og <a href="../nyheter/">nyhetene</a>.</p></noscript>
+      <p class="sok-status" id="sok-status" role="status" aria-live="polite"></p>
+      <div class="sok-treff" id="sok-treff"></div>
+
+      <section class="sok-start" id="sok-start" aria-labelledby="sok-start-tittel" hidden>
+        <h2 id="sok-start-tittel">Prøv for eksempel</h2>
+        <div class="sok-forslag" id="sok-forslag"></div>
+      </section>
+
+      <section class="oko-card oko-prose sok-om" id="om-soket" aria-labelledby="om-soket-tittel">
+        <h2 id="om-soket-tittel">Om søket</h2>
+        <p>Søket går gjennom alt som ligger på nettstedet: fanene og figurene i statistikken, publikasjonsbiblioteket, nyhetene og arrangementene. Treffene er delt inn etter hvor de hører hjemme, med de beste treffene øverst i hver del.</p>
+        <p><b>I statistikken</b> søker du i titlene og forklaringene til figurene, og i navnene som finnes i tallene: fylker, land, vekster, varer og dyreslag. Treffet åpner fanen og figuren der tallene står. Søket finner ikke enkelttall.</p>
+        <p><b>For publikasjoner, nyheter og arrangementer</b> søker du i tittelen og i omtalen som står på dette nettstedet, og i navn på forfattere, utgivere, kilder og steder. Selve rapportene og artiklene ligger hos kildene, og teksten i dem er ikke med i søket.</p>
+        <p>Alle ordene du skriver, må finnes i treffet. Store og små bokstaver er likt, du kan skrive o for ø og a for å, og vanlige endelser tas med: «poteter» finner også «potet».</p>
+        <p>Søket skjer i nettleseren din. Søkeordene står i adressen til siden, slik at du kan dele et søk som lenke, men de telles ikke i besøksstatistikken.</p>
+      </section>
+    </div>
+  </div>
+</div>
+<footer class="oko-bunn">
+<p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
+<p>Publikasjonene, nyhetene og arrangementene ligger hos kildene; søket lenker bare til dem. Laget med Claude (Anthropic). Koden: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
+<p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>
+</footer>
+</main>
+<script src="sok.js"></script>
+<!-- Besøkstelling uten informasjonskapsler: https://okologiskitall.goatcounter.com
+     Bare sidevisningen telles, som «/sok/» (adressen i canonical over). Søkeordene telles ikke. -->
+<script data-goatcounter="https://okologiskitall.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
