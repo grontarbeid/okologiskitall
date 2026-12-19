@@ -5,6 +5,70 @@
   "oppdatert": "2026-12-14",
   "orgprints_norsk": 56553
  },
- "forslag": [],
+ "forslag": [
+  {
+   "lagt_inn": "2026-12-19",
+   "funnet_hos": "NORSØK",
+   "publisert": "2026-06-17",
+   "tittel": "Økonomi ved kjøttproduksjon på kastrater",
+   "beskrivelse": "Dekningsbidragsberegninger fra to gårder, på Nordmøre og Romerike, som sammenligner kastrater med okser og viser hvordan lønnsomheten endrer seg ved omlegging til økologisk drift.",
+   "forfattere": "Ebbesvik og Bergslid",
+   "utgiver": "NORSØK",
+   "aar": 2026,
+   "kategori": "fagstoff",
+   "underkategori": "fagark",
+   "tema": [
+    "husdyr",
+    "okonomi",
+    "omlegging"
+   ],
+   "spraak": "no",
+   "tilgang": "gratis",
+   "url": "https://hdl.handle.net/11250/5529308",
+   "hvorfor": "NORSØK Faginfo nr. 4/2026. Har egne beregninger for økologisk kastrat- og okseproduksjon, med regelverkskrav til fôr. Eldre enn 30 dager, men ikke fanget opp tidligere fordi NORSØK nå legger publikasjonene i NVA. Lest i NVA og i PDF-en.",
+   "raad": "Legg inn"
+  },
+  {
+   "lagt_inn": "2026-12-19",
+   "funnet_hos": "NORSØK",
+   "publisert": "2026-06-23",
+   "tittel": "Pellets som strø til storfe - Et pilotforsøk med bruk av pellets som dypstrø til kviger",
+   "beskrivelse": "Pilotforsøk i det økologiske fjøset på Tingvoll gard som sammenligner trepellets og treflis som dypstrø til kviger, med vekt på fuktopptak, støv, renhet, liggeatferd, kostnader og arbeid.",
+   "forfattere": "Johanssen",
+   "utgiver": "NORSØK",
+   "aar": 2026,
+   "kategori": "forskning",
+   "underkategori": "rapporter",
+   "tema": [
+    "husdyr"
+   ],
+   "spraak": "no",
+   "tilgang": "gratis",
+   "url": "https://hdl.handle.net/11250/5531085",
+   "hvorfor": "NORSØK Rapport nr. 1/2026. Forsøket ble gjort med økologiske kviger, og rapporten knytter strøløsninger til kravet om tett liggeunderlag for økologiske storfe og målet om mer økologisk husdyrhold. Lest i NVA og i PDF-en.",
+   "raad": "Legg inn"
+  },
+  {
+   "lagt_inn": "2026-12-19",
+   "funnet_hos": "NORSØK",
+   "publisert": "2026-03-25",
+   "tittel": "Bærekraftig kjøtt fra kastrater på utmarksbeite - Bærekraftsanalyse på seks gårder med kjøttproduksjon på kastrater",
+   "beskrivelse": "Bærekraftsanalyse med verktøyet SMART på seks gårder med kastrater på utmarksbeite, to av dem økologiske, som gir gode resultater for miljø, økonomi, sosiale forhold og styring.",
+   "forfattere": "Bergslid og Ebbesvik",
+   "utgiver": "NORSØK",
+   "aar": 2026,
+   "kategori": "fagstoff",
+   "underkategori": "fagark",
+   "tema": [
+    "husdyr",
+    "klima"
+   ],
+   "spraak": "no",
+   "tilgang": "gratis",
+   "url": "https://hdl.handle.net/11250/5489852",
+   "hvorfor": "NORSØK Faginfo nr. 3/2026. To av de seks gårdene er økologiske, men analysen skiller i liten grad mellom driftsformene. Lest i NVA og i PDF-en.",
+   "raad": "Usikker: økologisk drift er bare en liten del av analysen."
+  }
+ ],
  "forkastet": []
 }
