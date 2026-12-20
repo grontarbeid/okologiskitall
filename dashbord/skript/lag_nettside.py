@@ -10,7 +10,7 @@ Kjør:  python3 dashbord/skript/lag_nettside.py
 Se resultatet lokalt:  cd dashbord/nettside && python3 -m http.server 8000   → http://localhost:8000
 (Siden må vises via en webserver – nettlesere slipper ikke til datafilene fra file://.)
 """
-import os, re, runpy, shutil, sys
+import json, os, re, runpy, shutil, sys
 
 HER = os.path.dirname(os.path.abspath(__file__))
 DASH = os.path.abspath(os.path.join(HER, '..'))
@@ -47,6 +47,7 @@ DOKUMENT = """<!doctype html>
 <main id="dash-root" class="oko-nettside">
 {innhold}
 <footer class="oko-bunn">
+{{SIST_OPPDATERT}}
 <p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
 <p>Tall: Statistisk sentralbyrå, Debio, Landbruksdirektoratet, Eurostat og FiBL. Fylkeskart: Kartverket (CC BY 4.0). Laget med Claude (Anthropic). Datasett og kode: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
 <p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>
@@ -75,9 +76,34 @@ document.querySelectorAll('.oko-epost[data-a][data-b]').forEach(function (el) {
 </body>
 </html>
 """
+
+
+def statistikkfiler():
+    """Det statistikksiden består av utenom sidekoden: datasettene og skriptene som tegner figurene.
+    Brukes til datoen nederst på siden (se sist_oppdatert.py). Tidspunktene i datasett.json holdes utenfor."""
+    filer = []
+    mappe = os.path.join(UT, 'datasett')
+    for navn in sorted(os.listdir(mappe)) if os.path.isdir(mappe) else []:
+        sti = os.path.join(mappe, navn)
+        if navn == 'datasett.json':
+            with open(sti, encoding='utf-8') as f:
+                innhold_fil = json.dumps(sist_oppdatert.uten_byggetid(json.load(f)), ensure_ascii=False, sort_keys=True)
+        else:
+            with open(sti, 'rb') as f:
+                innhold_fil = f.read()
+        filer.append(('datasett/' + navn, innhold_fil))
+    for sti in (os.path.join(SIDE, 'oko.js'), os.path.join(UT, 'dash-adapter.js')):
+        if os.path.exists(sti):
+            with open(sti, 'rb') as f:
+                filer.append((os.path.basename(sti), f.read()))
+    return filer
+
+
 os.makedirs(UT, exist_ok=True)
+import sist_oppdatert  # noqa: E402
+dokument = sist_oppdatert.stemple('statistikk', DOKUMENT.replace('{innhold}', innhold.strip()), statistikkfiler())
 with open(os.path.join(UT, 'index.html'), 'w', encoding='utf-8') as f:
-    f.write(DOKUMENT.replace('{innhold}', innhold.strip()))
+    f.write(dokument)
 for navn in ('oko.css', 'oko.js'):
     shutil.copyfile(os.path.join(SIDE, navn), os.path.join(UT, navn))
 mangler = [n for n in ('dash-adapter.js', 'tema.css', 'd3.v7.9.0.min.js', os.path.join('datasett', 'datasett.json'))

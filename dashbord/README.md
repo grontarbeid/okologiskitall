@@ -44,6 +44,7 @@ nettsiden bygges, av `skript/lag_sok.py`. Se «Søket» under.
 | `skript/oppdater_kilder.py` | Henter nye tall fra SSB (API-et PxWebApi v2) og Eurostat, og bygger datasett og nettside på nytt. |
 | `skript/bygg_datasett.py` | Lager datasettene i `nettside/datasett/` fra kildefilene i `../data/`. |
 | `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py`, `lag_nyheter.py` og `lag_sok.py`. |
+| `skript/sist_oppdatert.py` | Datoen «Siden ble sist oppdatert …» nederst på hver side. Husker i `../data/sist_oppdatert.json` hvordan hver side så ut sist, og setter ny dato når noe er endret. |
 | `skript/lag_sok.py` | Lager søkeregisteret `nettside/sok/sok.json` og søkesiden i `nettside/sok/` fra malen `side/sok.html` (med `sok.css` og `sok.js`), og søkefeltet i menyen på alle sidene. |
 | `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
 | `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
@@ -168,6 +169,26 @@ treffene deles inn i Statistikk, Publikasjoner, Nyheter og Arrangementer.
 - **Søkeordene telles ikke** i besøksstatistikken. Bare sidevisningen av `/sok/` telles (adressen i
   `<link rel="canonical">`), og siden har `<meta name="referrer" content="strict-origin">`, så søkeordene i
   adressen ikke følger med som henvisning når noen åpner et treff.
+
+## Datoen nederst på sidene
+
+Nederst på hver side står «Siden ble sist oppdatert» med en dato. Hver side har sin egen dato: statistikken,
+biblioteket, nettverksanalysen, nyhetssiden og søket.
+
+- Datoen settes av `skript/sist_oppdatert.py` når siden bygges. Skriptet regner ut et avtrykk av det siden
+  består av og sammenligner med avtrykket fra forrige bygging, som står i `../data/sist_oppdatert.json`. Er
+  avtrykket nytt, får siden dagens dato (norsk tid). Er det likt, står datoen stille.
+- **Det som teller:** alt innhold på siden. Noe nytt er lagt til, noe er tatt bort, eller tall eller tekst er
+  endret. For statistikken er det sidekoden, datasettene og skriptet som tegner figurene; for de andre sidene
+  listen eller registeret, tekstene i malen og skriptet. Et arrangement som er holdt og faller ut, teller.
+- **Det som ikke teller:** utseendet (CSS-filene), tidspunktene i `datasett.json`, og datoen kildene til
+  nyhetene sist ble gjennomgått. Den siste står øverst på nyhetssiden («Kildene ble sist gjennomgått …») og
+  endres hver gang nyhetsagenten har kjørt, også når den ikke fant noe.
+- Søkesiden får ny dato når søkeregisteret endres, altså når noe av det søket dekker, er endret.
+- `data/sist_oppdatert.json` skal legges inn sammen med sidene. Mangler filen, får alle sidene dagens dato.
+- En prøvebygging til en annen mappe (`--ut`) endrer ikke filen.
+- Plassholderen i malene heter `{{SIST_OPPDATERT}}` og står først i bunnteksten. Utseendet står i
+  `nettside/tema.css` (`.oko-oppdatert`).
 
 ## Den automatiske oppdateringen på GitHub
 

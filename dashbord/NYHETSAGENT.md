@@ -29,9 +29,12 @@ Agenten er en planlagt oppgave i Claude som kjører på hverdager. Reglene kan b
    som er holdt. Publiserte nyheter blir stående.
 7. Sett `oppdatert` i `data/nyheter.json` til dagens dato, også når det ikke er nye saker.
 8. Kjør `python3 dashbord/skript/lag_nettside.py`. Den skal ikke gi advarsler om nyheter eller søk. Se over
-   `git diff` og kontroller at bare nyhetsfilene, `dashbord/nettside/nyheter/` og søkeregisteret
-   `dashbord/nettside/sok/sok.json` er endret. Søkeregisteret lages på nytt ved hver bygging, så nye saker
-   blir søkbare på okologiskitall.no/sok/. Det skal følge med i samme innlegging.
+   `git diff` og kontroller at bare nyhetsfilene, `dashbord/nettside/nyheter/`, `dashbord/nettside/sok/` og
+   `data/sist_oppdatert.json` er endret. Søkeregisteret (`sok/sok.json`) lages på nytt ved hver bygging, så nye
+   saker blir søkbare på okologiskitall.no/sok/. Datoen «Siden ble sist oppdatert» nederst på nyhetssiden og
+   søkesiden settes også av byggingen når en sak eller et arrangement er lagt til, tatt bort eller endret, og
+   huskes i `data/sist_oppdatert.json`. Alt dette skal følge med i samme innlegging. Er bare `oppdatert`
+   endret, står datoen nederst stille; da er det bare datoen øverst («Kildene ble sist gjennomgått») som endres.
 9. Legg endringene inn i `main` med meldingen `Nyheter ÅÅÅÅ-MM-DD`. GitHub publiserer siden automatisk.
    Kontroller etterpå at publiseringen gikk gjennom.
 10. Skriv en kort rapport til eieren, på norsk: hva som ble lagt ut (tittel, kilde og lenke), hva som

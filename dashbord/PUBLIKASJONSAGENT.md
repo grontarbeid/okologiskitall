@@ -48,9 +48,11 @@ kjører på hverdager. Reglene kan bare endres av eieren.
   `python3 dashbord/skript/publikasjonsforslag.py legg-inn 1 3` (eller `legg-inn alle`) og deretter
   `python3 dashbord/skript/lag_nettside.py`. Byggingen skal ikke gi advarsler om publikasjoner eller søk. Se over
   `git diff`: bare `data/publikasjoner.csv`, `data/publikasjoner_gjennomgang.json`,
-  `dashbord/nettside/publikasjoner/` og søkeregisteret `dashbord/nettside/sok/sok.json` skal være endret.
-  Søkeregisteret lages på nytt ved hver bygging, så nye publikasjoner blir søkbare på okologiskitall.no/sok/;
-  det skal følge med i samme innlegging. Legg endringene inn i `main` med meldingen
+  `dashbord/nettside/publikasjoner/`, `dashbord/nettside/sok/` og `data/sist_oppdatert.json` skal være endret.
+  Søkeregisteret (`sok/sok.json`) lages på nytt ved hver bygging, så nye publikasjoner blir søkbare på
+  okologiskitall.no/sok/. Datoen «Siden ble sist oppdatert» nederst på biblioteket og søkesiden settes også av
+  byggingen, og huskes i `data/sist_oppdatert.json`. Alt dette skal følge med i samme innlegging. Legg
+  endringene inn i `main` med meldingen
   `Publikasjoner ÅÅÅÅ-MM-DD: N nye i biblioteket`. GitHub publiserer siden automatisk. Kontroller med
   `gh run list --repo grontarbeid/okologiskitall --limit 1` at publiseringen gikk gjennom.
 - **«forkast 2»**: kjør `python3 dashbord/skript/publikasjonsforslag.py forkast 2 --grunn "<grunnen>"`. Bruk

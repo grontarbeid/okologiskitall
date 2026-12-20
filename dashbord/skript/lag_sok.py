@@ -343,9 +343,20 @@ def main(argv=None):
         print('Søket ble ikke laget: fant ingenting å søke i.')
         return
 
+    # Ingen dato eller klokkeslett i registeret: da endrer filen seg bare når innholdet endrer seg, og den
+    # ukentlige kjøringen på GitHub publiserer ikke på nytt uten grunn.
+    register = json.dumps({'poster': poster}, ensure_ascii=False, separators=(',', ':')) + '\n'
+
     with open(os.path.join(SIDE, 'sok.html'), encoding='utf-8') as f:
         mal = f.read()
     side = mal.replace('{{LOGO}}', lag_bibliotek.logo_html())
+    # Datoen nederst endres når registeret er endret, altså når noe av det søket dekker, er endret
+    # (se sist_oppdatert.py).
+    import sist_oppdatert
+    with open(os.path.join(SIDE, 'sok.js'), encoding='utf-8') as f:
+        skript = f.read()
+    ekte = os.path.abspath(a.ut) == os.path.abspath(os.path.join(DASH, 'nettside', 'sok'))
+    side = sist_oppdatert.stemple('sok', side, [('sok.js', skript), ('sok.json', register)], lagre=ekte)
     igjen = sorted(set(re.findall(r'\{\{[A-ZÆØÅ_]+\}\}', side)))
     if igjen:
         raise SystemExit('Malen har plassholdere uten innhold: ' + ', '.join(igjen))
@@ -355,11 +366,8 @@ def main(argv=None):
         f.write(side)
     for navn in ('sok.css', 'sok.js'):
         shutil.copyfile(os.path.join(SIDE, navn), os.path.join(a.ut, navn))
-    # Ingen dato eller klokkeslett i registeret: da endrer filen seg bare når innholdet endrer seg, og den
-    # ukentlige kjøringen på GitHub publiserer ikke på nytt uten grunn.
     with open(os.path.join(a.ut, 'sok.json'), 'w', encoding='utf-8') as f:
-        json.dump({'poster': poster}, f, ensure_ascii=False, separators=(',', ':'))
-        f.write('\n')
+        f.write(register)
     kb = os.path.getsize(os.path.join(a.ut, 'sok.json')) / 1024
     print(f'Søket er laget i {a.ut}: {len(statistikk)} poster fra statistikken, {len(publikasjoner)} publikasjoner, '
           f'{len(nyheter)} nyheter og {len(arrangementer)} arrangementer ({kb:.0f} kB).')

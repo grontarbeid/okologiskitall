@@ -9,7 +9,7 @@ Kjør:  python3 dashbord/skript/lag_nyheter.py      (lag_nettside.py kjører det
 Test med en annen liste:  python3 dashbord/skript/lag_nyheter.py --data liste.json --ut mappe
 
 Feltene i data/nyheter.json:
-  oppdatert      datoen listen sist ble gjennomgått (ÅÅÅÅ-MM-DD); vises som «Sist oppdatert» på siden
+  oppdatert      datoen listen sist ble gjennomgått (ÅÅÅÅ-MM-DD); vises som «Kildene ble sist gjennomgått» øverst på siden
 
   nyheter – én post per sak:
     dato         datoen saken ble lagt ut hos kilden (ÅÅÅÅ-MM-DD)
@@ -268,9 +268,17 @@ def main(argv=None):
                .replace('{{NYHETER}}', '\n'.join(nyhet_html(p) for p in nyheter))
                .replace('{{ARRANGEMENTER}}', '\n'.join(arrangement_html(p) for p in arrangementer) or ingen_arr)
                .replace('{{ANTALL_NYHETER}}', str(len(nyheter)))
-               .replace('{{ANTALL_ARRANGEMENTER}}', str(len(arrangementer)))
-               .replace('{{OPPDATERT_ISO}}', oppdatert.isoformat())
-               .replace('{{OPPDATERT}}', dato_tekst(oppdatert)))
+               .replace('{{ANTALL_ARRANGEMENTER}}', str(len(arrangementer))))
+    # Datoen nederst endres når en sak eller et arrangement er lagt til, tatt bort eller endret, eller
+    # tekstene eller skriptet er endret (se sist_oppdatert.py). Datoen kildene sist ble gjennomgått, settes
+    # inn etterpå og teller ikke med: en gjennomgang uten funn endrer ikke innholdet på siden.
+    import sist_oppdatert
+    with open(os.path.join(SIDE, 'nyheter.js'), encoding='utf-8') as f:
+        skript = f.read()
+    ekte = os.path.abspath(a.ut) == os.path.abspath(os.path.join(DASH, 'nettside', 'nyheter'))
+    side = sist_oppdatert.stemple('nyheter', side, [('nyheter.js', skript)], lagre=ekte)
+    side = (side.replace('{{OPPDATERT_ISO}}', oppdatert.isoformat())
+                .replace('{{OPPDATERT}}', dato_tekst(oppdatert)))
     igjen = sorted(set(re.findall(r'\{\{[A-Z_]+\}\}', side)))
     if igjen:
         raise SystemExit('Malen har plassholdere uten innhold: ' + ', '.join(igjen))
@@ -281,7 +289,7 @@ def main(argv=None):
     for navn in ('nyheter.css', 'nyheter.js'):
         shutil.copyfile(os.path.join(SIDE, navn), os.path.join(a.ut, navn))
     print(f'Nyhetssiden er laget i {a.ut}: {len(nyheter)} nyheter og {len(arrangementer)} arrangementer, '
-          f'sist oppdatert {oppdatert.isoformat()}.')
+          f'kildene sist gjennomgått {oppdatert.isoformat()}.')
 
 
 if __name__ == '__main__':
