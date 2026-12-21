@@ -1,149 +1,6 @@
 {
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
-  "saker": [
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-15", "dato": "2026-12-14", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Dansk producent af plantebøffer har mistet tålmodigheden og skifter kurs",
-      "url": "https://okonu.dk/mad-og-marked/dansk-producent-af-planteboeffer-skifter-kurs",
-      "omtale": "Perfect Season, som tidligere het Planteslagterne, har i åtte år laget plantebøffer og andre veganske alternativer til kjøtt. Medgründer og administrerende direktør Henrik Christensen sier til FødevareWatch at markedet for plantebaserte alternativer til kjøtt har stagnert, og selskapet vil derfor vokse ved å utvide sortimentet med nyutviklede økologiske energikuler og energibarer med sjokolade.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken er en kort bedriftsnyhet som gjengir et intervju i FødevareWatch. Den handler om markedet for plantebaserte kjøtterstatninger; økologisk nevnes bare ved at de nye snacksproduktene er økologiske. Saken har ingen tall for salg eller marked. Hele teksten lot seg lese.",
-      "raad": "Forkast. Bare en liten del handler om økologisk, og saken sier ikke noe om økologisk landbruk eller økologimarkedet."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-16", "fra": "2027-02-08", "til": "2027-03-01", "tid": "kl. 18–20", "sted": "Digitalt", "format": "Digitalt", "omrade": "Norge",
-      "arrangor": "Norsk Landbruksrådgiving", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon",
-      "tittel": "Dyrking av potet i mindre skala – for direkte salg og matberedskap",
-      "url": "https://www.nlr.no/kalender/2027/02/innlandet/dyrking-av-potet-i-mindre-skala-for-direkte-salg-og-matberedskap",
-      "omtale": "Tre nettmøter (8. og 22. februar og 1. mars) om potetdyrking i mindre skala uten kjemisk plantevern. Påmeldingsfrist 1. februar; 600 kroner for medlemmer i NLR og 1200 kroner for andre, pluss merverdiavgift.",
-      "hvorfor": "Arrangøren er Norsk Landbruksrådgiving (gruppe B), og arrangementer fra kilder utenfor gruppe A går til gjennomgang. Funnet i kalenderen til NORSØK under «Andres arrangementer» og lest på NLRs egen side. NLR har merket webinaret «Økologisk» og viser til «økopotet-webinarene» i mars 2026, men teksten sier bare «uten kjemisk plantevern». Bare siden for 8. februar ble lest; den beskriver alle tre kveldene. NORSØKs kalender oppgir 22. desember 2026 for den andre kvelden, mens NLRs side oppgir 22. februar 2027. Kontrollert 17.12.2026: NLRs kalender, som ble lest fram til 1. februar 2027, har ikke noe slikt nettmøte 22. desember 2026.",
-      "raad": "Publiser. Norsk, digitalt arrangement som NLR har merket som økologisk, med påmeldingsfrist 1. februar."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-17", "dato": "2026-12-15", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Grises forkærlighed for cikorie sætter græsblandinger på prøve",
-      "url": "https://okonu.dk/mennesker-og-meninger/grises-forkaerlighed-for-cikorie-saetter-graesblandinger-paa-proeve",
-      "omtale": "På en økologisk mark sør for Holstebro prøver Innovationscenter for Økologisk Landbrug og SEGES Innovation ut blandinger av gras og urter som drektige purker beiter på i tillegg til det vanlige fôret. Noen steder blir beitestripene svarte fordi grisene roter opp jorda, og en stor andel sikori i blandingen kan være en utfordring; store bare flekker kan bli et miljøproblem, sier konsulent Marie Buus. Tar purkene opp mer næring fra marka, kan det trolig spares kraftfôr, ifølge sjefkonsulent Sarah-Lina Aagaard Schild.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken er en feltreportasje med video om et forsøk med økologiske purker på beite. Forsøket er ikke avsluttet, og saken har ingen tall, bare foreløpige erfaringer. Artikkelen omtaler konsulenten både som Marie Buus og Marie Lund Buus. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken handler om økologisk husdyrhold i praksis og ligner sakene fra Økologisk Nu som er godkjent tidligere."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-17", "fra": "2027-01-15", "til": "2027-01-15", "tid": "kl. 10–11", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
-      "arrangor": "Landsbygdsnätverket, sammen med länsstyrelsene, Eldrimner og LRF Mat & Dryck", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
-      "tittel": "Förädlar du livsmedel? Det finns stöd att söka!",
-      "url": "https://www.ekolantbruk.se/aktiviteter/foradlar-du-livsmedel-det-finns-stod-att-soka",
-      "omtale": "Nettmøte om investeringsstøtte til foredling av jordbruksprodukter i Sverige og vilkårene for å søke. Påmeldingsfrist 13. januar.",
-      "hvorfor": "Kilden er i gruppe A, og arrangementet står i aktivitetskalenderen til Ekologiska Lantbrukarna. Teksten nevner ikke økologisk produksjon, og Ekologiska Lantbrukarna er ikke blant arrangørene. Dato og tid er lest på siden hos Ekologiska Lantbrukarna; påmeldingen skjer hos Landsbygdsnätverket.",
-      "raad": "Forkast. Arrangementet handler ikke om økologisk landbruk, og støtteordningen er svensk."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-17", "fra": "2027-04-20", "til": "2027-05-19", "sted": "Digitalt og Mikkeli", "format": "Fysisk og digitalt", "omrade": "Finland",
-      "arrangor": "Pellervon taloustutkimus (PTT) og Pro Luomu", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "sprak": "fi",
-      "tittel": "Hyödynnä käyttäytymistieteen keinoja työssäsi – tule Tuuppaustislaamoon!",
-      "oversatt": "Bruk virkemidler fra atferdsvitenskapen i arbeidet ditt – kom til Tuuppaustislaamo!",
-      "url": "https://proluomu.fi/hyodynna-kayttaytymistieteen-keinoja-tyossasi-tule-tuuppaustislaamoon/",
-      "omtale": "Idéverksted i to deler om dulting (nudging) i miljøarbeid: nettmøte 20. april kl. 13–15.45 og samling 18.–19. mai ved Xamk i Mikkeli. Gratis, høyst 25 deltakere, påmeldingsfrist 16. mars.",
-      "hvorfor": "Kilden er i gruppe A, og Pro Luomu er medarrangør. Teksten handler om atferdsvitenskap og dulting i miljøarbeid og nevner ikke økologisk landbruk eller økologisk mat. Lagt ut hos Pro Luomu 10. desember 2026. Deltakerne må være med på begge delene, og reise og opphold betales av deltakerens arbeidsgiver.",
-      "raad": "Forkast. Arrangementet handler ikke om økologisk landbruk, og det er et finsk verksted med fysisk del i Mikkeli."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-17", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
-      "tittel": "To økologiske sværvægtere har meldt sig under de fælles faner til dansk eksportfremstød",
-      "url": "https://okonu.dk/mad-og-marked/to-oekologiske-svaervaegter-har-meldt-sig-under-de-faelles-faner-til-dansk-eksportfremstoed",
-      "omtale": "Midsona Danmark, som blant annet eier Urtekram, og Friland er tilbake på den danske fellesstanden på økologimessen Biofach i Nürnberg 16.–19. februar 2027, etter flere års fravær. Dennis Hvam, internasjonal markedssjef i Økologisk Landsforening, har sendt invitasjoner til over 1000 internasjonale innkjøpere og andre som abonnerer på nyhetsbrevet til Organic Denmark. Friland henter rundt 70 prosent av omsetningen i utlandet, og direktør Svend Schou Borch sier Tyskland er selskapets klart største marked; der har overproduksjon gitt et stort prispress, ifølge artikkelen.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken handler i sin helhet om økologisk eksport og den danske fellesstanden på Biofach 2027, som Økologisk Landsforening står bak sammen med Bio Aus Dänemark. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken handler om økologisk eksport og om Biofach 2027, som står blant arrangementene på siden."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-17", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Dyrevelfærdsdebatten sætter især spor i indkøbskurven hos de unge",
-      "url": "https://okonu.dk/mad-og-marked/dyrevelfaerdsdebatten-saetter-isaer-spor-i-indkoebskurven-hos-de-unge",
-      "omtale": "En måling Verian har gjort for World Animal Protection Danmark blant 1045 voksne dansker viser at 16 prosent oppgir at de kjøper mindre svinekjøtt på grunn av debatten om dyrevelferd, og at 12 prosent kjøper mer økologisk svinekjøtt eller svinekjøtt fra frilandsbruk. Blant dem mellom 18 og 35 år har 42 prosent endret innkjøpene. Friland venter en liten framgang i julesalget fra i fjor, men direktør Svend Schou Borch sier det er for tidlig å gjøre opp status.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken handler om hvordan debatten om dyrevelferd for griser påvirker innkjøpene; anslagsvis en tredel handler om økologisk svinekjøtt. Tallet på 12 prosent gjelder økologisk og friland samlet. Målingen ble gjort 26. november–3. desember 2026. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken har tall fra en ny måling av etterspørselen etter økologisk svinekjøtt og frilandsgris i Danmark, selv om økologisk bare er en del av saken."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-16", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Forskere vil løse økologisk proteinproblem med bakterier",
-      "url": "https://okonu.dk/mark-og-stald/forskere-vil-loese-oekologiens-proteinproblem-med-bakterier",
-      "omtale": "I forskningsprosjektet NextOrganic vil forskere ved Aarhus Universitet og DTU bruke fermentering med naturlig forekommende bakterier til å berike planteprotein fra hestebønner og rapskake med essensielle aminosyrer. Økologiske produsenter kan ikke tilsette syntetisk framstilte aminosyrer i fôret, og professor Jan Værum Nørgaard ved Aarhus Universitet sier at de derfor må gi mer protein enn nødvendig, noe som kan føre til større nitrogenutslipp. Forskerne har vist at en totrinnsfermentering lar seg gjøre, men teknologien er ikke klar for kommersiell bruk, og et ferdig produkt ventes tidligst rundt 2032.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Saken handler i sin helhet om fôr i økologisk husdyrhold. Prosjektet er ikke avsluttet, og saken har ingen måltall. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken handler i sin helhet om økologisk fôr og ligner sakene fra Økologisk Nu som er godkjent tidligere."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-16", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Forsker er overrasket over hønserace i nyt studie, der skal gøre op med aflivningen af hanekyllinger",
-      "url": "https://okonu.dk/mark-og-stald/forsker-er-overrasket-over-resultater-i-nyt-studie-der-skal-goere-op-med-aflivningen-af-hanekyllinger",
-      "omtale": "I prosjektet HOPeS prøver forskere ved Aarhus Universitet ut hønseraser som både kan legge egg og brukes i kjøttproduksjon, med mål om å unngå at hanekyllinger avlives som daggamle. En seniorforsker ved universitetet sier rasen Lohmann Dual overrasket med lavere samlet fôrforbruk enn rasen Dekalb, mens fôrutnyttelsen var den samme. Under økologiske forhold var dødeligheten under en halv prosent blant hanekyllingene, som ble slaktet ved 14 uker; ifølge Fødevarestyrelsen avlives rundt tre millioner daggamle hanekyllinger i eggproduksjonen i Danmark hvert år.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Forsøket er gjort under økologiske forhold, men saken handler om kombinasjonsraser generelt; anslagsvis en firedel handler om økologisk. Resultatene er foreløpige, og artikkelen tar forbehold om at dødeligheten kan bli en annen i praksis. Artikkelen skriver navnet på seniorforskeren som Sanna Stenfeldt; navnet er utelatt i omtalen fordi skrivemåten ikke er kontrollert mot andre kilder. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken gjelder forskning på økologisk fjørfehold, men resultatene er foreløpige."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-17", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Danske strandkrabber kan erstatte soja i økologisk hønsefoder",
-      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/126907/danske-strandkrabber-kan-erstatte-soja-i-oekologisk-hoensefoder",
-      "omtale": "Det nylig avsluttede innovasjonsprosjektet UPFORCRABS har utviklet og prøvd ut en metode for å lage fôringredienser av strandkrabber fra danske farvann, som kan erstatte en del av den importerte soyaen i fôr til økologiske verpehøner. Fôringsforsøk ga større og tyngre egg med sterkere farge på plommen; ved 3 prosent innblanding ble det ikke påvist PFAS i eggene, mens høyere innblanding ga lave, men målbare mengder i enkelte egg. Bak prosjektet står bedriften Decameal sammen med Aarhus Universitet, Bælternes Fiskeriforening og STECAO/DryCess.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Effektivt Landbrug er en dansk landbruksavis; den er brukt som tilleggskilde («Samme sak hos …») før, men ikke som egen kilde. Saken gjengir resultater fra prosjektet, som ifølge artikkelen er støttet med godt 3 millioner danske kroner av Food & Bio Cluster Denmark. Nesten hele saken handler om fôr til økologiske verpehøner. Artikkelen oppgir ikke hvor høy innblanding som ga PFAS i egg. Hele teksten lot seg lese.",
-      "raad": "Publiser. Saken handler om fôr til økologiske verpehøner og har konkrete forsøksresultater."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-16", "omrade": "Europa", "hvor": "EU", "kilde": "Ruokavirasto", "avsender": "offentlig etat i Finland", "tema": "Regelverk", "sprak": "fi",
-      "tittel": "Huomioi luomurehujen ja -elintarvikkeiden tehostettu tuontivalvonta 1.1.2027 alkaen",
-      "oversatt": "Vær oppmerksom på skjerpet importkontroll av økologisk fôr og økologiske næringsmidler fra 1.1.2027",
-      "url": "https://www.ruokavirasto.fi/teemat/luomu/luomu-uutisia_kansio/huomioi-luomurehujen-ja--elintarvikkeiden-tehostettu-tuontivalvonta-1.1.2027-alkaen",
-      "omtale": "EU-kommisjonen har i gjennomføringsforordning (EU) 2026/2720 listet opp økologiske produkter og opprinnelsesland utenfor EU som skal kontrolleres ekstra ved import fra 1. januar til 31. desember 2027: soya fra Kina og Togo, bananer fra Ecuador og Peru, og avokado og kakao fra Peru. Den finske matmyndigheten Ruokavirasto skriver at dokumentene for alle økologiske fôr- og næringsmiddelpartier kontrolleres ved fortollingen, og at tollen tar prøver etter en risikovurdering for å kontrollere rester av plantevernmidler. Partiet kan ikke tas i bruk før analyseresultatene foreligger.",
-      "hvorfor": "Kilden er i gruppe B, og saken handler tydelig om regelverket for import av økologiske varer. Den er skrevet for finske importører og beskriver også finske rutiner, blant annet forhåndsvarsel til Ruokavirasto for enkelte fôrvarer; listen over produkter og land kommer fra EU-forordningen. Området er satt til Europa fordi listen kommer fra en EU-forordning; saken kan også stå under Finland. Hele teksten lot seg lese, fra en lagret kopi hentet 18.12.2026.",
-      "raad": "Publiser. Saken handler i sin helhet om økologisk regelverk, med en konkret liste over produkter og land."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-15", "omrade": "Sverige", "kilde": "Svensk Dagligvaruhandel", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "sv",
-      "tittel": "Ny rapport: EMV driver upp ekologisk och svenskmärkt försäljning",
-      "url": "https://www.mynewsdesk.com/se/svensk-dagligvaruhandel-ekonomisk-foerening/pressreleases/ny-rapport-emv-driver-upp-ekologisk-och-svenskmaerkt-foersaeljning-3488038",
-      "omtale": "Andelen økologiske matvarer er 5,8 prosent blant dagligvarekjedenes egne merkevarer (EMV), mot 3,7 prosent av det samlede matsalget, ifølge rapporten «Fakta om maten: Egna märken i varukorgen», som HUI Research har laget for bransjeorganisasjonen Svensk Dagligvaruhandel. Egne merkevarer sto for 28 prosent av salgsvolumet i svensk dagligvarehandel i 2025. Administrerende direktør Karin Brynell sier egne merkevarer spiller en viktig rolle for utvalget av svenskproduserte, økologiske og sunne matvarer.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Pressemelding fra bransjeorganisasjonen for dagligvarehandelen i Sverige. Den handler om kjedenes egne merkevarer; økologisk står i tittelen, men utgjør en liten del av teksten. Pressemeldingen sier ikke hvilket år andelene 5,8 og 3,7 prosent gjelder, eller om de er målt i verdi eller volum. Selve rapporten lot seg ikke åpne. Hele pressemeldingen lot seg lese.",
-      "raad": "Forkast. Bare en liten del handler om økologisk, og tallene for økologisk mangler år og måleenhet."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-18", "dato": "2026-12-15", "omrade": "Sverige", "kilde": "ATL", "avsender": "landbruksavis", "tema": "Marked", "sprak": "sv",
-      "tittel": "Unik ekogård säljs i delar",
-      "url": "https://atl.nu/ekomark-sald-for-over-en-halv-miljon-per-hektar",
-      "omtale": "30 hektar åkerjord på den kjente økogården Ängavallen er solgt for 515 000 svenske kroner per hektar, skriver ATL. Resten av gården kan bli solgt i flere deler.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Kort notis i den svenske landbruksavisen ATL. Overskriften i artikkelen er «Unik ekogård säljs i delar», mens sidetittelen er «Ekomark såld för över en halv miljon per hektar». Datoen står uten årstall; bildeteksten viser til desember 2026. Notisen sier ikke hvor gården ligger, eller hvem som har solgt og kjøpt. Hele teksten lot seg lese.",
-      "raad": "Forkast. Notisen handler om et eiendomssalg og sier ikke noe om økologisk drift eller marked."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-21", "fra": "2027-01-27", "til": "2027-01-27", "tid": "kl. 9–10", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
-      "arrangor": "Jordbruksverket", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
-      "tittel": "Proteinförsörjning i ekologisk mjölkproduktion",
-      "url": "https://www.ekolantbruk.se/aktiviteter/proteinforsorjning-i-ekologisk-mjolkproduktion",
-      "omtale": "Webinar der Niels Andresen fra HIR Skåne snakker om proteinforsyning i økologisk melkeproduksjon: kuenes proteinbehov, hvordan melkekyr fôres i dag, beregninger av mulig større areal med økologiske proteinvekster og veier til mindre import av proteinfôr. Påmeldingsfrist 25. januar.",
-      "hvorfor": "Kilden er i gruppe A, og arrangementet står i aktivitetskalenderen til Ekologiska Lantbrukarna, men arrangøren er Jordbruksverket (gruppe B). Dato, tid og påmeldingsfrist er lest på siden hos Ekologiska Lantbrukarna. Påmeldingssiden hos Jordbruksverket lot seg ikke åpne, så opplysningene er ikke bekreftet på arrangørens egen side. Siden sier ikke om webinaret er gratis.",
-      "raad": "Publiser. Digitalt fagarrangement som i sin helhet handler om økologisk melkeproduksjon, på linje med webinaret «Robust utsäde», som ble godkjent 11.12.2026."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-21", "dato": "2026-12-18", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Økologikunder tænker klima og køber mindre kød – andre tvivler på, at maden gør en forskel",
-      "url": "https://okonu.dk/mad-og-marked/oekologikunder-koeber-mindre-koed-andre-tvivler-paa-at-maden-goer-en-forskel",
-      "omtale": "I en kronikk skriver forskerne Tove Christensen, Sigrid Denver og Peter Sandøe ved Københavns Universitet om prosjektet ØKO-KOST, som bygger på en spørreundersøkelse blant 1800 danske forbrukere i 2022. De sammenligner tidelen som bruker mest på økologisk mat, med tidelen som bruker minst: De med høyt økologiforbruk er mer opptatt av klima og bruker en mindre del av matbudsjettet på storfe- og svinekjøtt og en større del på grønnsaker. De med lavt økologiforbruk oppgir oftere at klimavennlig mat smaker dårligere og er for dyr, og forskerne etterlyser tiltak som tar tak i praktiske, holdningsmessige og økonomiske hindre.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Teksten er en kronikk skrevet av forskerne selv, ikke en nyhetsartikkel. Den handler i sin helhet om forbrukere av økologisk mat. Undersøkelsen er fra 2022. Hele teksten lot seg lese.",
-      "raad": "Publiser. Kronikken formidler forskning om hvem som kjøper økologisk mat, og hvorfor. Omtalen sier at det er en kronikk."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-21", "sted": "Ikke bekreftet", "omrade": "Norge",
-      "arrangor": "Ikke bekreftet", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
-      "tittel": "Oppal av småplanter",
-      "url": "https://okologisknorge.no/hva-skjer/februar/oppal-av-smaaplanter/",
-      "hvorfor": "Funnet i nettsøk i kalenderen til Økologisk Norge, under februar. Sidene under /hva-skjer/ lar seg ikke lese automatisk, og søketreffet viser bare tittel og lenke. Dato, årstall, sted og arrangør er derfor ikke bekreftet.",
-      "raad": "Se på lenken. Gjelder arrangementet februar 2027, kan det legges ut når dato og sted er oppgitt."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-21", "sted": "Ikke bekreftet", "omrade": "Norge",
-      "arrangor": "Ikke bekreftet", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
-      "tittel": "Mer aktivitet i din skolehage",
-      "url": "https://okologisknorge.no/hva-skjer/februar/mer-aktivitet-i-din-skolehage/",
-      "hvorfor": "Funnet i nettsøk i kalenderen til Økologisk Norge, under februar. Sidene under /hva-skjer/ lar seg ikke lese automatisk, og søketreffet viser bare tittel og lenke. Dato, årstall, sted og arrangør er derfor ikke bekreftet.",
-      "raad": "Se på lenken. Gjelder arrangementet februar 2027, kan det legges ut når dato og sted er oppgitt."
-    }
-  ],
+  "saker": [],
   "forkastet": [
     {
       "forkastet": "2026-11-30", "kilde": "Driva",
@@ -174,6 +31,26 @@
       "forkastet": "2026-12-08", "kilde": "Land",
       "url": "https://www.land.se/lantbruk/ekonomi/a/rusning-efter-ekoapplen",
       "grunn": "Redaktøren forkastet saken. Gårdsreportasje uten tall, og bare ingressen lot seg lese."
+    },
+    {
+      "forkastet": "2026-12-21", "kilde": "Pro Luomu",
+      "url": "https://proluomu.fi/hyodynna-kayttaytymistieteen-keinoja-tyossasi-tule-tuuppaustislaamoon/",
+      "grunn": "Redaktøren forkastet arrangementet. Idéverksted om dulting i miljøarbeid; teksten nevner ikke økologisk landbruk."
+    },
+    {
+      "forkastet": "2026-12-21", "kilde": "ATL",
+      "url": "https://atl.nu/ekomark-sald-for-over-en-halv-miljon-per-hektar",
+      "grunn": "Redaktøren forkastet saken. Notis om salg av åkerjord på en økologisk gård."
+    },
+    {
+      "forkastet": "2026-12-21", "kilde": "Økologisk Norge",
+      "url": "https://okologisknorge.no/hva-skjer/februar/oppal-av-smaaplanter/",
+      "grunn": "Redaktøren forkastet arrangementet. Dato, sted og arrangør var ikke bekreftet."
+    },
+    {
+      "forkastet": "2026-12-21", "kilde": "Økologisk Norge",
+      "url": "https://okologisknorge.no/hva-skjer/februar/mer-aktivitet-i-din-skolehage/",
+      "grunn": "Redaktøren forkastet arrangementet. Dato, sted og arrangør var ikke bekreftet."
     }
   ]
 }

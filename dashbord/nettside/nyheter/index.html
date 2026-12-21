@@ -51,17 +51,17 @@
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">54</span></button>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">14</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">64</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">17</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">54</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">64</span></button>
     <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">12</span></button>
-    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">11</span></button>
-    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">11</span></button>
+    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">19</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">12</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">5</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
-    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">10</span></button>
+    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">11</span></button>
     <button type="button" data-omrade="internasjonalt" aria-pressed="false">Internasjonalt <span class="nyh-antall">4</span></button>
   </div>
 
@@ -70,11 +70,11 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">54</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">64</span></button>
           <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">14</span></button>
-          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">16</span></button>
-          <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">7</span></button>
-          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">17</span></button>
+          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">20</span></button>
+          <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">8</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">22</span></button>
         </div>
       </div>
       <div id="nyh-arr-boks" hidden>
@@ -95,6 +95,49 @@
             <p class="nyh-omtale">Danskene kjøpte økologiske matvarer for 15,8 milliarder danske kroner i detaljhandelen i 2025, 5 prosent mer enn året før, viser tall Danmarks Statistik la fram 18. desember. Økologisk Landsforening skriver at foreningens analyser av handledata fra Kauza for 2026 viser at økologi ikke vinner terreng i handlekurvene nå, mens markedssjef Birgitte Jørgensen sier det er tegn til at antallet økologiske varer i butikkhyllene har sluttet å falle. Foreningen oppfordrer danskene til å velge økologisk julemat, og Friland-direktør Svend Schou Borch sier til Økologisk Nu at julesalget har startet lovende.</p>
             <p class="nyh-merker"><span>Marked</span><span>Avsender: interesseorganisasjon</span></p>
           </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-18">18. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/oekologikunder-koeber-mindre-koed-andre-tvivler-paa-at-maden-goer-en-forskel" target="_blank" rel="noopener" lang="da">Økologikunder tænker klima og køber mindre kød – andre tvivler på, at maden gør en forskel<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I en kronikk skriver forskerne Tove Christensen, Sigrid Denver og Peter Sandøe ved Københavns Universitet om prosjektet ØKO-KOST, som bygger på en spørreundersøkelse blant 1800 danske forbrukere i 2022. De sammenligner tidelen som bruker mest på økologisk mat, med tidelen som bruker minst: De med høyt økologiforbruk er mer opptatt av klima og bruker en mindre del av matbudsjettet på storfe- og svinekjøtt og en større del på grønnsaker. De med lavt økologiforbruk oppgir oftere at klimavennlig mat smaker dårligere og er for dyr, og forskerne etterlyser tiltak som tar tak i praktiske, holdningsmessige og økonomiske hindre.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-17">17. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/to-oekologiske-svaervaegter-har-meldt-sig-under-de-faelles-faner-til-dansk-eksportfremstoed" target="_blank" rel="noopener" lang="da">To økologiske sværvægtere har meldt sig under de fælles faner til dansk eksportfremstød<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Midsona Danmark, som blant annet eier Urtekram, og Friland er tilbake på den danske fellesstanden på økologimessen Biofach i Nürnberg 16.–19. februar 2027, etter flere års fravær. Dennis Hvam, internasjonal markedssjef i Økologisk Landsforening, har sendt invitasjoner til over 1000 internasjonale innkjøpere og andre som abonnerer på nyhetsbrevet til Organic Denmark. Friland henter rundt 70 prosent av omsetningen i utlandet, og direktør Svend Schou Borch sier Tyskland er selskapets klart største marked; der har overproduksjon gitt et stort prispress, ifølge artikkelen.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-17">17. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/dyrevelfaerdsdebatten-saetter-isaer-spor-i-indkoebskurven-hos-de-unge" target="_blank" rel="noopener" lang="da">Dyrevelfærdsdebatten sætter især spor i indkøbskurven hos de unge<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">En måling Verian har gjort for World Animal Protection Danmark blant 1045 voksne dansker viser at 16 prosent oppgir at de kjøper mindre svinekjøtt på grunn av debatten om dyrevelferd, og at 12 prosent kjøper mer økologisk svinekjøtt eller svinekjøtt fra frilandsbruk. Blant dem mellom 18 og 35 år har 42 prosent endret innkjøpene. Friland venter en liten framgang i julesalget fra i fjor, men direktør Svend Schou Borch sier det er for tidlig å gjøre opp status.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-17">17. desember 2026</time> · Danmark · Effektivt Landbrug</p>
+            <h3 class="nyh-tittel"><a href="https://effektivtlandbrug.landbrugnet.dk/artikler/business/126907/danske-strandkrabber-kan-erstatte-soja-i-oekologisk-hoensefoder" target="_blank" rel="noopener" lang="da">Danske strandkrabber kan erstatte soja i økologisk hønsefoder<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Det nylig avsluttede innovasjonsprosjektet UPFORCRABS har utviklet og prøvd ut en metode for å lage fôringredienser av strandkrabber fra danske farvann, som kan erstatte en del av den importerte soyaen i fôr til økologiske verpehøner. Fôringsforsøk ga større og tyngre egg med sterkere farge på plommen; ved 3 prosent innblanding ble det ikke påvist PFAS i eggene, mens høyere innblanding ga lave, men målbare mengder i enkelte egg. Bak prosjektet står bedriften Decameal sammen med Aarhus Universitet, Bælternes Fiskeriforening og STECAO/DryCess.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: landbruksavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-16">16. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/forskere-vil-loese-oekologiens-proteinproblem-med-bakterier" target="_blank" rel="noopener" lang="da">Forskere vil løse økologisk proteinproblem med bakterier<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I forskningsprosjektet NextOrganic vil forskere ved Aarhus Universitet og DTU bruke fermentering med naturlig forekommende bakterier til å berike planteprotein fra hestebønner og rapskake med essensielle aminosyrer. Økologiske produsenter kan ikke tilsette syntetisk framstilte aminosyrer i fôret, og professor Jan Værum Nørgaard ved Aarhus Universitet sier at de derfor må gi mer protein enn nødvendig, noe som kan føre til større nitrogenutslipp. Forskerne har vist at en totrinnsfermentering lar seg gjøre, men teknologien er ikke klar for kommersiell bruk, og et ferdig produkt ventes tidligst rundt 2032.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-16">16. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/forsker-er-overrasket-over-resultater-i-nyt-studie-der-skal-goere-op-med-aflivningen-af-hanekyllinger" target="_blank" rel="noopener" lang="da">Forsker er overrasket over hønserace i nyt studie, der skal gøre op med aflivningen af hanekyllinger<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I prosjektet HOPeS prøver forskere ved Aarhus Universitet ut hønseraser som både kan legge egg og brukes i kjøttproduksjon, med mål om å unngå at hanekyllinger avlives som daggamle. En seniorforsker ved universitetet sier rasen Lohmann Dual overrasket med lavere samlet fôrforbruk enn rasen Dekalb, mens fôrutnyttelsen var den samme. Under økologiske forhold var dødeligheten under en halv prosent blant hanekyllingene, som ble slaktet ved 14 uker; ifølge Fødevarestyrelsen avlives rundt tre millioner daggamle hanekyllinger i eggproduksjonen i Danmark hvert år.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="regelverk">
+            <p class="nyh-meta"><time datetime="2026-12-16">16. desember 2026</time> · Europa (EU) · Ruokavirasto</p>
+            <h3 class="nyh-tittel"><a href="https://www.ruokavirasto.fi/teemat/luomu/luomu-uutisia_kansio/huomioi-luomurehujen-ja--elintarvikkeiden-tehostettu-tuontivalvonta-1.1.2027-alkaen" target="_blank" rel="noopener" lang="fi">Huomioi luomurehujen ja -elintarvikkeiden tehostettu tuontivalvonta 1.1.2027 alkaen<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-oversatt">På norsk: Vær oppmerksom på skjerpet importkontroll av økologisk fôr og økologiske næringsmidler fra 1.1.2027</p>
+            <p class="nyh-omtale">EU-kommisjonen har i gjennomføringsforordning (EU) 2026/2720 listet opp økologiske produkter og opprinnelsesland utenfor EU som skal kontrolleres ekstra ved import fra 1. januar til 31. desember 2027: soya fra Kina og Togo, bananer fra Ecuador og Peru, og avokado og kakao fra Peru. Den finske matmyndigheten Ruokavirasto skriver at dokumentene for alle økologiske fôr- og næringsmiddelpartier kontrolleres ved fortollingen, og at tollen tar prøver etter en risikovurdering for å kontrollere rester av plantevernmidler. Partiet kan ikke tas i bruk før analyseresultatene foreligger.</p>
+            <p class="nyh-merker"><span>Regelverk</span><span>Avsender: offentlig etat i Finland</span></p>
+          </li>
           <li class="nyh-post" data-omrade="norge" data-tema="politikk-og-stotte">
             <p class="nyh-meta"><time datetime="2026-12-16">16. desember 2026</time> · Norge · Debio</p>
             <h3 class="nyh-tittel"><a href="https://debio.no/nyheter/tiltaksplaner-for-okt-omsetning-og-produksjon-av-okologisk-melk-korn-frukt-og-gront/" target="_blank" rel="noopener">Tiltaksplaner for økt omsetning og produksjon av økologisk melk, korn, frukt og grønt<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
@@ -107,6 +150,24 @@
             <p class="nyh-oversatt">På norsk: Vekst og bærekraft med økologisk – økologisektorens mål for riksdagsvalget 2027</p>
             <p class="nyh-omtale">Pro Luomu har sammen med Luomuliitto, økologiutvalget i MTK, SLC og Yhdistyneet luomutuottajat lagt fram felles mål foran riksdagsvalget i Finland i 2027. De ber den neste regjeringen lage et nytt nasjonalt økologiprogram og knytte det til gjennomføringen av den nasjonale matstrategien; dagens program, Luomu 2.0, er fra 2021 og gjelder til 2030. Organisasjonene vil styrke markedet, blant annet i offentlig matservering og eksport, sikre lønnsomheten i produksjonen og styrke forskning, rådgivning og utdanning, og skriver at nesten hver tiende gård og rundt 14 prosent av åkerarealet i Finland er økologisk.</p>
             <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: bransjeorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-15">15. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mennesker-og-meninger/grises-forkaerlighed-for-cikorie-saetter-graesblandinger-paa-proeve" target="_blank" rel="noopener" lang="da">Grises forkærlighed for cikorie sætter græsblandinger på prøve<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">På en økologisk mark sør for Holstebro prøver Innovationscenter for Økologisk Landbrug og SEGES Innovation ut blandinger av gras og urter som drektige purker beiter på i tillegg til det vanlige fôret. Noen steder blir beitestripene svarte fordi grisene roter opp jorda, og en stor andel sikori i blandingen kan være en utfordring; store bare flekker kan bli et miljøproblem, sier konsulent Marie Buus. Tar purkene opp mer næring fra marka, kan det trolig spares kraftfôr, ifølge sjefkonsulent Sarah-Lina Aagaard Schild.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-15">15. desember 2026</time> · Sverige · Svensk Dagligvaruhandel</p>
+            <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/svensk-dagligvaruhandel-ekonomisk-foerening/pressreleases/ny-rapport-emv-driver-upp-ekologisk-och-svenskmaerkt-foersaeljning-3488038" target="_blank" rel="noopener" lang="sv">Ny rapport: EMV driver upp ekologisk och svenskmärkt försäljning<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Andelen økologiske matvarer er 5,8 prosent blant dagligvarekjedenes egne merkevarer (EMV), mot 3,7 prosent av det samlede matsalget, ifølge rapporten «Fakta om maten: Egna märken i varukorgen», som HUI Research har laget for bransjeorganisasjonen Svensk Dagligvaruhandel. Egne merkevarer sto for 28 prosent av salgsvolumet i svensk dagligvarehandel i 2025. Administrerende direktør Karin Brynell sier egne merkevarer spiller en viktig rolle for utvalget av svenskproduserte, økologiske og sunne matvarer.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: bransjeorganisasjon</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-14">14. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/dansk-producent-af-planteboeffer-skifter-kurs" target="_blank" rel="noopener" lang="da">Dansk producent af plantebøffer har mistet tålmodigheden og skifter kurs<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Perfect Season, som tidligere het Planteslagterne, har i åtte år laget plantebøffer og andre veganske alternativer til kjøtt. Medgründer og administrerende direktør Henrik Christensen sier til FødevareWatch at markedet for plantebaserte alternativer til kjøtt har stagnert, og selskapet vil derfor vokse ved å utvide sortimentet med nyutviklede økologiske energikuler og energibarer med sjokolade.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: nettavis</span></p>
           </li>
           <li class="nyh-post" data-omrade="norge" data-tema="politikk-og-stotte">
             <p class="nyh-meta"><time datetime="2026-12-14">14. desember 2026</time> · Norge · Landbruksdirektoratet</p>
@@ -442,6 +503,13 @@
             <p class="nyh-omtale">Gratis konferanse om hvordan det kan komme flere danske og økologiske grønnsaker på tallerkenen. Det er ikke flere ledige plasser, men det er venteliste.</p>
             <p class="nyh-merker"><span>Fysisk</span><span>Avsender: interesseorganisasjon</span></p>
           </li>
+          <li class="nyh-post nyh-arr" data-omrade="sverige" data-til="2027-01-15">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-01-15">Fredag 15. januar 2027, kl. 10–11</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Landsbygdsnätverket, sammen med länsstyrelsene, Eldrimner og LRF Mat &amp; Dryck · Sverige</p>
+            <h3 class="nyh-tittel"><a href="https://www.ekolantbruk.se/aktiviteter/foradlar-du-livsmedel-det-finns-stod-att-soka" target="_blank" rel="noopener" lang="sv">Förädlar du livsmedel? Det finns stöd att söka!<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Nettmøte om investeringsstøtte til foredling av jordbruksprodukter i Sverige og vilkårene for å søke. Påmeldingsfrist 13. januar.</p>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
           <li class="nyh-post nyh-arr" data-omrade="norge" data-til="2027-01-19">
             <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-01-19">Tirsdag 19. januar 2027, kl. 11.30–12.45</time><span>Digitalt</span></p>
             <p class="nyh-meta">Arrangør: Lokalmatkoordinatoren i Akershus og Oslo, ved Norges Vel · Norge</p>
@@ -463,6 +531,13 @@
             <p class="nyh-omtale">Webinar i Naturskyddsföreningens serie om matsystemet. Per Modig fra Ekologiska Lantbrukarna snakker om robust såvare og om å utvikle og bevare sorter som er tilpasset økologiske dyrkingssystemer.</p>
             <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
           </li>
+          <li class="nyh-post nyh-arr" data-omrade="sverige" data-til="2027-01-27">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-01-27">Onsdag 27. januar 2027, kl. 9–10</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Jordbruksverket · Sverige</p>
+            <h3 class="nyh-tittel"><a href="https://www.ekolantbruk.se/aktiviteter/proteinforsorjning-i-ekologisk-mjolkproduktion" target="_blank" rel="noopener" lang="sv">Proteinförsörjning i ekologisk mjölkproduktion<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Webinar der Niels Andresen fra HIR Skåne snakker om proteinforsyning i økologisk melkeproduksjon: kuenes proteinbehov, hvordan melkekyr fôres i dag, beregninger av mulig større areal med økologiske proteinvekster og veier til mindre import av proteinfôr. Påmeldingsfrist 25. januar.</p>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: interesseorganisasjon</span></p>
+          </li>
           <li class="nyh-post nyh-arr" data-omrade="danmark" data-til="2027-02-04">
             <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-04">Torsdag 4. februar 2027</time><span>Digitalt</span></p>
             <p class="nyh-meta">Arrangør: Økologisk Landsforening · Danmark</p>
@@ -475,6 +550,13 @@
             <h3 class="nyh-tittel"><a href="https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/arrangementer-kurs-og-ovelser/2027/02/okologisk-landbruk--sertifisering-regelverk-og-marked/" target="_blank" rel="noopener">Økologisk landbruk – sertifisering, regelverk og marked<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Gratis webinar om grunnleggende økologisk produksjon, sertifisering og omlegging, og status og utvikling i markedet.</p>
             <p class="nyh-merker"><span>Digitalt</span><span>Avsender: offentlig etat</span></p>
+          </li>
+          <li class="nyh-post nyh-arr" data-omrade="norge" data-til="2027-03-01">
+            <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-08">8. februar–1. mars 2027, kl. 18–20</time><span>Digitalt</span></p>
+            <p class="nyh-meta">Arrangør: Norsk Landbruksrådgiving · Norge</p>
+            <h3 class="nyh-tittel"><a href="https://www.nlr.no/kalender/2027/02/innlandet/dyrking-av-potet-i-mindre-skala-for-direkte-salg-og-matberedskap" target="_blank" rel="noopener">Dyrking av potet i mindre skala – for direkte salg og matberedskap<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Tre nettmøter (8. og 22. februar og 1. mars) om potetdyrking i mindre skala uten kjemisk plantevern. Påmeldingsfrist 1. februar; 600 kroner for medlemmer i NLR og 1200 kroner for andre, pluss merverdiavgift.</p>
+            <p class="nyh-merker"><span>Digitalt</span><span>Avsender: rådgivingsorganisasjon</span></p>
           </li>
           <li class="nyh-post nyh-arr" data-omrade="europa" data-til="2027-02-19">
             <p class="nyh-naar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><time datetime="2027-02-16">16.–19. februar 2027</time><span>Nürnberg</span></p>
