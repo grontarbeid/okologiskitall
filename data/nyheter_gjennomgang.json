@@ -109,6 +109,39 @@
       "omtale": "30 hektar åkerjord på den kjente økogården Ängavallen er solgt for 515 000 svenske kroner per hektar, skriver ATL. Resten av gården kan bli solgt i flere deler.",
       "hvorfor": "Fra åpent nettsøk (gruppe C). Kort notis i den svenske landbruksavisen ATL. Overskriften i artikkelen er «Unik ekogård säljs i delar», mens sidetittelen er «Ekomark såld för över en halv miljon per hektar». Datoen står uten årstall; bildeteksten viser til desember 2026. Notisen sier ikke hvor gården ligger, eller hvem som har solgt og kjøpt. Hele teksten lot seg lese.",
       "raad": "Forkast. Notisen handler om et eiendomssalg og sier ikke noe om økologisk drift eller marked."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-21", "fra": "2027-01-27", "til": "2027-01-27", "tid": "kl. 9–10", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Jordbruksverket", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
+      "tittel": "Proteinförsörjning i ekologisk mjölkproduktion",
+      "url": "https://www.ekolantbruk.se/aktiviteter/proteinforsorjning-i-ekologisk-mjolkproduktion",
+      "omtale": "Webinar der Niels Andresen fra HIR Skåne snakker om proteinforsyning i økologisk melkeproduksjon: kuenes proteinbehov, hvordan melkekyr fôres i dag, beregninger av mulig større areal med økologiske proteinvekster og veier til mindre import av proteinfôr. Påmeldingsfrist 25. januar.",
+      "hvorfor": "Kilden er i gruppe A, og arrangementet står i aktivitetskalenderen til Ekologiska Lantbrukarna, men arrangøren er Jordbruksverket (gruppe B). Dato, tid og påmeldingsfrist er lest på siden hos Ekologiska Lantbrukarna. Påmeldingssiden hos Jordbruksverket lot seg ikke åpne, så opplysningene er ikke bekreftet på arrangørens egen side. Siden sier ikke om webinaret er gratis.",
+      "raad": "Publiser. Digitalt fagarrangement som i sin helhet handler om økologisk melkeproduksjon, på linje med webinaret «Robust utsäde», som ble godkjent 11.12.2026."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-21", "dato": "2026-12-18", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Økologikunder tænker klima og køber mindre kød – andre tvivler på, at maden gør en forskel",
+      "url": "https://okonu.dk/mad-og-marked/oekologikunder-koeber-mindre-koed-andre-tvivler-paa-at-maden-goer-en-forskel",
+      "omtale": "I en kronikk skriver forskerne Tove Christensen, Sigrid Denver og Peter Sandøe ved Københavns Universitet om prosjektet ØKO-KOST, som bygger på en spørreundersøkelse blant 1800 danske forbrukere i 2022. De sammenligner tidelen som bruker mest på økologisk mat, med tidelen som bruker minst: De med høyt økologiforbruk er mer opptatt av klima og bruker en mindre del av matbudsjettet på storfe- og svinekjøtt og en større del på grønnsaker. De med lavt økologiforbruk oppgir oftere at klimavennlig mat smaker dårligere og er for dyr, og forskerne etterlyser tiltak som tar tak i praktiske, holdningsmessige og økonomiske hindre.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Teksten er en kronikk skrevet av forskerne selv, ikke en nyhetsartikkel. Den handler i sin helhet om forbrukere av økologisk mat. Undersøkelsen er fra 2022. Hele teksten lot seg lese.",
+      "raad": "Publiser. Kronikken formidler forskning om hvem som kjøper økologisk mat, og hvorfor. Omtalen sier at det er en kronikk."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-21", "sted": "Ikke bekreftet", "omrade": "Norge",
+      "arrangor": "Ikke bekreftet", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Oppal av småplanter",
+      "url": "https://okologisknorge.no/hva-skjer/februar/oppal-av-smaaplanter/",
+      "hvorfor": "Funnet i nettsøk i kalenderen til Økologisk Norge, under februar. Sidene under /hva-skjer/ lar seg ikke lese automatisk, og søketreffet viser bare tittel og lenke. Dato, årstall, sted og arrangør er derfor ikke bekreftet.",
+      "raad": "Se på lenken. Gjelder arrangementet februar 2027, kan det legges ut når dato og sted er oppgitt."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-21", "sted": "Ikke bekreftet", "omrade": "Norge",
+      "arrangor": "Ikke bekreftet", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Mer aktivitet i din skolehage",
+      "url": "https://okologisknorge.no/hva-skjer/februar/mer-aktivitet-i-din-skolehage/",
+      "hvorfor": "Funnet i nettsøk i kalenderen til Økologisk Norge, under februar. Sidene under /hva-skjer/ lar seg ikke lese automatisk, og søketreffet viser bare tittel og lenke. Dato, årstall, sted og arrangør er derfor ikke bekreftet.",
+      "raad": "Se på lenken. Gjelder arrangementet februar 2027, kan det legges ut når dato og sted er oppgitt."
     }
   ],
   "forkastet": [
