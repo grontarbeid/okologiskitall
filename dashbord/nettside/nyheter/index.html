@@ -45,20 +45,20 @@
       <h1 class="oko-title">Nyheter om økologisk landbruk</h1>
     </div>
     <p class="oko-lede">Nytt om økologisk landbruk i Norge, Norden, Europa og resten av verden, hentet fra organisasjoner, forskningsmiljøer og myndigheter. Hver sak har en kort omtale på norsk og lenke til kilden, der hele saken står. Arrangementer har sin egen kategori.</p>
-    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Kildene ble sist gjennomgått <time datetime="2026-12-22">22. desember 2026</time>.</p>
+    <p class="oko-ai">Sakene hentes av en KI-agent, og omtalene er skrevet av KI (Claude) – se <a class="oko-lenke" href="#om-nyhetene">Om nyhetene</a>. Kildene ble sist gjennomgått <time datetime="2026-12-23">23. desember 2026</time>.</p>
   </header>
 
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">64</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">66</span></button>
     <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">17</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">64</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">66</span></button>
     <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">12</span></button>
     <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">19</span></button>
-    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">12</span></button>
+    <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">14</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">5</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
     <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">11</span></button>
@@ -70,11 +70,11 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">64</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">66</span></button>
           <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">14</span></button>
           <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">20</span></button>
           <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">8</span></button>
-          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">22</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">24</span></button>
         </div>
       </div>
       <div id="nyh-arr-boks" hidden>
@@ -89,6 +89,18 @@
       <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
         <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
         <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="sverige" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Sverige · SLU Epok (Ekofakta)</p>
+            <h3 class="nyh-tittel"><a href="https://ekofakta.se/nyheter/2026-12-21/nytt-faktablad-proteinfoersoerjning-i-ekologisk-mjoelkproduktion" target="_blank" rel="noopener" lang="sv">Nytt faktablad: Proteinförsörjning i ekologisk mjölkproduktion<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">SLU Epok har gitt ut et faktaark om proteinforsyning i økologisk melkeproduksjon, skrevet av Niels Andresen, forsker og rådgiver ved HIR Skåne. Faktaarket går gjennom forskning på proteinfôring av melkekyr og peker på at importen av proteinfôr kan reduseres, blant annet med grovfôr av høy kvalitet og ved å utnytte kuas egen produksjon av mikrobeprotein, slik at kraftfôrandelen kan gå ned. Jordbruksverket holder et webinar om faktaarket 27. januar.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: universitet</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="sverige" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Sverige · SLU Epok (Ekofakta)</p>
+            <h3 class="nyh-tittel"><a href="https://ekofakta.se/nyheter/2026-12-21/nytt-forskningsprojekt-ska-utveckla-friskare-och-mer-motstaandskraftigt-vete-foer-ekologisk-odling" target="_blank" rel="noopener" lang="sv">Nytt forskningsprojekt ska utveckla friskare och mer motståndskraftigt vete för ekologisk odling<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Forskningsprosjektet ECO-GRAIN ved SLU skal legge grunnlag for hvetesorter som er bedre tilpasset økologisk dyrking, med bedre motstandskraft mot sykdommer, mer effektiv nitrogenutnyttelse og lavere kadmiuminnhold i kornet. Forskerne skal bruke genetiske analyser og målinger av plantemateriale til å finne genetiske markører som kan brukes i planteforedlingen. Prosjektet er finansiert av SLU Grogrund, gjennomføres i samarbeid med Lantmännen og varer fra 2026 til 2031.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: universitet</span></p>
+          </li>
           <li class="nyh-post" data-omrade="danmark" data-tema="marked">
             <p class="nyh-meta"><time datetime="2026-12-18">18. desember 2026</time> · Danmark · Økologisk Landsforening</p>
             <h3 class="nyh-tittel"><a href="https://via.ritzau.dk/pressemeddelelse/15358750/giv-dyrene-naturen-og-drikkevandet-en-tanke-nar-du-kober-julemad?lang=da" target="_blank" rel="noopener" lang="da">Giv dyrene, naturen og drikkevandet en tanke, når du køber julemad<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
@@ -627,7 +639,7 @@
   </div>
 </div>
 <footer class="oko-bunn">
-<p class="oko-oppdatert">Siden ble sist oppdatert <time datetime="2026-12-21">21. desember 2026</time>.</p>
+<p class="oko-oppdatert">Siden ble sist oppdatert <time datetime="2026-12-23">23. desember 2026</time>.</p>
 <p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
 <p>Sakene ligger hos kildene; nyhetssiden lenker bare til dem. Omtalene er skrevet med Claude (Anthropic). Listen og koden: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
 <p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>
