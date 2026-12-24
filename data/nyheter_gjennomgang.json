@@ -105,6 +105,14 @@
       "url": "https://www.proagria.fi/tapahtumat/luomulammastilan-arki-ja-tuotannon-onnistumiset-webinaari",
       "hvorfor": "Fra åpent nettsøk (gruppe C). Nettmøtet står i arrangementslisten til den finske interesseorganisasjonen Luomuliitto (https://www.luomuliitto.fi/tapahtumat) med datoen 12. januar 2027 og formatet «webinar på nett», uten klokkeslett, arrangør eller omtale. Lenken går til rådgivingsorganisasjonen ProAgria, men den siden lot seg ikke åpne, så arrangør, klokkeslett og påmelding er ikke bekreftet. Luomuliitto har også et månedlig nettmøte på finsk for økologiske produsenter, «Luomutuottajan aamuporinat», neste gang 7. januar 2027; det er ikke lagt inn.",
       "raad": "Forkast. Nettmøtet er på finsk, og arrangør og klokkeslett er ikke bekreftet. Si fra om finskspråklige nettmøter skal med framover."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-24", "dato": "2026-12-11", "omrade": "Europa", "hvor": "Storbritannia", "kilde": "Organic Sweden", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "en",
+      "tittel": "British consumers show strong appetite for organic, with health the leading motivation",
+      "url": "https://www.mynewsdesk.com/se/organic-sweden/pressreleases/british-consumers-show-strong-appetite-for-organic-with-health-the-leading-motivation-3487123",
+      "omtale": "Verian har for Organic Sweden spurt såkalt bevisste forbrukere i Stor-London (18–79 år), det vil si folk som handler økologisk i middels eller stor grad og er opptatt av en sunn og bærekraftig livsstil, i nettintervjuer 5.–14. november 2026. 65 prosent oppgir at de kjøper økologisk flere ganger i måneden eller oftere (1 624 intervjuer). Helse er den vanligste grunnen (70 prosent), foran miljø (46 prosent) og færre tilsetningsstoffer (44 prosent), mens pris er det største hinderet (62 prosent), og 40 prosent har et positivt syn på svenske økologiske matvarer (891 intervjuer).",
+      "hvorfor": "Kilden er i gruppe A, men det er uklart hvem tallene gjelder. Tittelen sier «britiske forbrukere», mens undersøkelsen ifølge metodenoten er gjort blant «bevisste forbrukere» i Stor-London, definert som folk som allerede handler økologisk i middels eller stor grad. Pressemeldingen sier ikke hvordan utvalget er trukket, eller hvordan de 891 som fikk spørsmålene om motiver og hindre, er valgt blant de 1 624 som fikk spørsmålet om kjøpshyppighet. Pressemeldingen finnes bare på engelsk. Hele teksten lot seg lese.",
+      "raad": "Publiser. Omtalen sier hvem som er spurt, og tallene står med antall intervjuer. Forkast hvis undersøkelser blant et forhåndsvalgt utvalg ikke skal med."
     }
   ],
   "forkastet": [
