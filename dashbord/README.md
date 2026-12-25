@@ -45,7 +45,7 @@ nettsiden bygges, av `skript/lag_sok.py`. Se «Søket» under.
 | `skript/bygg_datasett.py` | Lager datasettene i `nettside/datasett/` fra kildefilene i `../data/`. |
 | `skript/lag_nettside.py` | Pakker sidekoden inn i `nettside/index.html`, og kjører `lag_bibliotek.py`, `lag_nettverk_side.py`, `lag_nyheter.py` og `lag_sok.py`. |
 | `skript/sist_oppdatert.py` | Datoen «Siden ble sist oppdatert …» nederst på hver side. Husker i `../data/sist_oppdatert.json` hvordan hver side så ut sist, og setter ny dato når noe er endret. |
-| `skript/sosterlenke.py` | Lenken til søsternettstedet spisøkologisk.no over bunnteksten på alle sidene. Utseendet står i `nettside/tema.css` (`.oko-soster`). |
+| `skript/sosterlenke.py` | Lenken til søsternettstedet spisøkologisk.no i en smal stripe øverst på alle sidene. Utseendet står i `nettside/tema.css` (`.oko-soster`). |
 | `skript/lag_sok.py` | Lager søkeregisteret `nettside/sok/sok.json` og søkesiden i `nettside/sok/` fra malen `side/sok.html` (med `sok.css` og `sok.js`), og søkefeltet i menyen på alle sidene. |
 | `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
 | `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
