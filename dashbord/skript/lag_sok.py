@@ -353,10 +353,12 @@ def main(argv=None):
     # Datoen nederst endres når registeret er endret, altså når noe av det søket dekker, er endret
     # (se sist_oppdatert.py).
     import sist_oppdatert
+    import sosterlenke
     with open(os.path.join(SIDE, 'sok.js'), encoding='utf-8') as f:
         skript = f.read()
     ekte = os.path.abspath(a.ut) == os.path.abspath(os.path.join(DASH, 'nettside', 'sok'))
     side = sist_oppdatert.stemple('sok', side, [('sok.js', skript), ('sok.json', register)], lagre=ekte)
+    side = sosterlenke.sett_inn(side)
     igjen = sorted(set(re.findall(r'\{\{[A-ZÆØÅ_]+\}\}', side)))
     if igjen:
         raise SystemExit('Malen har plassholdere uten innhold: ' + ', '.join(igjen))

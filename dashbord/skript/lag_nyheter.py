@@ -273,10 +273,12 @@ def main(argv=None):
     # tekstene eller skriptet er endret (se sist_oppdatert.py). Datoen kildene sist ble gjennomgått, settes
     # inn etterpå og teller ikke med: en gjennomgang uten funn endrer ikke innholdet på siden.
     import sist_oppdatert
+    import sosterlenke
     with open(os.path.join(SIDE, 'nyheter.js'), encoding='utf-8') as f:
         skript = f.read()
     ekte = os.path.abspath(a.ut) == os.path.abspath(os.path.join(DASH, 'nettside', 'nyheter'))
     side = sist_oppdatert.stemple('nyheter', side, [('nyheter.js', skript)], lagre=ekte)
+    side = sosterlenke.sett_inn(side)
     side = (side.replace('{{OPPDATERT_ISO}}', oppdatert.isoformat())
                 .replace('{{OPPDATERT}}', dato_tekst(oppdatert)))
     igjen = sorted(set(re.findall(r'\{\{[A-Z_]+\}\}', side)))

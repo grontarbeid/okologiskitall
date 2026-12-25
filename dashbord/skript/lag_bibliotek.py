@@ -325,10 +325,12 @@ def main(argv=None):
     # Datoen nederst endres når listen, tekstene eller skriptet er endret (se sist_oppdatert.py).
     # Bygges siden på prøve til en annen mappe, røres ikke data/sist_oppdatert.json.
     import sist_oppdatert
+    import sosterlenke
     with open(os.path.join(SIDE, 'bibliotek.js'), encoding='utf-8') as f:
         skript = f.read()
     ekte = os.path.abspath(a.ut) == os.path.abspath(os.path.join(DASH, 'nettside', 'publikasjoner'))
     side = sist_oppdatert.stemple('publikasjoner', side, [('bibliotek.js', skript)], lagre=ekte)
+    side = sosterlenke.sett_inn(side)
     igjen = re.findall(r'\{\{[A-Z_]+\}\}', side)
     if igjen:
         raise SystemExit('Malen har plassholdere uten innhold: ' + ', '.join(sorted(set(igjen))))

@@ -101,7 +101,9 @@ def statistikkfiler():
 
 os.makedirs(UT, exist_ok=True)
 import sist_oppdatert  # noqa: E402
+import sosterlenke  # noqa: E402
 dokument = sist_oppdatert.stemple('statistikk', DOKUMENT.replace('{innhold}', innhold.strip()), statistikkfiler())
+dokument = sosterlenke.sett_inn(dokument)
 with open(os.path.join(UT, 'index.html'), 'w', encoding='utf-8') as f:
     f.write(dokument)
 for navn in ('oko.css', 'oko.js'):

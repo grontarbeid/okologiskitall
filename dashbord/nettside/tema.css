@@ -143,3 +143,31 @@ span.dash-skeleton { display: inline-block; min-width: 3ch; line-height: 1.1; }
 .oko-bunn .oko-ansvarlig { color: var(--color-fg); }
 /* «Siden ble sist oppdatert …» – settes inn ved bygging, se dashbord/skript/sist_oppdatert.py */
 .oko-bunn .oko-oppdatert { color: var(--color-fg); }
+
+/* Lenken til søsternettstedet spisøkologisk.no over bunnteksten – se dashbord/skript/sosterlenke.py */
+.oko-soster { max-width: 1240px; margin: 40px auto 0; font-family: var(--font-anthropic-sans); }
+.oko-soster a {
+  display: flex; align-items: center; gap: 14px; padding: 16px 20px;
+  background: var(--color-panel); color: var(--color-fg); text-decoration: none;
+  border: 1px solid var(--color-border-line); border-radius: var(--cds-radius);
+  font-size: var(--cds-font-size-body); line-height: 1.4;
+}
+.oko-soster a:hover { border-color: var(--oko-logo-farge); }
+.oko-soster a:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 3px; }
+.oko-soster svg { flex: none; padding: 5px; box-sizing: border-box; background: #eaefe6; border-radius: 50%; }
+.oko-soster-tekst { flex: 1 1 auto; min-width: 0; }
+.oko-soster-tekst strong { display: block; font-weight: var(--cds-font-weight-medium); }
+.oko-soster-tekst > span { color: var(--color-fg-muted); }
+.oko-soster-adresse { flex: none; color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+.oko-soster-pil { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .oko-soster-pil { transition: transform 200ms var(--cds-ease-out); }
+  .oko-soster a:hover .oko-soster-pil { transform: translateX(3px); }
+}
+@media (max-width: 600px) {
+  .oko-soster a { flex-wrap: wrap; align-items: flex-start; gap: 6px 14px; padding: 16px; }
+  .oko-soster-tekst { flex-basis: calc(100% - 54px); }
+  .oko-soster-adresse { margin-left: 54px; }
+}
+.oko-soster + .oko-bunn { margin-top: 24px; }
+@media print { .oko-soster { display: none; } }
