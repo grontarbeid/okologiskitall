@@ -95,8 +95,12 @@ publisert fra en annen kilde. Har en annen kilde samme sak, legges den til som �
   Julemarked 6.12.2026). Sidene under /hva-skjer/ lar seg ikke åpne med WebFetch, fordi nettstedet
   ikke tillater automatisk lesing der. Søk opp arrangementene i stedet, og legg dem bare ut når dato
   og sted er bekreftet i søketreff fra Økologisk Norge eller hos arrangøren. Ikke prøv å hente
-  sidene på andre måter. Det som ikke lar seg bekrefte, går til gjennomgang med lenke, så eieren
-  kan se på det selv.
+  sidene på andre måter. Adressene under /hva-skjer/ har bare måned, ikke årstall, og et søketreff
+  kan gjelde et arrangement fra et tidligere år. Et treff nevnes eller legges til gjennomgang bare
+  når årstallet er bekreftet i søketreffet eller hos arrangøren; ellers tas det ikke med. Er
+  årstallet bekreftet, men ikke dato eller sted, går arrangementet til gjennomgang med lenke, så
+  eieren kan se på det selv. Regelen om årstall ble lagt inn 26.12.2026 etter avtale med eieren,
+  etter at to treff viste seg å gjelde arrangementer fra 2025 og 2026.
 - Arrangementer fra kilder utenfor A går til gjennomgang. Det samme gjør arrangementer der dato
   eller sted ikke lar seg bekrefte på arrangørens egen side.
 - Et arrangement tas bort når det er holdt.
@@ -137,11 +141,53 @@ nettsøk i samme kjøring. Søk derfor etter kilden med domenet som avgrensning,
 fra treffene. Der merknaden sier «søk opp hver sak», lot lenkene på oversiktssiden seg ikke åpne, og
 saken må finnes i et søk før den kan leses.
 
+Erfaring fra kjøringene 25. og 26.12.2026, lagt inn 26.12.2026 etter at eieren ba om et mest mulig
+effektivt søk. Der dette avviker fra merknadene i tabellene, gjelder dette:
+
+- Adresser fra søk gjort dagen før lot seg ikke åpne, heller ikke i samme samtale. Gjør søkene på
+  nytt i hver kjøring: ett søk per kilde med domenet som avgrensning, sendt samlet. Les deretter
+  oversiktssidene samlet.
+- Innganger som virket:
+  - NORSØK: åpne en nyhetssak fra søketreffene og gå derfra til forsiden https://www.norsok.no/, som
+    viser de fem nyeste sakene med dato. Nyhetslisten lot seg ikke åpne.
+  - Agropub: https://www.agropub.no/fagartikler viser dato, nyeste først.
+  - Debio: https://debio.no/nyheter/ viser dato. https://debio.no/aktuelt/ viser ikke dato og blander
+    nye og eldre saker.
+  - KRAV og Organic Sweden: åpne en pressemelding på Mynewsdesk fra søketreffene og gå derfra til
+    …/latest_news, som viser dato.
+  - Ekofakta: søk etter «ekofakta.se nyheter»; https://ekofakta.se/nyheter viser dato.
+  - Pro Luomu: https://proluomu.fi/category/uutiset/ viser ikke dato; åpne de øverste sakene.
+  - Økologisk Nu (gruppe C): https://okonu.dk/alle viser alle saker med dato, nyeste først. Forsiden
+    viser ikke dato.
+  - Landbruksdirektoratet: åpne en nyhetssak fra søketreffene og gå derfra til
+    https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv, som viser alle saker med dato.
+  - NIBIO: https://nibio.no/nyheter?filters=1&locationfilter=true&q=&year%5B%5D=2026-2026 (bytt
+    årstall ved årsskiftet) viser de nyeste sakene først, med dato.
+  - Europakommisjonen: https://agriculture.ec.europa.eu/media/news_en, åpnet via
+    https://agriculture.ec.europa.eu/media_en.
+  - Landbruks- og matdepartementet: nyhetslisten lot seg ikke åpne. Søk med regjeringen.no som
+    avgrensning.
+- Hos fibl.org, organicseurope.bio og ota.com lot oversikten seg lese, men ikke sakene, og de nyeste
+  sakene kom ikke opp i søk, heller ikke på tittelen. Gjør ett søk på tittelen. Kommer saken ikke
+  opp, nevnes den i rapporten med tittel, dato og lenke. Forsiden https://www.organicseurope.bio/
+  viser de tre nyeste sakene og kommende arrangementer; https://www.organicseurope.bio/events-page/
+  viste gammelt innhold.
+- okologisknorge.no avviste all automatisk lesing 25. og 26.12.2026, også forsiden og
+  artikkeloversikten. Tidligere gjaldt det bare /hva-skjer/. Ikke prøv andre veier. Si i rapporten
+  at kilden ikke lot seg lese.
+- https://www.krav.se/aktuellt/ lot seg lese 25.12., men ikke 26.12. https://www.krav.se/press/ lot
+  seg ikke lese. Bruk Mynewsdesk når krav.se ikke lar seg lese.
+- Flere sider leveres som lagrede kopier som kan være ett til to døgn gamle. Se på hentetidspunktet
+  før du slår fast at en kilde ikke har noe nytt.
+- Hos Effektivt Landbrug lot bare ingressen seg lese i saker bak betalingsmur. Nationen og
+  Bondebladet tillater ikke automatisk lesing.
+
 ### A – rett ut
 
 | Område | Kilde | Avsender | Nyhetsside | Merknad |
 |---|---|---|---|---|
 | Norge | NORSØK | forskningssenter | https://www.norsok.no/nyheter og forsiden https://www.norsok.no | Lest 1.12.2026 via forsiden, som viser de nyeste sakene. Nyhetslisten lot seg ikke åpne |
+| Norge | Agropub (NORSØK) | forskningssenter | https://www.agropub.no/fagartikler og https://www.agropub.no/landbruk | Lagt til 26.12.2026 etter avtale med eieren. Nettstedet eies og driftes av NORSØK og er et kunnskapsnettsted om økologisk landbruk. Lest 26.12.2026. Fagartikkellisten viser dato; nyheter (adresser med /nyheter/) står i listen under Landbruk. Nettstedet har også seksjoner om mat, hagebruk, skolehage og miljø: en artikkel som bare for en liten del handler om økologisk landbruk, går til gjennomgang |
 | Norge | Økologisk Norge | interesseorganisasjon | https://okologisknorge.no/aktuelt/artikler/2026/ (bytt årstall ved årsskiftet) og https://www.mynewsdesk.com/no/okologisknorge/pressreleases | Lest 1.12.2026. Egne saker ligger på okologisknorge.no. Oversikten viser ikke dato, så de øverste sakene må åpnes. Mynewsdesk har ikke hatt nye saker siden september 2026. Arrangementskalenderen https://okologisknorge.no/hva-skjer/ lar seg ikke åpne med WebFetch, se «Arrangementer» |
 | Norge | Debio | kontrollorgan | https://debio.no/nyheter/ | Lest 1.12.2026. Mynewsdesk-siden (https://www.mynewsdesk.com/no/debio) lot seg ikke lese |
 | Danmark | Økologisk Landsforening | interesseorganisasjon | https://via.ritzau.dk/nyhedsrum/13559491/okologisk-landsforening/r og https://okologi.dk/arrangementer/ | Lest 1.12.2026. Sidene til de enkelte arrangementene lot seg ikke åpne fra kalenderen; søk opp hver sak |
