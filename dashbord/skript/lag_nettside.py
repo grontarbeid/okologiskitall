@@ -122,3 +122,5 @@ runpy.run_path(os.path.join(HER, 'lag_nettverk_side.py'), run_name='__main__')
 runpy.run_path(os.path.join(HER, 'lag_nyheter.py'), run_name='__main__')
 # Søket (okologiskitall.no/sok/) lages til slutt, fra sidekoden, datasettene, publikasjonene og nyhetene.
 runpy.run_path(os.path.join(HER, 'lag_sok.py'), run_name='__main__')
+# Nettstedskartet (sitemap.xml) og robots.txt lages helt til slutt, fordi de bruker datoene sidene over har fått.
+runpy.run_path(os.path.join(HER, 'lag_nettstedskart.py'), run_name='__main__')

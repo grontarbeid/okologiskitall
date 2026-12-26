@@ -47,6 +47,7 @@ nettsiden bygges, av `skript/lag_sok.py`. Se «Søket» under.
 | `skript/sist_oppdatert.py` | Datoen «Siden ble sist oppdatert …» nederst på hver side. Husker i `../data/sist_oppdatert.json` hvordan hver side så ut sist, og setter ny dato når noe er endret. |
 | `skript/sosterlenke.py` | Lenken til søsternettstedet spisøkologisk.no i en smal stripe øverst på alle sidene. Utseendet står også der. |
 | `skript/lag_sok.py` | Lager søkeregisteret `nettside/sok/sok.json` og søkesiden i `nettside/sok/` fra malen `side/sok.html` (med `sok.css` og `sok.js`), og søkefeltet i menyen på alle sidene. |
+| `skript/lag_nettstedskart.py` | Lager `sitemap.xml` og `robots.txt` for Google og andre søkemotorer. **Kommer det en ny side, må den få en linje i `SIDER`** i skriptet. |
 | `skript/lag_nyheter.py` | Lager nyhetssiden i `nettside/nyheter/` fra `../data/nyheter.json`. Feltene er forklart øverst i skriptet. |
 | `NYHETSAGENT.md` | Reglene og kildelisten for KI-agenten som holder nyhetssiden oppdatert. |
 | `PUBLIKASJONSAGENT.md` | Reglene og kildelisten for KI-agenten som foreslår nye publikasjoner til biblioteket. |
