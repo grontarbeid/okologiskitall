@@ -74,18 +74,18 @@
   <!-- Fanene, områdene og temaene virker med JavaScript (nyheter.js fjerner «hidden»). Uten JavaScript
        vises nyhetene og arrangementene under hverandre. -->
   <div class="oko-tabs nyh-faner" id="nyh-faner" role="tablist" aria-label="Kategori" hidden>
-    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">67</span></button>
+    <button type="button" class="oko-tab" role="tab" id="nyh-fane-nyheter" data-vis="nyheter" aria-selected="true" aria-controls="nyh-panel-nyheter">Nyheter <span class="nyh-antall">75</span></button>
     <button type="button" class="oko-tab" role="tab" id="nyh-fane-arrangementer" data-vis="arrangementer" aria-selected="false" aria-controls="nyh-panel-arrangementer" tabindex="-1">Arrangementer <span class="nyh-antall">17</span></button>
   </div>
   <div class="nyh-omrader" id="nyh-omrader" role="group" aria-label="Område" hidden>
-    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">67</span></button>
-    <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">12</span></button>
-    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">19</span></button>
+    <button type="button" data-omrade="" aria-pressed="true">Alle områder <span class="nyh-antall">75</span></button>
+    <button type="button" data-omrade="norge" aria-pressed="false">Norge <span class="nyh-antall">14</span></button>
+    <button type="button" data-omrade="danmark" aria-pressed="false">Danmark <span class="nyh-antall">23</span></button>
     <button type="button" data-omrade="sverige" aria-pressed="false">Sverige <span class="nyh-antall">15</span></button>
     <button type="button" data-omrade="finland" aria-pressed="false">Finland <span class="nyh-antall">5</span></button>
     <button type="button" data-omrade="island" aria-pressed="false">Island <span class="nyh-antall">1</span></button>
-    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">11</span></button>
-    <button type="button" data-omrade="internasjonalt" aria-pressed="false">Internasjonalt <span class="nyh-antall">4</span></button>
+    <button type="button" data-omrade="europa" aria-pressed="false">Europa <span class="nyh-antall">12</span></button>
+    <button type="button" data-omrade="internasjonalt" aria-pressed="false">Internasjonalt <span class="nyh-antall">5</span></button>
   </div>
 
   <div class="nyh-oppsett">
@@ -93,11 +93,11 @@
       <div id="nyh-tema-boks">
         <h2 class="nyh-side-tittel" id="nyh-tema-tittel">Tema</h2>
         <div class="nyh-temaer" id="nyh-temaer" role="group" aria-labelledby="nyh-tema-tittel">
-          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">67</span></button>
-          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">14</span></button>
-          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">21</span></button>
-          <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">8</span></button>
-          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">24</span></button>
+          <button type="button" data-tema="" aria-pressed="true"><span>Alle temaer</span><span class="nyh-antall">75</span></button>
+          <button type="button" data-tema="politikk-og-stotte" aria-pressed="false"><span>Politikk og støtte</span><span class="nyh-antall">17</span></button>
+          <button type="button" data-tema="marked" aria-pressed="false"><span>Marked</span><span class="nyh-antall">23</span></button>
+          <button type="button" data-tema="regelverk" aria-pressed="false"><span>Regelverk</span><span class="nyh-antall">9</span></button>
+          <button type="button" data-tema="forskning-og-kunnskap" aria-pressed="false"><span>Forskning og kunnskap</span><span class="nyh-antall">26</span></button>
         </div>
       </div>
       <div id="nyh-arr-boks" hidden>
@@ -112,6 +112,12 @@
       <section class="nyh-panel" id="nyh-panel-nyheter" role="tabpanel" aria-labelledby="nyh-panel-nyheter-tittel">
         <h2 class="nyh-panel-tittel" id="nyh-panel-nyheter-tittel">Nyheter</h2>
         <ol class="nyh-liste" id="nyh-liste-nyheter">
+          <li class="nyh-post" data-omrade="norge" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-12-22">22. desember 2026</time> · Norge · Landbruksdirektoratet</p>
+            <h3 class="nyh-tittel"><a href="https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv/landbruksdirektoratet-foreslar-tiltak-for-okt-okologisk-produksjon-og-omsetning" target="_blank" rel="noopener">Landbruksdirektoratet foreslår tiltak for økt økologisk produksjon og omsetning<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Landbruksdirektoratet har laget utkast til tiltaksplaner for økt omsetning og produksjon av økologisk melk, korn og frukt, bær og grønnsaker, på oppdrag fra Landbruks- og matdepartementet. Utkastet følger opp den nasjonale strategien for økologisk jordbruk fra 2025 og målet om at 10 prosent av jordbruksarealet skal være økologisk innen 2032, og er ifølge direktoratet en prioritert meny av tiltak; Nasjonal ressursgruppe for økologisk jordbruk er mottaker. For melk, der etterspørselen er større enn tilgangen på råvare, foreslås tiltak for økt produksjon hos dagens produsenter, rekruttering av nye og regionale verdikjeder; for korn tydeligere markedssignaler, mer kontraktsdyrking og investeringer i tørke-, sorterings- og lagerkapasitet; og for frukt, bær og grønnsaker tettere samarbeid om sesongplanlegging, mer forpliktende avtaler i verdikjeden og lokale og regionale markeder.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: offentlig etat</span></p>
+          </li>
           <li class="nyh-post" data-omrade="sverige" data-tema="forskning-og-kunnskap">
             <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Sverige · SLU Epok (Ekofakta)</p>
             <h3 class="nyh-tittel"><a href="https://ekofakta.se/nyheter/2026-12-21/nytt-faktablad-proteinfoersoerjning-i-ekologisk-mjoelkproduktion" target="_blank" rel="noopener" lang="sv">Nytt faktablad: Proteinförsörjning i ekologisk mjölkproduktion<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
@@ -124,6 +130,24 @@
             <p class="nyh-omtale">Forskningsprosjektet ECO-GRAIN ved SLU skal legge grunnlag for hvetesorter som er bedre tilpasset økologisk dyrking, med bedre motstandskraft mot sykdommer, mer effektiv nitrogenutnyttelse og lavere kadmiuminnhold i kornet. Forskerne skal bruke genetiske analyser og målinger av plantemateriale til å finne genetiske markører som kan brukes i planteforedlingen. Prosjektet er finansiert av SLU Grogrund, gjennomføres i samarbeid med Lantmännen og varer fra 2026 til 2031.</p>
             <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: universitet</span></p>
           </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/oekologiske-froe-styrker-en-robust-planteproduktion" target="_blank" rel="noopener" lang="da">Jo flere økologiske frø der anvendes, desto stærkere bliver grundlaget for en robust økologisk planteproduktion<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I en kronikk skriver konsulent Malene Hangstrup Kræfting ved Innovationscenter for Økologisk Landbrug at markedet blir mer forutsigbart og grunnlaget for å utvikle flere økologiske sorter bedre når flere bønder velger økologisk såfrø. Hun peker på at det fortsatt mangler egnede økologiske sorter i noen vekster, slik at det gis dispensasjon til å bruke ikke-økologisk frø, og at EUs regler om nye genomteknikker (NGT) ventes å gi flere nye konvensjonelle sorter, hvorav noen kan bli utilgjengelige for økologiske produsenter. Hun oppfordrer bønder, rådgivere og frøfirmaer til å etterspørre og bruke økologiske sorter uten NGT.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/mennesker-og-meninger/danmark-fik-sin-groenneste-regering-og-ser-fremad-i-eu-styrer-man-tilbage-mod-1960erne" target="_blank" rel="noopener" lang="da">Danmark fik sin »grønneste regering« og ser fremad, mens EU styrer tilbage mod 1960&#x27;erne<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">I en kronikk skriver Sybille Kyed, landbruks- og matpolitisk sjef i Økologisk Landsforening, om økologiens stilling i dansk politikk og i EU ved inngangen til 2027. Hun skriver at finansloven for 2027 har sikret framtiden til Det Økologiske Spisemærke med en varig prioritering, men at innsatsen for økologi er uavklart i den grønne trepartsavtalen, der det settes av ti milliarder danske kroner til pyrolyse. Om EU skriver hun at det er kommet en ny handlingsplan for økologi fram mot 2034, samtidig som målet om å halvere bruken av plantevernmidler er satt til side og det lovede initiativet for å avvikle burhold av dyr ikke er fulgt opp.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="internasjonalt" data-tema="politikk-og-stotte">
+            <p class="nyh-meta"><time datetime="2026-12-21">21. desember 2026</time> · Internasjonalt (USA) · FreshPlaza</p>
+            <h3 class="nyh-tittel"><a href="https://www.freshplaza.com/asia/article/9904505/u-s-congress-passes-farm-bill-supporting-specialty-crops-organic-farming-and-cold-chain-logistics/" target="_blank" rel="noopener" lang="en">U.S. Congress passes farm bill supporting specialty crops, organic farming, and cold chain logistics<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Kongressen i USA har vedtatt en ny landbrukslov for fem år, Farm, Food, and National Security Act of 2026, den første samlede landbruksloven siden 2018. Representantenes hus vedtok den 11. desember og Senatet 18. desember, og loven ventet på presidentens underskrift da saken ble skrevet. Ifølge bransjeorganisasjonen Organic Trade Association åpner loven for nær én milliard dollar til økologisk landbruk over fem år, mot 429 millioner dollar i loven fra 2018. Blant tiltakene er 250 millioner dollar over fem år i tilskudd mot flaskehalser i foredling, lagring og distribusjon, økt støtte til sertifiseringskostnader fra 8 til 12 millioner dollar i året, og testing av importert økologisk fôr med høy risiko.</p>
+            <p class="nyh-merker"><span>Politikk og støtte</span><span>Avsender: bransjenettsted</span></p>
+          </li>
           <li class="nyh-post" data-omrade="danmark" data-tema="marked">
             <p class="nyh-meta"><time datetime="2026-12-18">18. desember 2026</time> · Danmark · Økologisk Landsforening</p>
             <h3 class="nyh-tittel"><a href="https://via.ritzau.dk/pressemeddelelse/15358750/giv-dyrene-naturen-og-drikkevandet-en-tanke-nar-du-kober-julemad?lang=da" target="_blank" rel="noopener" lang="da">Giv dyrene, naturen og drikkevandet en tanke, når du køber julemad<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
@@ -135,6 +159,18 @@
             <h3 class="nyh-tittel"><a href="https://okonu.dk/mad-og-marked/oekologikunder-koeber-mindre-koed-andre-tvivler-paa-at-maden-goer-en-forskel" target="_blank" rel="noopener" lang="da">Økologikunder tænker klima og køber mindre kød – andre tvivler på, at maden gør en forskel<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">I en kronikk skriver forskerne Tove Christensen, Sigrid Denver og Peter Sandøe ved Københavns Universitet om prosjektet ØKO-KOST, som bygger på en spørreundersøkelse blant 1800 danske forbrukere i 2022. De sammenligner tidelen som bruker mest på økologisk mat, med tidelen som bruker minst: De med høyt økologiforbruk er mer opptatt av klima og bruker en mindre del av matbudsjettet på storfe- og svinekjøtt og en større del på grønnsaker. De med lavt økologiforbruk oppgir oftere at klimavennlig mat smaker dårligere og er for dyr, og forskerne etterlyser tiltak som tar tak i praktiske, holdningsmessige og økonomiske hindre.</p>
             <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-18">18. desember 2026</time> · Danmark · Effektivt Landbrug</p>
+            <h3 class="nyh-tittel"><a href="https://effektivtlandbrug.landbrugnet.dk/artikler/marked/126955/saadan-klarer-oekologien-sig-i-de-danske-supermarkeder" target="_blank" rel="noopener" lang="da">Nye salgstal: Her står økologien stærkest og svagest<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Salget av økologiske matvarer i dansk detaljhandel økte med 5 prosent til 15,8 milliarder danske kroner i 2025, mens økologiandelen av salget av mat og drikke bare gikk fra 11,4 til 11,5 prosent, viser tall fra Danmarks Statistik. Meieriprodukter og egg økte med knapt 10 prosent til 4,2 milliarder kroner og sto for om lag halvparten av nettoveksten, mens brød og bakervarer falt med godt 7 prosent. Økologisk utgjorde rundt 34 prosent av salget av rå grønnsaker, 23 prosent av frukt og nøtter, 21 prosent av meieriprodukter og egg og knapt 5 prosent av kjøtt; tallene er i løpende priser og viser ikke nødvendigvis utviklingen i solgt mengde.</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: landbruksavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="norge" data-tema="forskning-og-kunnskap">
+            <p class="nyh-meta"><time datetime="2026-12-18">18. desember 2026</time> · Norge · Agropub (NORSØK)</p>
+            <h3 class="nyh-tittel"><a href="https://www.agropub.no/fagartikler/fiskeensilasje-som-gjoedsel-i-oekologisk-dyrking" target="_blank" rel="noopener">Fiskeensilasje som gjødsel i økologisk dyrking<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Fiskeensilasje er rik på nitrogen, men næringsinnholdet varierer med råstoffet, og hydrolyserte fiskeproteiner er tillatt i økologisk dyrking bare på deler av avlinga som ikke spises, skriver NORSØK-forsker Anne-Kristin Løes. I et forsøk på Senja i 2026 ga blautgjødsel fra storfe tilsatt om lag 10 prosent fiskeensilasje 389 kg tørrstoff per dekar i førsteslåtten, mot 499 kg med den pelleterte gjødsla Grønn 11, men betydelig bedre gjenvekst. I et hvetefelt i Trøndelag var det en tendens til høyere avling med fiskeensilasje, men den var ikke statistisk sikker.</p>
+            <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: forskningssenter</span></p>
           </li>
           <li class="nyh-post" data-omrade="danmark" data-tema="marked">
             <p class="nyh-meta"><time datetime="2026-12-17">17. desember 2026</time> · Danmark · Økologisk Nu</p>
@@ -153,6 +189,12 @@
             <h3 class="nyh-tittel"><a href="https://effektivtlandbrug.landbrugnet.dk/artikler/business/126907/danske-strandkrabber-kan-erstatte-soja-i-oekologisk-hoensefoder" target="_blank" rel="noopener" lang="da">Danske strandkrabber kan erstatte soja i økologisk hønsefoder<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">Det nylig avsluttede innovasjonsprosjektet UPFORCRABS har utviklet og prøvd ut en metode for å lage fôringredienser av strandkrabber fra danske farvann, som kan erstatte en del av den importerte soyaen i fôr til økologiske verpehøner. Fôringsforsøk ga større og tyngre egg med sterkere farge på plommen; ved 3 prosent innblanding ble det ikke påvist PFAS i eggene, mens høyere innblanding ga lave, men målbare mengder i enkelte egg. Bak prosjektet står bedriften Decameal sammen med Aarhus Universitet, Bælternes Fiskeriforening og STECAO/DryCess.</p>
             <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: landbruksavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="danmark" data-tema="regelverk">
+            <p class="nyh-meta"><time datetime="2026-12-17">17. desember 2026</time> · Danmark · Økologisk Nu</p>
+            <h3 class="nyh-tittel"><a href="https://okonu.dk/politik-og-udvikling/lovforslag-om-sproejteforbud-er-nu-klart" target="_blank" rel="noopener" lang="da">Lovforslag om sprøjteforbud er nu klart<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Den danske regjeringens lovforslag om et nasjonalt sprøyteforbud på sårbare grunnvannsdannende områder er klart til å bli lagt fram for Folketinget, skriver Økologisk Nu med Miljøministeriet som kilde. Forslaget forbyr plantevernmidler, avløpsslam og utbringing av forurenset jord på slike arealer, og blant unntakene er midler som er godkjent i økologisk landbruk. Ministeriet anslår, med betydelig usikkerhet, at 264 000–287 000 hektar blir utpekt, hvorav 140 000–152 000 hektar jordbruksareal, og Miljøstyrelsen venter å være ferdig med kartleggingen i 2027.</p>
+            <p class="nyh-merker"><span>Regelverk</span><span>Avsender: nettavis</span></p>
           </li>
           <li class="nyh-post" data-omrade="danmark" data-tema="forskning-og-kunnskap">
             <p class="nyh-meta"><time datetime="2026-12-16">16. desember 2026</time> · Danmark · Økologisk Nu</p>
@@ -227,6 +269,12 @@
             <h3 class="nyh-tittel"><a href="https://okonu.dk/mark-og-stald/kan-man-score-jordens-sundhed-naesten-20-indikatorer-skal-give-landmaendene-nye-svar" target="_blank" rel="noopener" lang="da">Kan man måle jordens sundhed? 20 indikatorer skal give landmændene nye svar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
             <p class="nyh-omtale">I prosjektet «Scor din Jordsundhed» måles jordhelsen på rundt 30 skifter med nesten 20 indikatorer, blant annet motstand i jorda, jordtemperatur, jordstruktur og antall meitemark. Målet er et poengsystem som lar bonden sammenligne et skifte med tilsvarende skifter, forteller konsulent Jonas Holm Rasmussen i Innovationscenter for Økologisk Landbrug. Prosjektet prøver ut og tilpasser den amerikanske CASH-protokollen for jordhelse til danske forhold, og kunnskapen skal formidles til både økologiske og konvensjonelle bønder og rådgiverne deres.</p>
             <p class="nyh-merker"><span>Forskning og kunnskap</span><span>Avsender: nettavis</span></p>
+          </li>
+          <li class="nyh-post" data-omrade="europa" data-tema="marked">
+            <p class="nyh-meta"><time datetime="2026-12-11">11. desember 2026</time> · Europa (Storbritannia) · Organic Sweden</p>
+            <h3 class="nyh-tittel"><a href="https://www.mynewsdesk.com/se/organic-sweden/pressreleases/british-consumers-show-strong-appetite-for-organic-with-health-the-leading-motivation-3487123" target="_blank" rel="noopener" lang="en">British consumers show strong appetite for organic, with health the leading motivation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></h3>
+            <p class="nyh-omtale">Verian har for Organic Sweden spurt såkalt bevisste forbrukere i Stor-London (18–79 år), det vil si folk som handler økologisk i middels eller stor grad og er opptatt av en sunn og bærekraftig livsstil, i nettintervjuer 5.–14. november 2026. 65 prosent oppgir at de kjøper økologisk flere ganger i måneden eller oftere (1 624 intervjuer). Helse er den vanligste grunnen (70 prosent), foran miljø (46 prosent) og færre tilsetningsstoffer (44 prosent), mens pris er det største hinderet (62 prosent), og 40 prosent har et positivt syn på svenske økologiske matvarer (891 intervjuer).</p>
+            <p class="nyh-merker"><span>Marked</span><span>Avsender: bransjeorganisasjon</span></p>
           </li>
           <li class="nyh-post" data-omrade="europa" data-tema="regelverk">
             <p class="nyh-meta"><time datetime="2026-12-10">10. desember 2026</time> · Europa (EU) · Rådet for Den europeiske union</p>
@@ -668,7 +716,7 @@
   </div>
 </div>
 <footer class="oko-bunn">
-<p class="oko-oppdatert">Siden ble sist oppdatert <time datetime="2026-12-24">24. desember 2026</time>.</p>
+<p class="oko-oppdatert">Siden ble sist oppdatert <time datetime="2026-12-26">26. desember 2026</time>.</p>
 <p class="oko-ansvarlig">Ansvarlig: Grønt arbeid Nordvik, org.nr. <a class="oko-lenke" href="https://virksomhet.brreg.no/nb/oppslag/enheter/936885403">936&nbsp;885&nbsp;403</a> · Kontakt: <span class="oko-epost" data-a="diebratnorg" data-b="moc.liamg">e-postadressen vises når siden er lastet</span></p>
 <p>Sakene ligger hos kildene; nyhetssiden lenker bare til dem. Omtalene er skrevet med Claude (Anthropic). Listen og koden: <a class="oko-lenke" href="https://github.com/grontarbeid/okologiskitall">github.com/grontarbeid/okologiskitall</a>.</p>
 <p>Besøk telles anonymt med <a class="oko-lenke" href="https://www.goatcounter.com/">GoatCounter</a>, uten informasjonskapsler.</p>

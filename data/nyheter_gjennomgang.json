@@ -2,125 +2,12 @@
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
   "saker": [
     {
-      "type": "nyhet", "lagt_inn": "2026-12-22", "dato": "2026-12-18", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Nye salgstal: Her står økologien stærkest og svagest",
-      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/marked/126955/saadan-klarer-oekologien-sig-i-de-danske-supermarkeder",
-      "omtale": "Salget av økologiske matvarer i dansk detaljhandel økte med 5 prosent til 15,8 milliarder danske kroner i 2025, mens økologiandelen av salget av mat og drikke bare gikk fra 11,4 til 11,5 prosent, viser tall fra Danmarks Statistik. Meieriprodukter og egg økte med knapt 10 prosent til 4,2 milliarder kroner og sto for om lag halvparten av nettoveksten, mens brød og bakervarer falt med godt 7 prosent. Økologisk utgjorde rundt 34 prosent av salget av rå grønnsaker, 23 prosent av frukt og nøtter, 21 prosent av meieriprodukter og egg og knapt 5 prosent av kjøtt; tallene er i løpende priser og viser ikke nødvendigvis utviklingen i solgt mengde.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Effektivt Landbrug er en dansk landbruksavis. Artikkelen gjengir Danmarks Statistiks tall for salget av økologiske varer i detaljhandelen i 2025, fordelt på varegrupper, med kommentarer fra Økologisk Landsforening og Landbrug & Fødevarer. Pressemeldingen fra Økologisk Landsforening 18.12., som ligger ute, bygger på de samme tallene, men har færre av dem. Økologisk Nu har også saken (https://okonu.dk/mad-og-marked/giv-dyrene-naturen-og-drikkevandet-en-tanke-naar-du-koeber-julemad). Sidetittelen er «Salget af økologiske fødevarer steg 5 procent i 2025». Hele teksten lot seg lese.",
-      "raad": "Publiser. Artikkelen har flere tall fra statistikken enn saken som ligger ute. Alternativt kan lenken legges til som «Samme sak hos» under saken fra Økologisk Landsforening."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-22", "dato": "2026-12-18", "omrade": "Norge", "kilde": "Agropub (NORSØK)", "avsender": "forskningssenter", "tema": "Forskning og kunnskap",
-      "tittel": "Fiskeensilasje som gjødsel i økologisk dyrking",
-      "url": "https://www.agropub.no/fagartikler/fiskeensilasje-som-gjoedsel-i-oekologisk-dyrking",
-      "omtale": "Fiskeensilasje er rik på nitrogen, men næringsinnholdet varierer med råstoffet, og hydrolyserte fiskeproteiner er tillatt i økologisk dyrking bare på deler av avlinga som ikke spises, skriver NORSØK-forsker Anne-Kristin Løes. I et forsøk på Senja i 2026 ga blautgjødsel fra storfe tilsatt om lag 10 prosent fiskeensilasje 389 kg tørrstoff per dekar i førsteslåtten, mot 499 kg med den pelleterte gjødsla Grønn 11, men betydelig bedre gjenvekst. I et hvetefelt i Trøndelag var det en tendens til høyere avling med fiskeensilasje, men den var ikke statistisk sikker.",
-      "hvorfor": "Fra åpent nettsøk. Agropub står ikke på kildelisten, men nettstedet oppgir at det eies og driftes av NORSØK, som er i gruppe A. Fagartikkel skrevet av en NORSØK-forsker; den handler i sin helhet om gjødsling i økologisk dyrking. Hele teksten lot seg lese.",
-      "raad": "Publiser. Si også fra om Agropub skal inn på kildelisten under NORSØK i gruppe A; da legges fagartikler derfra rett ut."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-22", "dato": "2026-12-21", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "Jo flere økologiske frø der anvendes, desto stærkere bliver grundlaget for en robust økologisk planteproduktion",
-      "url": "https://okonu.dk/mark-og-stald/oekologiske-froe-styrker-en-robust-planteproduktion",
-      "omtale": "I en kronikk skriver konsulent Malene Hangstrup Kræfting ved Innovationscenter for Økologisk Landbrug at markedet blir mer forutsigbart og grunnlaget for å utvikle flere økologiske sorter bedre når flere bønder velger økologisk såfrø. Hun peker på at det fortsatt mangler egnede økologiske sorter i noen vekster, slik at det gis dispensasjon til å bruke ikke-økologisk frø, og at EUs regler om nye genomteknikker (NGT) ventes å gi flere nye konvensjonelle sorter, hvorav noen kan bli utilgjengelige for økologiske produsenter. Hun oppfordrer bønder, rådgivere og frøfirmaer til å etterspørre og bruke økologiske sorter uten NGT.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening og har egen redaksjon. Teksten er en kronikk, ikke en nyhetsartikkel, og handler i sin helhet om økologisk såfrø. Den har ingen tall. Hele teksten lot seg lese.",
-      "raad": "Publiser. Kronikken kommer fra fagmiljøet og knytter såfrømarkedet til EUs NGT-regler. Omtalen sier at det er en kronikk."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-22", "dato": "2026-12-17", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Regelverk", "sprak": "da",
-      "tittel": "Lovforslag om sprøjteforbud er nu klart",
-      "url": "https://okonu.dk/politik-og-udvikling/lovforslag-om-sproejteforbud-er-nu-klart",
-      "omtale": "Den danske regjeringens lovforslag om et nasjonalt sprøyteforbud på sårbare grunnvannsdannende områder er klart til å bli lagt fram for Folketinget, skriver Økologisk Nu med Miljøministeriet som kilde. Forslaget forbyr plantevernmidler, avløpsslam og utbringing av forurenset jord på slike arealer, og blant unntakene er midler som er godkjent i økologisk landbruk. Ministeriet anslår, med betydelig usikkerhet, at 264 000–287 000 hektar blir utpekt, hvorav 140 000–152 000 hektar jordbruksareal, og Miljøstyrelsen venter å være ferdig med kartleggingen i 2027.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Artikkelen bygger på en pressemelding fra Miljøministeriet. Den handler mest om plantevernmidler og grunnvann; økologisk landbruk er nevnt fordi midler godkjent i økologisk landbruk er unntatt fra forbudet. Artikkelen sier at forslaget legges fram «torsdag», uten dato. Hele teksten lot seg lese.",
-      "raad": "Publiser. Bare en del handler om økologisk, men forbudet gjelder et stort jordbruksareal, og unntaket for midler godkjent i økologisk landbruk står i ingressen."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-22", "dato": "2026-12-18", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "På Hærværk skal kokkeeleverne helst lege med maden – det er en vigtig del af uddannelsen, mener chefkokken",
-      "url": "https://okonu.dk/mad-og-marked/paa-haervaerk-skal-kokkeeleverne-helst-lege-med-maden-det-er-en-vigtig-del-af-uddannelsen-mener-ejeren",
-      "omtale": "20 lærere fra seks fagskoler deltok på et verksted ved Aarhus Tech med kokken Rune Lund Sørensen, som driver den økologiske restauranten Hærværk i Aarhus. Verkstedet var arrangert av nettverket GastroLabCollege sammen med Økologisk Landsforening, og Sørensen mener kokkeutdanningen trenger mer økologi og en mer lekende tilnærming til faget.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Reportasje om kokkeutdanning og en økologisk restaurant. Den handler om økologisk mat i utdanningen, ikke om landbruk, marked eller politikk, og har ingen tall. Hele teksten lot seg lese.",
-      "raad": "Forkast. Reportasjen ligger i utkanten av det nyhetsfanen dekker."
-    },
-    {
       "type": "arrangement", "lagt_inn": "2026-12-22", "fra": "2027-01-19", "til": "2027-01-19", "sted": "Ikke bekreftet", "omrade": "Europa", "hvor": "EU",
       "arrangor": "Ikke bekreftet", "kilde": "IFOAM Organics Europe", "avsender": "paraplyorganisasjon", "sprak": "en",
       "tittel": "The CRCF Regulation and organic farming: How to better reflect a systemic approach?",
       "url": "https://www.organicseurope.bio/events/the-crcf-regulation-and-organic-farming-how-to-better-reflect-a-systemic-approach/",
       "hvorfor": "Kilden er i gruppe A. Arrangementet står i listen over kommende arrangementer på forsiden til IFOAM Organics Europe med datoen 19. januar, uten årstall, sted og format. Årstallet 2027 er satt fordi neste oppføring i listen er BIOFACH 2027. Siden til arrangementet lot seg ikke åpne, så det er ikke bekreftet hvem som arrangerer, om det er digitalt, eller hvem det er åpent for.",
       "raad": "Se på lenken. Legg ut hvis det er et åpent, digitalt arrangement."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-23", "dato": "2026-12-22", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Politikk og støtte",
-      "tittel": "Landbruksdirektoratet foreslår tiltak for økt økologisk produksjon og omsetning",
-      "url": "https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv/landbruksdirektoratet-foreslar-tiltak-for-okt-okologisk-produksjon-og-omsetning",
-      "omtale": "Landbruksdirektoratet har laget utkast til tiltaksplaner for økt omsetning og produksjon av økologisk melk, korn og frukt, bær og grønnsaker, på oppdrag fra Landbruks- og matdepartementet. Utkastet følger opp den nasjonale strategien for økologisk jordbruk fra 2025 og målet om at 10 prosent av jordbruksarealet skal være økologisk innen 2032, og er ifølge direktoratet en prioritert meny av tiltak; Nasjonal ressursgruppe for økologisk jordbruk er mottaker. For melk, der etterspørselen er større enn tilgangen på råvare, foreslås tiltak for økt produksjon hos dagens produsenter, rekruttering av nye og regionale verdikjeder; for korn tydeligere markedssignaler, mer kontraktsdyrking og investeringer i tørke-, sorterings- og lagerkapasitet; og for frukt, bær og grønnsaker tettere samarbeid om sesongplanlegging, mer forpliktende avtaler i verdikjeden og lokale og regionale markeder.",
-      "hvorfor": "Kilden er i gruppe B. Hele saken handler om økologisk jordbruk, og den lenker til utkastet (https://www.landbruksdirektoratet.no/nb/nyhetsrom/rapporter/utkast-til-tiltaksplaner-for-okologisk-jordbruk). Saken fra Debio 16.12., som ligger ute, omtaler de samme utkastene, men ikke tiltakene. Saken oppgir ingen frist for innspill. Hele teksten lot seg lese.",
-      "raad": "Publiser. Dette er direktoratets egen sak om utkastene, med tiltakene for hver sektor og lenke til utkastet."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-23", "dato": "2026-12-21", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Politikk og støtte", "sprak": "da",
-      "tittel": "Danmark fik sin »grønneste regering« og ser fremad, mens EU styrer tilbage mod 1960'erne",
-      "url": "https://okonu.dk/mennesker-og-meninger/danmark-fik-sin-groenneste-regering-og-ser-fremad-i-eu-styrer-man-tilbage-mod-1960erne",
-      "omtale": "I en kronikk skriver Sybille Kyed, landbruks- og matpolitisk sjef i Økologisk Landsforening, om økologiens stilling i dansk politikk og i EU ved inngangen til 2027. Hun skriver at finansloven for 2027 har sikret framtiden til Det Økologiske Spisemærke med en varig prioritering, men at innsatsen for økologi er uavklart i den grønne trepartsavtalen, der det settes av ti milliarder danske kroner til pyrolyse. Om EU skriver hun at det er kommet en ny handlingsplan for økologi fram mot 2034, samtidig som målet om å halvere bruken av plantevernmidler er satt til side og det lovede initiativet for å avvikle burhold av dyr ikke er fulgt opp.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Økologisk Nu er nettavisen til Økologisk Landsforening. Teksten er en kronikk skrevet av foreningens egen politiske sjef, ikke en nyhetsartikkel, og handler i sin helhet om økologipolitikk. De fleste tallene i teksten har ingen oppgitt kilde og er ikke tatt med i omtalen. Hele teksten lot seg lese.",
-      "raad": "Publiser. Kronikker fra Økologisk Nu ligger ute fra før, og omtalen sier at det er en kronikk og hvem som mener hva. Forkast hvis interesseorganisasjonens egne oppsummeringer ikke skal med."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-23", "dato": "2026-12-21", "omrade": "Sverige", "kilde": "SLU Epok (Ekofakta)", "avsender": "universitet", "tema": "Forskning og kunnskap", "sprak": "sv",
-      "tittel": "SLU blivande partner inom partnerskapet Agroecology",
-      "url": "https://ekofakta.se/nyheter/2026-12-21/slu-blivande-partner-inom-partnerskapet-agroecology",
-      "omtale": "SLU blir en av de nye partnerne i EU-partnerskapet AGROECOLOGY, som er finansiert gjennom Horisont Europa og utvides fra 72 til 111 partnere. SLU går inn gjennom senteret Epok, som koordinerer deltakelsen, og skal arbeide i tre arbeidspakker om forholdet mellom forskning og politikk, formidling og utdanning. Seks svenske prosjekter, tre av dem ved SLU, fikk støtte i partnerskapets tredje utlysning, til arbeid med mangfold av vekster, husdyr og raser tilpasset lokale forhold og et endret klima; Formas finansierer de svenske prosjektene.",
-      "hvorfor": "Kilden er i gruppe A, men teksten handler om agroøkologi og nevner ikke økologisk landbruk ut over navnet på senteret Epok (SLU Ekologisk produktion och konsumtion). Hele teksten lot seg lese.",
-      "raad": "Forkast. Saken handler om et forskningspartnerskap for agroøkologi, ikke om økologisk landbruk; to saker fra Ekofakta ble forkastet 3.12. fordi de ikke nevnte økologisk landbruk. Publiser hvis nyhetsfanen også skal dekke agroøkologi."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-23", "dato": "2026-12-22", "omrade": "Danmark", "kilde": "Økologisk Nu", "avsender": "nettavis", "tema": "Forskning og kunnskap", "sprak": "da",
-      "tittel": "»Langsommere voksende« kyllinger betyder ikke, at de vokser langsomt",
-      "url": "https://okonu.dk/mad-og-marked/langsommere-voksende-kyllinger-betyder-ikke-at-de-vokser-langsomt",
-      "omtale": "Den danske ministeren for natur og dyrevelferd vil forby den hurtigvoksende kyllingrasen Ross 308 og ha saktere voksende slaktekyllinger, men forsker og veterinær Jens Peter Christensen ved Københavns Universitet tviler på at det løser alle velferdsproblemene. En studie fra universitetet fant en dødelighet på rundt 3,2 prosent både for Ross 308 og for den saktere voksende rasen Rustic Gold, som vokser om lag 50 gram om dagen mot opp mot 65 gram for Ross 308. Til sammenligning kan en økologisk kylling vokse høyst 38 gram om dagen i snitt, og økologiske kyllinger og kyllinger med tre dyrevelferdshjerter utgjør til sammen rundt 2 prosent av den danske produksjonen.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Artikkelen handler mest om rasevalg og dødelighet i konvensjonell slaktekyllingproduksjon; økologisk kylling er med som sammenligning. Beslektede saker fra Økologisk Nu om slaktekylling og dyrevelferd ligger ute (3.12., 16.12. og 17.12.). Hele teksten lot seg lese.",
-      "raad": "Forkast. Bare en del av saken handler om økologisk produksjon."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-24", "dato": "2026-12-22", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Prisforskel på 660 procent: Slagtilbud lokker forbrugerne væk fra økologi",
-      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127004/slagtilbud-lokker-forbrugerne-vaek-fra-oekologi",
-      "omtale": "Effektivt Landbrug skriver at salget av økologiske varer faller selv om mange politikere vil ha mer økologi, og at produsentene er presset av priskrigen mellom dagligvarekjedene. Direktøren i det økologiske meieriet Naturmælk advarer mot at økologiske varer blir skjøvet ut av butikkhyllene. Resten av artikkelen ligger bak betalingsmur; omtalen bygger på ingressen og første avsnitt.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Bare ingressen og første avsnitt lot seg lese; resten ligger bak betalingsmur. Den synlige teksten forklarer ikke hva prisforskjellen på 660 prosent i tittelen gjelder, og sier at salget faller uten å oppgi tall eller periode. Tallene fra Danmarks Statistik i saken fra samme avis 18.12., som også ligger til gjennomgang, viste 5 prosent vekst i verdi i 2025. Sidetittelen er «Slagtilbud lokker forbrugerne væk fra økologi».",
-      "raad": "Forkast. Omtalen kan ikke forklare tallet i tittelen eller påstanden om fallende salg. Publiser hvis du har lest hele artikkelen og vil ha den med."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-24", "dato": "2026-12-21", "omrade": "Internasjonalt", "hvor": "USA", "kilde": "FreshPlaza", "avsender": "bransjenettsted", "tema": "Politikk og støtte", "sprak": "en",
-      "tittel": "U.S. Congress passes farm bill supporting specialty crops, organic farming, and cold chain logistics",
-      "url": "https://www.freshplaza.com/asia/article/9904505/u-s-congress-passes-farm-bill-supporting-specialty-crops-organic-farming-and-cold-chain-logistics/",
-      "omtale": "Kongressen i USA har vedtatt en ny landbrukslov for fem år, Farm, Food, and National Security Act of 2026, den første samlede landbruksloven siden 2018. Representantenes hus vedtok den 11. desember og Senatet 18. desember, og loven ventet på presidentens underskrift da saken ble skrevet. Ifølge bransjeorganisasjonen Organic Trade Association åpner loven for nær én milliard dollar til økologisk landbruk over fem år, mot 429 millioner dollar i loven fra 2018. Blant tiltakene er 250 millioner dollar over fem år i tilskudd mot flaskehalser i foredling, lagring og distribusjon, økt støtte til sertifiseringskostnader fra 8 til 12 millioner dollar i året, og testing av importert økologisk fôr med høy risiko.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). FreshPlaza er et nyhetsnettsted for frukt- og grøntbransjen. Om lag en tredel av teksten handler om økologisk landbruk; resten gjelder blant annet frukt og grønt og kjølekjeder. Totaltallet for økologisk er Organic Trade Associations eget. Organic Trade Association (gruppe A) har lagt ut to egne saker om loven, 18.12. og 23.12., men ingen av dem lot seg åpne, heller ikke 25.12. Den siste har tittelen «Organic Trade Association Applauds Signing of Farm Bill with Historic Wins for Organic» (https://ota.com/about-ota/press-releases/organic-trade-association-applauds-signing-farm-bill-historic-wins-organic); saken hos FreshPlaza er skrevet før loven var underskrevet. Presidenten underskrev loven 23. desember, ifølge Det hvite hus (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/); den siden nevner ikke økologisk landbruk. Hele teksten hos FreshPlaza lot seg lese.",
-      "raad": "Publiser. Saken gjelder politikk og støtte for økologisk landbruk i USA, og den er den eneste om loven som lot seg lese. Omtalen sier at loven ventet på underskrift da saken ble skrevet; si fra hvis underskriften 23. desember skal inn i omtalen. Forkast hvis amerikansk landbrukspolitikk bare skal dekkes med Organic Trade Associations egne saker."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-24", "fra": "2027-01-12", "til": "2027-01-12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Finland",
-      "arrangor": "Ikke bekreftet", "kilde": "Luomuliitto", "avsender": "interesseorganisasjon", "sprak": "fi",
-      "tittel": "Luomulammastilan arki ja tuotannon onnistumiset",
-      "oversatt": "Hverdagen på en økologisk sauegård og det som har lykkes i produksjonen",
-      "url": "https://www.proagria.fi/tapahtumat/luomulammastilan-arki-ja-tuotannon-onnistumiset-webinaari",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Nettmøtet står i arrangementslisten til den finske interesseorganisasjonen Luomuliitto (https://www.luomuliitto.fi/tapahtumat) med datoen 12. januar 2027 og formatet «webinar på nett», uten klokkeslett, arrangør eller omtale. Lenken går til rådgivingsorganisasjonen ProAgria, men den siden lot seg ikke åpne, så arrangør, klokkeslett og påmelding er ikke bekreftet. Luomuliitto har også et månedlig nettmøte på finsk for økologiske produsenter, «Luomutuottajan aamuporinat», neste gang 7. januar 2027; det er ikke lagt inn.",
-      "raad": "Forkast. Nettmøtet er på finsk, og arrangør og klokkeslett er ikke bekreftet. Si fra om finskspråklige nettmøter skal med framover."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-24", "dato": "2026-12-11", "omrade": "Europa", "hvor": "Storbritannia", "kilde": "Organic Sweden", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "en",
-      "tittel": "British consumers show strong appetite for organic, with health the leading motivation",
-      "url": "https://www.mynewsdesk.com/se/organic-sweden/pressreleases/british-consumers-show-strong-appetite-for-organic-with-health-the-leading-motivation-3487123",
-      "omtale": "Verian har for Organic Sweden spurt såkalt bevisste forbrukere i Stor-London (18–79 år), det vil si folk som handler økologisk i middels eller stor grad og er opptatt av en sunn og bærekraftig livsstil, i nettintervjuer 5.–14. november 2026. 65 prosent oppgir at de kjøper økologisk flere ganger i måneden eller oftere (1 624 intervjuer). Helse er den vanligste grunnen (70 prosent), foran miljø (46 prosent) og færre tilsetningsstoffer (44 prosent), mens pris er det største hinderet (62 prosent), og 40 prosent har et positivt syn på svenske økologiske matvarer (891 intervjuer).",
-      "hvorfor": "Kilden er i gruppe A, men det er uklart hvem tallene gjelder. Tittelen sier «britiske forbrukere», mens undersøkelsen ifølge metodenoten er gjort blant «bevisste forbrukere» i Stor-London, definert som folk som allerede handler økologisk i middels eller stor grad. Pressemeldingen sier ikke hvordan utvalget er trukket, eller hvordan de 891 som fikk spørsmålene om motiver og hindre, er valgt blant de 1 624 som fikk spørsmålet om kjøpshyppighet. Pressemeldingen finnes bare på engelsk. Hele teksten lot seg lese.",
-      "raad": "Publiser. Omtalen sier hvem som er spurt, og tallene står med antall intervjuer. Forkast hvis undersøkelser blant et forhåndsvalgt utvalg ikke skal med."
-    },
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-25", "dato": "2026-12-24", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Økologien flytter ud af Danmark",
-      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/markedsfokus/126982/oekologien-flytter-ud-af-danmark",
-      "omtale": "Danmark importerte økologiske varer for 5,0 milliarder danske kroner i 2025, 14 prosent mer enn året før, skriver sjeføkonom Jens Schjerning i Agrocura i en markedsanalyse. Land utenfor EU sto for 18 prosent av importen i 2025, mot 11 prosent i 2023, mens EU-landene fortsatt leverer det meste. Resten av analysen ligger bak betalingsmur; omtalen bygger på ingressen.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Teksten er en markedsanalyse i avisens spalte Markedsfokus, skrevet av sjeføkonomen i Agrocura, ikke en nyhetsartikkel. Bare ingressen og sidens sammendrag lot seg lese; resten ligger bak betalingsmur. Den synlige teksten oppgir ikke kilden til tallene og forklarer ikke påstanden i tittelen om at økologien flytter ut av Danmark.",
-      "raad": "Forkast. Det meste av analysen lot seg ikke lese, så omtalen kan ikke forklare tittelen eller si hvor tallene kommer fra. Publiser hvis du har lest hele artikkelen og vil ha den med."
     }
   ],
   "forkastet": [
@@ -163,6 +50,36 @@
       "forkastet": "2026-12-26", "kilde": "Økologisk Norge",
       "url": "https://okologisknorge.no/hva-skjer/mai/oekologisk-syltetoey-og-geleproduksjon/",
       "grunn": "Redaktøren forkastet arrangementet. Det er holdt et tidligere år; søketreffet viste ikke årstall."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "Økologisk Nu",
+      "url": "https://okonu.dk/mad-og-marked/paa-haervaerk-skal-kokkeeleverne-helst-lege-med-maden-det-er-en-vigtig-del-af-uddannelsen-mener-ejeren",
+      "grunn": "Redaktøren forkastet saken. Reportasje om kokkeutdanning og en økologisk restaurant, i utkanten av det nyhetsfanen dekker."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "SLU Epok (Ekofakta)",
+      "url": "https://ekofakta.se/nyheter/2026-12-21/slu-blivande-partner-inom-partnerskapet-agroecology",
+      "grunn": "Redaktøren forkastet saken. Den handler om et forskningspartnerskap for agroøkologi, ikke om økologisk landbruk."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "Økologisk Nu",
+      "url": "https://okonu.dk/mad-og-marked/langsommere-voksende-kyllinger-betyder-ikke-at-de-vokser-langsomt",
+      "grunn": "Redaktøren forkastet saken. Bare en del handler om økologisk produksjon."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "Effektivt Landbrug",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127004/slagtilbud-lokker-forbrugerne-vaek-fra-oekologi",
+      "grunn": "Redaktøren forkastet saken. Det meste lå bak betalingsmur, og tallet i tittelen lot seg ikke forklare."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "Luomuliitto",
+      "url": "https://www.proagria.fi/tapahtumat/luomulammastilan-arki-ja-tuotannon-onnistumiset-webinaari",
+      "grunn": "Redaktøren forkastet arrangementet. Nettmøte på finsk der arrangør og klokkeslett ikke var bekreftet."
+    },
+    {
+      "forkastet": "2026-12-26", "kilde": "Effektivt Landbrug",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/markedsfokus/126982/oekologien-flytter-ud-af-danmark",
+      "grunn": "Redaktøren forkastet saken. Markedsanalyse der det meste lå bak betalingsmur."
     }
   ]
 }
