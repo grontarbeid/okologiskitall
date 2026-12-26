@@ -464,10 +464,12 @@
       "omtale": "Forsker Rasmus Einarsson ved SLU mener en studie av matinnkjøpene i Östersund kommune gir inntrykk av større forskjeller mellom økologisk og konvensjonell mat enn resultatene viser. Han peker på at datagrunnlaget mangler for flere matvarer og miljøvirkninger."
     },
     {
-      "dato": "2026-10-20", "omrade": "Europa", "hvor": "England", "kilde": "Økologisk Norge", "avsender": "interesseorganisasjon", "tema": "Politikk og støtte",
-      "tittel": "England har laget action plan for sitt 10 prosent økomål",
-      "url": "https://okologisknorge.no/aktuelt/artikler/2026/england-har-laget-action-plan-for-sitt-10-prosent-oekomaal/",
-      "omtale": "Det britiske miljø- og landbruksdepartementet (Defra) la 14. oktober 2026 fram en handlingsplan for økologisk landbruk i England, utviklet sammen med English Organic Forum, med en ambisjon om 10 prosent økologisk jordbruksareal; i dag er andelen 3,4 prosent. Britiske forbrukere kjøpte økologisk mat og drikke for 3,9 milliarder pund i 2025, 4,2 prosent mer enn året før, og blant tiltakene i planen er en nasjonal forbrukerkampanje, mer bruk av offentlige matinnkjøp, rådgivning og støtte til bønder og et Organic Observatory som skal samle markedsdata. Daglig leder Kari Marte Sjøvik i Økologisk Norge sier at planen har mye til felles med den norske strategien fra 2025, men at engelske myndigheter har brutt målet ned i delmål."
+      "dato": "2026-10-14", "omrade": "Europa", "hvor": "England", "kilde": "Department for Environment, Food & Rural Affairs (Defra)", "avsender": "departement i Storbritannia", "tema": "Politikk og støtte", "sprak": "en",
+      "tittel": "Organic Action Plan for England",
+      "url": "https://www.gov.uk/government/publications/organic-action-plan-for-england",
+      "omtale": "Det britiske miljø- og landbruksdepartementet (Defra) la 14. oktober 2026 fram en tiårig handlingsplan for økologisk landbruk i England, utviklet sammen med English Organic Forum, som også skal følge opp planen sammen med departementet. Ambisjonen er å øke det økologisk drevne arealet fra rundt 3,4 prosent av jordbruksarealet til 10 prosent, ifølge departementets blogg innen 2036; salget av økologiske varer i britisk detaljhandel var 3,9 milliarder pund i 2025. Blant tiltakene er rådgivning og et tydelig tilbud til økologiske bønder i tilskuddsordningene, en markedsføringskampanje ledet av næringen, mer økologisk i offentlige matinnkjøp, med melk, korn og sesonggrønnsaker først, og et «Organic Observatory» som skal publisere data om sektoren.",
+      "ogsaa_navn": "Økologisk Norge",
+      "ogsaa_url": "https://okologisknorge.no/aktuelt/artikler/2026/england-har-laget-action-plan-for-sitt-10-prosent-oekomaal/"
     },
     {
       "dato": "2026-10-01", "omrade": "Finland", "kilde": "Pro Luomu", "avsender": "bransjeorganisasjon", "tema": "Marked", "sprak": "fi",
