@@ -63,7 +63,11 @@
     if (tilstand.aar) {
       if (tilstand.aar === 'eldre' ? p._aar >= 2010 : p._aar < Number(tilstand.aar)) return false;
     }
-    if (tilstand.spraak && p.dataset.spraak !== tilstand.spraak) return false;
+    if (tilstand.spraak) {
+      // «andre» er alt som verken er norsk eller engelsk (svensk, dansk, finsk, tysk og så videre).
+      var sprakP = p.dataset.spraak;
+      if (tilstand.spraak === 'andre' ? (sprakP === 'no' || sprakP === 'en') : sprakP !== tilstand.spraak) return false;
+    }
     if (tilstand.gratis && p.dataset.tilgang !== 'gratis') return false;
     return true;
   }
@@ -180,7 +184,7 @@
     var aar = p.get('aar') || '';
     tilstand.aar = ['2020', '2015', '2010', 'eldre'].indexOf(aar) >= 0 ? aar : '';
     var sp = p.get('spraak') || '';
-    tilstand.spraak = sp === 'no' || sp === 'en' ? sp : '';
+    tilstand.spraak = sp === 'no' || sp === 'en' || sp === 'andre' ? sp : '';
     tilstand.gratis = p.get('gratis') === '1';
     var s = p.get('sort') || '';
     tilstand.sort = s === 'eldst' || s === 'tittel' ? s : 'nyest';

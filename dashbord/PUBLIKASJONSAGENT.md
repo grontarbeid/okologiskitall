@@ -78,6 +78,10 @@ Biblioteket samler **norske publikasjoner om økologisk landbruk**:
 økologiregelverk som gjelder i Norge gjennom EØS-avtalen, eller nordiske og europeiske prosjekter med norske
 partnere. Skriv «Utenlandsk:» først i `hvorfor`.
 
+Eieren la 27.12.2026 selv inn en samling nordiske og europeiske markedsstudier om økologisk mat, flere av dem
+på andre språk enn norsk og engelsk. Det var hans eget valg i en samtale, og regelen over for hva agenten
+foreslår, er uendret.
+
 **Tas ikke med:** nyheter og pressemeldinger uten et dokument bak (dem tar nyhetsagenten), arrangementer,
 reklame og salgsmateriell, stillingsannonser, rene medlemssaker, prosjektbeskrivelser uten resultater,
 presentasjoner og foredrag (lysbilder lagt ut etter et møte eller en konferanse), og publikasjoner der
@@ -96,7 +100,7 @@ Er du i tvil, foreslå publikasjonen og skriv hva du er usikker på i `raad`.
 | `aar` | Utgivelsesåret, som tall |
 | `kategori`, `underkategori` | Etter hva slags dokument det er, ikke hvem som har gitt det ut. En forskningsrapport som et direktorat har bestilt, er `forskning`/`rapporter`. Kodene står under |
 | `tema` | Null til tre koder: `omlegging`, `jord` (jord og gjødsling), `plantevern` (plantevern og ugras), `planter` (planteproduksjon), `husdyr` (husdyr og dyrevelferd), `marked` (marked og forbruk), `okonomi` (økonomi og lønnsomhet), `klima` (klima og miljø) |
-| `spraak` | `no` eller `en` |
+| `spraak` | Språket publikasjonen er skrevet på: `no`, `en`, `sv`, `da`, `fi`, `is`, `de`, `nl` eller `fr` |
 | `tilgang` | `gratis`, `abonnement` eller `ukjent` |
 | `url` | Siden publikasjonen ligger på hos utgiveren (https://). Vitenskapelige artikler: `https://doi.org/…`. Organic Eprints: `https://orgprints.org/id/eprint/NNNNN/`. Bruk ikke PDF-lenken når det finnes en egen side for publikasjonen |
 | `funnet_hos` | Kilden der du fant den, for eksempel «Organic Eprints» eller «åpent søk» |

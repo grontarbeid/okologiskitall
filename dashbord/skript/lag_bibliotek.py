@@ -18,7 +18,7 @@ Kolonnene i data/publikasjoner.csv (UTF-8, komma eller semikolon mellom feltene)
   kategori       se KATEGORIER under (for eksempel forskning)
   underkategori  se KATEGORIER under (for eksempel rapporter)
   tema           null til tre temakoder fra TEMAER under, skilt med semikolon (for eksempel husdyr;okonomi)
-  spraak         no eller en
+  spraak         språkkoden, se SPRAAK under: no, en, sv, da, fi, is, de, nl eller fr
   tilgang        gratis, abonnement eller ukjent (ukjent vises uten merke og tas ikke med under «Bare gratis»)
   url            lenken til publikasjonen hos utgiveren (https://)
   lagt_til       datoen publikasjonen ble lagt inn (ÅÅÅÅ-MM-DD) – de nyeste vises under «Nytt i biblioteket»
@@ -81,6 +81,20 @@ TEMAER = [
     ('okonomi', 'Økonomi og lønnsomhet'),
     ('klima', 'Klima og miljø'),
 ]
+# Språkene en publikasjon kan være på. Norsk vises uten merke; de andre får «På engelsk», «På svensk» osv.
+# Filteret på siden har Norsk, Engelsk og Andre språk. sok.js har den samme listen (SPRAK_NAVN).
+SPRAAK = [
+    ('no', 'norsk'),
+    ('en', 'engelsk'),
+    ('sv', 'svensk'),
+    ('da', 'dansk'),
+    ('fi', 'finsk'),
+    ('is', 'islandsk'),
+    ('de', 'tysk'),
+    ('nl', 'nederlandsk'),
+    ('fr', 'fransk'),
+]
+SPRAAK_NAVN = dict(SPRAAK)
 KOLONNER = ['tittel', 'beskrivelse', 'forfattere', 'utgiver', 'aar', 'kategori', 'underkategori', 'tema',
             'spraak', 'tilgang', 'url', 'lagt_til', 'kontrollert']
 MAANEDER = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober',
@@ -154,8 +168,8 @@ def les_liste(sti):
             rekkefolge = [t for t, _ in TEMAER]
             r['tema'] = sorted(set(r['tema']), key=lambda t: rekkefolge.index(t) if t in rekkefolge else 99)
             r['spraak'] = r['spraak'] or 'no'
-            if r['spraak'] not in ('no', 'en'):
-                feil.append(f'språk må være no eller en, ikke «{r["spraak"]}»')
+            if r['spraak'] not in SPRAAK_NAVN:
+                feil.append(f'språk må være en av {", ".join(k for k, _ in SPRAAK)}, ikke «{r["spraak"]}»')
             r['tilgang'] = r['tilgang'] or 'gratis'
             if r['tilgang'] not in ('gratis', 'abonnement', 'ukjent'):
                 feil.append(f'tilgang må være gratis, abonnement eller ukjent, ikke «{r["tilgang"]}»')
@@ -192,8 +206,8 @@ def les_med_id(sti):
 
 def post_html(p):
     meta = [e(x) for x in (p['forfattere'], p['utgiver'], p['aar']) if x != '']
-    if p['spraak'] == 'en':
-        meta.append('På engelsk')
+    if p['spraak'] != 'no':
+        meta.append('På ' + SPRAAK_NAVN[p['spraak']])
     if p['tilgang'] == 'abonnement':
         meta.append('<span class="bib-abo">Krever abonnement</span>')
     meta.append(e(vert(p['url'])))

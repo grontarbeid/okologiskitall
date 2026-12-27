@@ -92,6 +92,10 @@
   }
   function ordene(brettet) { return brettet.split(SKILLE).filter(Boolean); }
 
+  // Språkene en publikasjon kan være på (samme liste som SPRAAK i lag_bibliotek.py). Norsk vises uten merke.
+  var SPRAK_NAVN = { en: 'engelsk', sv: 'svensk', da: 'dansk', fi: 'finsk', is: 'islandsk', de: 'tysk',
+                     nl: 'nederlandsk', fr: 'fransk' };
+
   // Vanlige endelser. «potetene» regnes som ordet «potet»; «potetdyrking» er et sammensatt ord.
   var ENDELSE = /^(e|en|et|er|ene|a|ar|ane|s|r|n|t|ne|es|ens|ets|enes|ers|ns)$/;
   var AV_MED = ['ene', 'ane', 'er', 'ar', 'en', 'et', 'a', 'e', 's'];
@@ -352,7 +356,7 @@
       var bib = document.createElement('a');
       bib.href = '../publikasjoner/#' + encodeURIComponent(p.id);
       bib.textContent = 'Vis i biblioteket';
-      legg(linje('sok-meta', [p.forfattere, p.utgiver, String(p.aar), p.sprak === 'en' ? 'På engelsk' : '', abo, p.vert,
+      legg(linje('sok-meta', [p.forfattere, p.utgiver, String(p.aar), SPRAK_NAVN[p.sprak] ? 'På ' + SPRAK_NAVN[p.sprak] : '', abo, p.vert,
                               p.tema ? 'Tema: ' + p.tema.join(', ') : '', bib], sp));
     } else if (p.gruppe === 'nyheter') {
       legg(linje('sok-type', [p.naar, p.omrade, p.kilde], sp));
