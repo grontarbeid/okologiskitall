@@ -8,14 +8,26 @@
       "url": "https://www.organicseurope.bio/events/the-crcf-regulation-and-organic-farming-how-to-better-reflect-a-systemic-approach/",
       "hvorfor": "Kilden er i gruppe A. Arrangementet står i listen over kommende arrangementer på forsiden til IFOAM Organics Europe med datoen 19. januar, uten årstall, sted og format. Årstallet 2027 er satt fordi neste oppføring i listen er BIOFACH 2027. Siden til arrangementet lot seg ikke åpne, så det er ikke bekreftet hvem som arrangerer, om det er digitalt, eller hvem det er åpent for.",
       "raad": "Se på lenken. Legg ut hvis det er et åpent, digitalt arrangement."
+    },
+    {
+      "type": "arrangement", "lagt_inn": "2026-12-28", "fra": "2027-01-20", "til": "2027-01-26", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Länsstyrelsen i Dalarnas län", "kilde": "Länsstyrelsen i Dalarnas län", "avsender": "offentlig etat", "sprak": "sv",
+      "tittel": "Webbinarium ekologisk jordgubbsproduktion",
+      "url": "https://www.lansstyrelsen.se/dalarna/om-oss/kalender/kalenderhandelser---dalarna/2026-12-01-webbinarium-ekologisk-jordgubbsproduktion.html",
+      "omtale": "Nettkurs i to deler, 20. og 26. januar, om økologisk jordbærdyrking: fra jord, sorter, dyrkingssystemer, vanning og gjødsling til forebygging og biologisk bekjempelse av sykdommer og skadedyr. Gratis, med påmelding innen 14. januar.",
+      "hvorfor": "Fra åpent nettsøk. Länsstyrelsen er en offentlig etat (gruppe B), og arrangementer fra kilder utenfor gruppe A går til gjennomgang. Siden til arrangementet lot seg lese: den ligger i kalenderen til Länsstyrelsen i Dalarnas län, som også har prosjektlederen, og oppgir dato, klokkeslett, at kurset holdes på Teams, og påmeldingsfristen 14. januar 2027. Kurset er ifølge siden først og fremst for bønder og bær- og grønnsaksprodusenter i Dalarna og Gävleborg. Siden sier ikke om andre kan delta.",
+      "raad": "Publiser hvis regionale svenske nettkurs skal med: kurset er digitalt og gratis, og påmeldingen er åpen. Forkast hvis du bare vil ha nettkurs som er åpne for alle; dette er først og fremst for produsenter i to svenske län."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-28", "dato": "2026-12-22", "omrade": "Internasjonalt", "hvor": "USA", "kilde": "USDA (Farm Service Agency)", "avsender": "offentlig etat", "tema": "Politikk og støtte", "sprak": "en",
+      "tittel": "USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey",
+      "url": "https://fsa.usda.gov/news-events/news/12-22-2026/usda-announces-state-organic-certification-cost-share-application",
+      "omtale": "Det amerikanske landbruksdepartementet (USDA) tar imot søknader om refusjon av sertifiseringskostnader fra økologiske produsenter og foredlere for programårene 2025 og 2026, med frist 31. mars 2027. Ordningen dekker inntil 75 prosent av kostnadene, høyst 750 dollar for hvert sertifiseringsområde, og delstatene har frist 20. januar 2027 for sine søknader. Samme pressemelding omtaler et forslag om en obligatorisk kostnadsundersøkelse i meieriindustrien.",
+      "hvorfor": "USDA er en offentlig etat i gruppe B. Pressemeldingen har to deler: den ene om tilskudd til økologisk sertifisering, den andre om meieriindustrien. Den økologiske delen er en kunngjøring av søknadsfrister for en amerikansk tilskuddsordning, og det er usikkert om den hører inn under relevansregelen for internasjonale saker. Hele teksten lot seg lese. Den samme pressemeldingen ligger også på usda.gov.",
+      "raad": "Forkast. Søknadsfrister for en nasjonal ordning i USA gir lite nytt for norske lesere. Publiser hvis du vil ha med amerikanske støtteordninger."
     }
   ],
   "forkastet": [
-    {
-      "forkastet": "2026-12-04", "kilde": "Ekologiska Lantbrukarna",
-      "url": "https://www.ekolantbruk.se/aktiviteter/forebygg-nematoder-pa-rotfrukter-och-potatis",
-      "grunn": "Redaktøren forkastet arrangementet. Digitalt kurs 9. desember der påmeldingsfristen gikk ut 2. desember."
-    },
     {
       "forkastet": "2026-12-08", "kilde": "Land",
       "url": "https://www.land.se/lantbruk/ekonomi/a/rusning-efter-ekoapplen",
