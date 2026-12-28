@@ -1,11 +1,55 @@
 {
  "forklaring": "Forslag til publikasjonsbiblioteket som venter på redaktørens vurdering. De vises ikke på nettsiden. Forslag som ikke er vurdert innen tre uker etter «lagt_inn», går ut av listen og føres opp under «forkastet». Lenkene under «forkastet» skal ikke foreslås igjen. Se dashbord/PUBLIKASJONSAGENT.md.",
  "sist_sett": {
-  "orgprints": 58488,
-  "oppdatert": "2026-12-14",
+  "orgprints": 58503,
+  "oppdatert": "2026-12-28",
   "orgprints_norsk": 56553
  },
- "forslag": [],
+ "forslag": [
+  {
+   "lagt_inn": "2026-12-28",
+   "funnet_hos": "Landbruksdirektoratet – rapporter",
+   "publisert": "2026-12-22",
+   "tittel": "Utkast til tiltaksplaner for økologisk jordbruk",
+   "beskrivelse": "Landbruksdirektoratets forslag til tiltak for å øke produksjon og salg av økologisk melk, korn og frukt, bær og grønnsaker, med tiltak for verdikjeden, etterspørselen og kunnskap og samarbeid, og med tverrgående tiltak innen regelverk, forskning, offentlige innkjøp og markedsføring.",
+   "forfattere": "",
+   "utgiver": "Landbruksdirektoratet",
+   "aar": 2026,
+   "kategori": "forvaltning",
+   "underkategori": "ldir",
+   "tema": [
+    "marked",
+    "planter",
+    "husdyr"
+   ],
+   "spraak": "no",
+   "tilgang": "gratis",
+   "url": "https://www.landbruksdirektoratet.no/nb/nyhetsrom/rapporter/utkast-til-tiltaksplaner-for-okologisk-jordbruk",
+   "hvorfor": "Rapport 60/2026 fra Landbruksdirektoratet. Følger opp den nasjonale strategien og målet om 10 prosent økologisk areal innen 2032. Hele rapporten handler om økologisk. Lest på rapportsiden; selve PDF-en er ikke lest.",
+   "raad": "Legg inn"
+  },
+  {
+   "lagt_inn": "2026-12-28",
+   "funnet_hos": "Agropub",
+   "publisert": "2026-12-18",
+   "tittel": "Fiskeensilasje som gjødsel i økologisk dyrking",
+   "beskrivelse": "Fagartikkel som oppsummerer norske forsøk med fiskeensilasje og fiskehydrolysat som gjødsel i økologisk dyrking, fra Nord-Norge siden 1990 til nye forsøk med gras på Senja og hvete og spelt i Trøndelag i 2026, med fordeler og ulemper som salt, lukt og kostnader.",
+   "forfattere": "Løes",
+   "utgiver": "Agropub (NORSØK)",
+   "aar": 2026,
+   "kategori": "fagstoff",
+   "underkategori": "artikler",
+   "tema": [
+    "jord",
+    "planter"
+   ],
+   "spraak": "no",
+   "tilgang": "gratis",
+   "url": "https://www.agropub.no/fagartikler/fiskeensilasje-som-gjoedsel-i-oekologisk-dyrking",
+   "hvorfor": "Norsk fagartikkel fra NORSØK som handler om gjødsling i økologisk dyrking. Kildene er samlet i en egen fil i Organic Eprints (eprint 58447), som ikke foreslås for seg.",
+   "raad": "Legg inn"
+  }
+ ],
  "forkastet": [
   {
    "forkastet": "2026-12-19",
