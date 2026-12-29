@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-28",
+  "oppdatert": "2026-12-29",
   "nyheter": [
     {
       "dato": "2026-12-22", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Politikk og støtte",
@@ -374,7 +374,9 @@
       "dato": "2026-11-19", "omrade": "Norge", "kilde": "Norsk Landbruksrådgiving", "avsender": "rådgivingsorganisasjon", "tema": "Forskning og kunnskap",
       "tittel": "Gårdsreportasjer om strategier mot høymole",
       "url": "https://www.nlr.no/nyhetsarkiv/default/2026/gardsreportasjer-om-strategier-mot-hoymole",
-      "omtale": "NLR har lagt ut fem gårdsreportasjer fra et prosjekt om ikke-kjemisk kontroll av høymole i økologisk og konvensjonelt landbruk. NORSØK og NLR besøkte gårder i Steigen, Levanger, Tingvoll, Stryn og Lyngdal i vekstsesongen 2025."
+      "omtale": "NLR har lagt ut fem gårdsreportasjer fra et prosjekt om ikke-kjemisk kontroll av høymole i økologisk og konvensjonelt landbruk. NORSØK og NLR besøkte gårder i Steigen, Levanger, Tingvoll, Stryn og Lyngdal i vekstsesongen 2025.",
+      "ogsaa_navn": "Agropub (NORSØK)",
+      "ogsaa_url": "https://www.agropub.no/nyheter/gaardsreportasjer-om-strategier-mot-hoeymole"
     },
     {
       "dato": "2026-11-17", "omrade": "Internasjonalt", "hvor": "Egypt", "kilde": "IFOAM – Organics International", "avsender": "paraplyorganisasjon", "tema": "Regelverk", "sprak": "en",
