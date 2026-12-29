@@ -159,6 +159,8 @@ effektivt søk. Der dette avviker fra merknadene i tabellene, gjelder dette:
   - Pro Luomu: https://proluomu.fi/category/uutiset/ viser ikke dato; åpne de øverste sakene.
   - Økologisk Nu (gruppe C): https://okonu.dk/alle viser alle saker med dato, nyeste først. Forsiden
     viser ikke dato.
+  - ICROFS (gruppe A fra 29.12.2026): søk med icrofs.dk som avgrensning og åpne
+    https://icrofs.dk/aktuelt/nyheder/, som viser dato, nyeste først.
   - Landbruksdirektoratet: åpne en nyhetssak fra søketreffene og gå derfra til
     https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv, som viser alle saker med dato.
   - NIBIO: https://nibio.no/nyheter?filters=1&locationfilter=true&q=&year%5B%5D=2026-2026 (bytt
@@ -191,6 +193,7 @@ effektivt søk. Der dette avviker fra merknadene i tabellene, gjelder dette:
 | Norge | Økologisk Norge | interesseorganisasjon | https://okologisknorge.no/aktuelt/artikler/2026/ (bytt årstall ved årsskiftet) og https://www.mynewsdesk.com/no/okologisknorge/pressreleases | Lest 1.12.2026. Egne saker ligger på okologisknorge.no. Oversikten viser ikke dato, så de øverste sakene må åpnes. Mynewsdesk har ikke hatt nye saker siden september 2026. Arrangementskalenderen https://okologisknorge.no/hva-skjer/ lar seg ikke åpne med WebFetch, se «Arrangementer» |
 | Norge | Debio | kontrollorgan | https://debio.no/nyheter/ | Lest 1.12.2026. Mynewsdesk-siden (https://www.mynewsdesk.com/no/debio) lot seg ikke lese |
 | Danmark | Økologisk Landsforening | interesseorganisasjon | https://via.ritzau.dk/nyhedsrum/13559491/okologisk-landsforening/r og https://okologi.dk/arrangementer/ | Lest 1.12.2026. Sidene til de enkelte arrangementene lot seg ikke åpne fra kalenderen; søk opp hver sak |
+| Danmark | ICROFS | forskningssenter | https://icrofs.dk/aktuelt/nyheder/ | Lagt til 29.12.2026 etter avtale med eieren. Dansk senter for forskning i økologisk jordbruk og matsystemer, som bare arbeider med økologisk. Lest 29.12.2026. Listen viser dato, nyeste først, og sakene lot seg åpne fra listen. Datoen øverst i saken gjelder; bunnteksten «Revideret …» er ikke publiseringsdatoen. Noen oppføringer i listen lenker til saker hos andre, for eksempel Økologisk Nu; de følger regelen for kilden saken ligger hos |
 | Sverige | KRAV | merkeordning | https://www.krav.se/aktuellt/ og https://www.krav.se/press/ | Lest 1.12.2026. De samme sakene ligger på Mynewsdesk (https://www.mynewsdesk.com/se/krav), der listen manglet de nyeste. Sammenlign tittel og dato, ikke bare lenke, så samme sak ikke legges inn to ganger |
 | Sverige | Organic Sweden | bransjeorganisasjon | https://www.mynewsdesk.com/se/organic-sweden | Lest 1.12.2026 via https://www.mynewsdesk.com/se/organic-sweden/latest_news, men listen manglet de nyeste sakene. https://www.organicsweden.se/blog/category/nyheter ga feil |
 | Sverige | SLU Epok (Ekofakta) | universitet | https://ekofakta.se/nyheter | Lest 1.12.2026 |
