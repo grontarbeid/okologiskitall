@@ -17,14 +17,27 @@
       "omtale": "Det amerikanske landbruksdepartementet (USDA) tar imot søknader om refusjon av sertifiseringskostnader fra økologiske produsenter og foredlere for programårene 2025 og 2026, med frist 31. mars 2027. Ordningen dekker inntil 75 prosent av kostnadene, høyst 750 dollar for hvert sertifiseringsområde, og delstatene har frist 20. januar 2027 for sine søknader. Samme pressemelding omtaler et forslag om en obligatorisk kostnadsundersøkelse i meieriindustrien.",
       "hvorfor": "USDA er en offentlig etat i gruppe B. Pressemeldingen har to deler: den ene om tilskudd til økologisk sertifisering, den andre om meieriindustrien. Den økologiske delen er en kunngjøring av søknadsfrister for en amerikansk tilskuddsordning, og det er usikkert om den hører inn under relevansregelen for internasjonale saker. Hele teksten lot seg lese. Den samme pressemeldingen ligger også på usda.gov.",
       "raad": "Forkast. Søknadsfrister for en nasjonal ordning i USA gir lite nytt for norske lesere. Publiser hvis du vil ha med amerikanske støtteordninger."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-30", "dato": "2026-12-28", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Overskuddet mere end halveret: Priskrig i supermarkederne presser økologisk mejeri",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127026/priskrig-i-supermarkederne-presser-oekologisk-mejeri",
+      "omtale": "Det økologiske meieriet Naturmælk i Sønderjylland fikk et resultat etter skatt på 1,1 millioner danske kroner i regnskapsåret 2025/26, mot 2,8 millioner året før, mens omsetningen økte fra 469,6 til 479,2 millioner kroner. Ledelsen forklarer nedgangen med mye melk i markedet i første halvdel av regnskapsåret, høyere kostnader og en priskonkurranse i dagligvarehandelen som tok fart i mai og mest gjaldt konvensjonelle varer, slik at prisforskjellen til økologiske varer økte og etterspørselen etter dem falt. Meieriet kjøpte melk fra andelseierne for 189 millioner kroner, og ledelsen venter å løfte resultatet til mellom 5 og 6 millioner kroner.",
+      "ogsaa_navn": "LandbrugsAvisen",
+      "ogsaa_url": "https://landbrugsavisen.dk/priskrig-i-detailhandlen-rammer-andelsmejeri-overskuddet-falder-igen-356451",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Effektivt Landbrug er en dansk landbruksavis. Hele teksten lot seg lese, og saken bygger på årsrapporten til meieriet. Ingressen sier at overskuddet falt med «knap 60 procent», mens beløpene i teksten gir om lag 61 prosent; omtalen bruker beløpene. LandbrugsAvisen har samme sak fra 22.12.; der lot bare ingressen seg lese.",
+      "raad": "Publiser: saken handler om markedet for økologiske meierivarer i Danmark, har konkrete tall, og hele teksten lot seg lese. Forkast hvis regnskapet til ett enkelt meieri er for smalt for nyhetsfanen."
+    },
+    {
+      "type": "nyhet", "lagt_inn": "2026-12-30", "dato": "2026-12-30", "omrade": "Sverige", "kilde": "News55", "avsender": "nettavis", "tema": "Marked", "sprak": "sv",
+      "tittel": "Ekologisk bankrutt: 2000 gårdar har försvunnit på sex år",
+      "url": "https://www.news55.se/samhalle/ekologisk-bankrutt-2000-gardar-har-forsvunnit-pa-sex-ar/",
+      "omtale": "Nettavisen News55 skriver at nesten 2 000 økologiske gårder forsvant i Sverige fra 2019 til 2025, en nedgang på 35 prosent, og at økologisk mats andel av dagligvaresalget falt fra 6,3 prosent i 2020 til 3,7 prosent i 2025. Saken viser blant annet til at Arla i oktober sa opp avtalen med 29 av rundt 240 økologiske gårder, og at ICA faser ut merkevaren «I love eco». I første halvår 2026 økte salget av økologisk mat med 5,4 prosent i verdi og 9,3 prosent i volum, og andelen steg ifølge saken for første gang siden 2018.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). News55 er en svensk nettavis. Hele teksten lot seg lese; saken er datert 30.12.2026. Den er en sammenstilling som lenker til Svenska Dagbladet, TV4, Naturskyddsföreningen og nettstedet Hurbra, men oppgir ingen kilde for hovedtallene om antall gårder og markedsandel, og sier ikke hvilket år Arla sa opp avtalene. Markedsandelen på 3,7 prosent i 2025 stemmer ikke med KRAVs sak 3.11.2026, som alt ligger på siden (fra 4,4 til 4,5 prosent i første halvår 2026, ifølge NielsenIQ); tallene kan bygge på ulike målinger. Ingressen sier at to av tre svensker vil spise mer økologisk, uten at teksten oppgir tall eller kilde.",
+      "raad": "Forkast. Hovedtallene står uten kilde, og salgstallene for første halvår 2026 er allerede dekket av KRAVs sak 3.11. Publiser hvis du vil ha med en oversiktssak fra svensk allmennpresse; da bør omtalen si at tallene er avisens."
     }
   ],
   "forkastet": [
-    {
-      "forkastet": "2026-12-08", "kilde": "Land",
-      "url": "https://www.land.se/lantbruk/ekonomi/a/rusning-efter-ekoapplen",
-      "grunn": "Redaktøren forkastet saken. Gårdsreportasje uten tall, og bare ingressen lot seg lese."
-    },
     {
       "forkastet": "2026-12-21", "kilde": "Pro Luomu",
       "url": "https://proluomu.fi/hyodynna-kayttaytymistieteen-keinoja-tyossasi-tule-tuuppaustislaamoon/",
