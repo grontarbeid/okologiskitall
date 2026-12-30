@@ -2,15 +2,6 @@
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
   "saker": [
     {
-      "type": "arrangement", "lagt_inn": "2026-12-28", "fra": "2027-01-20", "til": "2027-01-26", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
-      "arrangor": "Länsstyrelsen i Dalarnas län", "kilde": "Länsstyrelsen i Dalarnas län", "avsender": "offentlig etat", "sprak": "sv",
-      "tittel": "Webbinarium ekologisk jordgubbsproduktion",
-      "url": "https://www.lansstyrelsen.se/dalarna/om-oss/kalender/kalenderhandelser---dalarna/2026-12-01-webbinarium-ekologisk-jordgubbsproduktion.html",
-      "omtale": "Nettkurs i to deler, 20. og 26. januar, om økologisk jordbærdyrking: fra jord, sorter, dyrkingssystemer, vanning og gjødsling til forebygging og biologisk bekjempelse av sykdommer og skadedyr. Gratis, med påmelding innen 14. januar.",
-      "hvorfor": "Fra åpent nettsøk. Länsstyrelsen er en offentlig etat (gruppe B), og arrangementer fra kilder utenfor gruppe A går til gjennomgang. Siden til arrangementet lot seg lese: den ligger i kalenderen til Länsstyrelsen i Dalarnas län, som også har prosjektlederen, og oppgir dato, klokkeslett, at kurset holdes på Teams, og påmeldingsfristen 14. januar 2027. Kurset er ifølge siden først og fremst for bønder og bær- og grønnsaksprodusenter i Dalarna og Gävleborg. Siden sier ikke om andre kan delta.",
-      "raad": "Publiser hvis regionale svenske nettkurs skal med: kurset er digitalt og gratis, og påmeldingen er åpen. Forkast hvis du bare vil ha nettkurs som er åpne for alle; dette er først og fremst for produsenter i to svenske län."
-    },
-    {
       "type": "nyhet", "lagt_inn": "2026-12-28", "dato": "2026-12-22", "omrade": "Internasjonalt", "hvor": "USA", "kilde": "USDA (Farm Service Agency)", "avsender": "offentlig etat", "tema": "Politikk og støtte", "sprak": "en",
       "tittel": "USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey",
       "url": "https://fsa.usda.gov/news-events/news/12-22-2026/usda-announces-state-organic-certification-cost-share-application",
@@ -19,31 +10,12 @@
       "raad": "Forkast. Søknadsfrister for en nasjonal ordning i USA gir lite nytt for norske lesere. Publiser hvis du vil ha med amerikanske støtteordninger."
     },
     {
-      "type": "nyhet", "lagt_inn": "2026-12-30", "dato": "2026-12-28", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
-      "tittel": "Overskuddet mere end halveret: Priskrig i supermarkederne presser økologisk mejeri",
-      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127026/priskrig-i-supermarkederne-presser-oekologisk-mejeri",
-      "omtale": "Det økologiske meieriet Naturmælk i Sønderjylland fikk et resultat etter skatt på 1,1 millioner danske kroner i regnskapsåret 2025/26, mot 2,8 millioner året før, mens omsetningen økte fra 469,6 til 479,2 millioner kroner. Ledelsen forklarer nedgangen med mye melk i markedet i første halvdel av regnskapsåret, høyere kostnader og en priskonkurranse i dagligvarehandelen som tok fart i mai og mest gjaldt konvensjonelle varer, slik at prisforskjellen til økologiske varer økte og etterspørselen etter dem falt. Meieriet kjøpte melk fra andelseierne for 189 millioner kroner, og ledelsen venter å løfte resultatet til mellom 5 og 6 millioner kroner.",
-      "ogsaa_navn": "LandbrugsAvisen",
-      "ogsaa_url": "https://landbrugsavisen.dk/priskrig-i-detailhandlen-rammer-andelsmejeri-overskuddet-falder-igen-356451",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Effektivt Landbrug er en dansk landbruksavis. Hele teksten lot seg lese, og saken bygger på årsrapporten til meieriet. Ingressen sier at overskuddet falt med «knap 60 procent», mens beløpene i teksten gir om lag 61 prosent; omtalen bruker beløpene. LandbrugsAvisen har samme sak fra 22.12.; der lot bare ingressen seg lese.",
-      "raad": "Publiser: saken handler om markedet for økologiske meierivarer i Danmark, har konkrete tall, og hele teksten lot seg lese. Forkast hvis regnskapet til ett enkelt meieri er for smalt for nyhetsfanen."
-    },
-    {
       "type": "nyhet", "lagt_inn": "2026-12-30", "dato": "2026-12-30", "omrade": "Sverige", "kilde": "News55", "avsender": "nettavis", "tema": "Marked", "sprak": "sv",
       "tittel": "Ekologisk bankrutt: 2000 gårdar har försvunnit på sex år",
       "url": "https://www.news55.se/samhalle/ekologisk-bankrutt-2000-gardar-har-forsvunnit-pa-sex-ar/",
       "omtale": "Nettavisen News55 skriver at nesten 2 000 økologiske gårder forsvant i Sverige fra 2019 til 2025, en nedgang på 35 prosent, og at økologisk mats andel av dagligvaresalget falt fra 6,3 prosent i 2020 til 3,7 prosent i 2025. Saken viser blant annet til at Arla i oktober sa opp avtalen med 29 av rundt 240 økologiske gårder, og at ICA faser ut merkevaren «I love eco». I første halvår 2026 økte salget av økologisk mat med 5,4 prosent i verdi og 9,3 prosent i volum, og andelen steg ifølge saken for første gang siden 2018.",
       "hvorfor": "Fra åpent nettsøk (gruppe C). News55 er en svensk nettavis. Hele teksten lot seg lese; saken er datert 30.12.2026. Den er en sammenstilling som lenker til Svenska Dagbladet, TV4, Naturskyddsföreningen og nettstedet Hurbra, og oppgir ikke selv kilde for hovedtallene om antall gårder og markedsandel eller hvilket år Arla sa opp avtalene. Tallene lar seg spore: Hurbra skrev 3.11.2026 at antall jordbruksforetak med økologisk areal falt fra 5 658 i 2019 til 3 669 i 2025, i et avsnitt som viser til Jordbruksverket, og nettstedet ekologiskt.se oppgir andelene 6,3 og 3,7 prosent med Svensk Dagligvaruhandel som kilde. KRAVs sak 3.11.2026, som alt ligger på siden, bruker en annen måling (NielsenIQ: fra 4,4 til 4,5 prosent i første halvår 2026). Ingressen sier at to av tre svensker vil spise mer økologisk, uten at teksten oppgir tall eller kilde.",
       "raad": "Forkast. Saken gjengir tall som har vært kjent siden november, og salgstallene for første halvår 2026 er dekket av KRAVs sak 3.11. Publiser hvis du vil ha med nedgangen i antall økologiske gårder i Sverige; da bør omtalen si at tallene er avisens."
-    },
-    {
-      "type": "arrangement", "lagt_inn": "2026-12-30", "fra": "2027-05-07", "til": "2027-05-08", "sted": "Hamar teater og Fokhol gård i Stange", "format": "Fysisk", "omrade": "Norge",
-      "arrangor": "SawaGarden, Solhatt Økologiske frø, Bondens marked, Småskala Grønt Norge med flere", "kilde": "Småskala Grønt Norge", "avsender": "interesseorganisasjon",
-      "tittel": "Jean-Martin Fortier besøker Norge – foredrag og workshop",
-      "url": "https://www.smaskalagront.no/arrangementer/jean-martin-fortier-besoker-norge-foredrag-og-workshop",
-      "omtale": "Jean-Martin Fortier holder foredrag i Hamar teater fredag 7. mai, fulgt av en samtale med norske småskalaprodusenter, og heldagskurs på Fokhol gård lørdag 8. mai om metodene sine for en effektiv og lønnsom markedshage.",
-      "hvorfor": "Fra åpent nettsøk (gruppe C). Småskala Grønt Norge er en organisasjon for småskalaprodusenter av grønnsaker, frukt, bær, urter og blomster, og står ikke på kildelisten. Siden til arrangementet lot seg lese og oppgir dato og sted. Teksten bruker ikke ordet økologisk; det står bare i navnet til en av arrangørene, og innholdet beskrives som markedshage og småskala grønnsaksdyrking. Klokkeslettet på siden er selvmotsigende («18:00–16:00»), pris er ikke oppgitt, og påmeldingen ligger på markedshage.no, som ikke er lest. Medlemmer av Småskala Grønt Norge per 31.12.2026 har fortrinn til plass.",
-      "raad": "Publiser hvis arrangementer om markedshage skal med også når teksten ikke nevner økologisk; da uten klokkeslett. Forkast ellers."
     }
   ],
   "forkastet": [

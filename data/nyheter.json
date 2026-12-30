@@ -2,6 +2,14 @@
   "oppdatert": "2026-12-30",
   "nyheter": [
     {
+      "dato": "2026-12-28", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
+      "tittel": "Overskuddet mere end halveret: Priskrig i supermarkederne presser økologisk mejeri",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127026/priskrig-i-supermarkederne-presser-oekologisk-mejeri",
+      "omtale": "Det økologiske meieriet Naturmælk i Sønderjylland fikk et resultat etter skatt på 1,1 millioner danske kroner i regnskapsåret 2025/26, mot 2,8 millioner året før, mens omsetningen økte fra 469,6 til 479,2 millioner kroner. Ledelsen forklarer nedgangen med mye melk i markedet i første halvdel av regnskapsåret, høyere kostnader og en priskonkurranse i dagligvarehandelen som tok fart i mai og mest gjaldt konvensjonelle varer, slik at prisforskjellen til økologiske varer økte og etterspørselen etter dem falt. Meieriet kjøpte melk fra andelseierne for 189 millioner kroner, og ledelsen venter å løfte resultatet til mellom 5 og 6 millioner kroner.",
+      "ogsaa_navn": "LandbrugsAvisen",
+      "ogsaa_url": "https://landbrugsavisen.dk/priskrig-i-detailhandlen-rammer-andelsmejeri-overskuddet-falder-igen-356451"
+    },
+    {
       "dato": "2026-12-22", "omrade": "Norge", "kilde": "Landbruksdirektoratet", "avsender": "offentlig etat", "tema": "Politikk og støtte",
       "tittel": "Landbruksdirektoratet foreslår tiltak for økt økologisk produksjon og omsetning",
       "url": "https://www.landbruksdirektoratet.no/nb/nyhetsrom/nyhetsarkiv/landbruksdirektoratet-foreslar-tiltak-for-okt-okologisk-produksjon-og-omsetning",
@@ -538,6 +546,13 @@
       "omtale": "Webinar for dem som vurderer å legge om hele eller deler av gården til økologisk drift. Påmeldingsfrist 18. januar."
     },
     {
+      "fra": "2027-01-20", "til": "2027-01-26", "tid": "kl. 9–12", "sted": "Digitalt", "format": "Digitalt", "omrade": "Sverige",
+      "arrangor": "Länsstyrelsen i Dalarnas län", "kilde": "Länsstyrelsen i Dalarnas län", "avsender": "offentlig etat", "sprak": "sv",
+      "tittel": "Webbinarium ekologisk jordgubbsproduktion",
+      "url": "https://www.lansstyrelsen.se/dalarna/om-oss/kalender/kalenderhandelser---dalarna/2026-12-01-webbinarium-ekologisk-jordgubbsproduktion.html",
+      "omtale": "Nettkurs i to deler, 20. og 26. januar, om økologisk jordbærdyrking: fra jord, sorter, dyrkingssystemer, vanning og gjødsling til forebygging og biologisk bekjempelse av sykdommer og skadedyr. Gratis, med påmelding innen 14. januar."
+    },
+    {
       "fra": "2027-01-21", "til": "2027-01-21", "tid": "kl. 10–15", "sted": "Kulturhuset i Ytterjärna", "format": "Fysisk", "omrade": "Sverige",
       "arrangor": "Ikke oppgitt", "kilde": "Ekologiska Lantbrukarna", "avsender": "interesseorganisasjon", "sprak": "sv",
       "tittel": "En hållbar framtid är möjlig - seminarie",
@@ -591,6 +606,13 @@
       "tittel": "Ekodagarna 2027",
       "url": "https://www.ekolantbruk.se/ekodagarna",
       "omtale": "Den årlige konferansen til Ekologiska Lantbrukarna, med temadag, studiebesøk og foreningens årsmøte 18. mars. Påmeldingsfrist 5. februar."
+    },
+    {
+      "fra": "2027-05-07", "til": "2027-05-08", "sted": "Hamar teater og Fokhol gård i Stange", "format": "Fysisk", "omrade": "Norge",
+      "arrangor": "SawaGarden, Solhatt Økologiske frø, Bondens marked, Småskala Grønt Norge med flere", "kilde": "Småskala Grønt Norge", "avsender": "interesseorganisasjon",
+      "tittel": "Jean-Martin Fortier besøker Norge – foredrag og workshop",
+      "url": "https://www.smaskalagront.no/arrangementer/jean-martin-fortier-besoker-norge-foredrag-og-workshop",
+      "omtale": "Jean-Martin Fortier holder foredrag i Hamar teater fredag 7. mai, fulgt av en samtale med norske småskalaprodusenter, og heldagskurs på Fokhol gård lørdag 8. mai om metodene sine for en effektiv og lønnsom markedshage."
     },
     {
       "fra": "2027-06-08", "til": "2027-06-10", "sted": "Kaunas", "format": "Fysisk", "omrade": "Europa", "hvor": "Litauen",
