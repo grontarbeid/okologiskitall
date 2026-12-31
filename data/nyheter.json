@@ -2,6 +2,14 @@
   "oppdatert": "2026-12-31",
   "nyheter": [
     {
+      "dato": "2026-12-30", "omrade": "Sverige", "kilde": "News55", "avsender": "nettavis", "tema": "Marked", "sprak": "sv",
+      "tittel": "Ekologisk bankrutt: 2000 gårdar har försvunnit på sex år",
+      "url": "https://www.news55.se/samhalle/ekologisk-bankrutt-2000-gardar-har-forsvunnit-pa-sex-ar/",
+      "omtale": "Nettavisen News55 skriver at nesten 2 000 økologiske gårder forsvant i Sverige fra 2019 til 2025, en nedgang på 35 prosent, og at økologisk mats andel av dagligvaresalget falt fra 6,3 prosent i 2020 til 3,7 prosent i 2025. Saken viser blant annet til at Arla i oktober sa opp avtalen med 29 av rundt 240 økologiske gårder, og at ICA faser ut merkevaren «I love eco». I første halvår 2026 økte salget av økologisk mat med 5,4 prosent i verdi og 9,3 prosent i volum, og andelen steg ifølge saken for første gang siden 2018.",
+      "ogsaa_navn": "Tidningen Näringslivet",
+      "ogsaa_url": "https://www.tn.se/naringsliv/50650/allt-farre-bonder-satsar-pa-ekologiskt/"
+    },
+    {
       "dato": "2026-12-28", "omrade": "Danmark", "kilde": "Effektivt Landbrug", "avsender": "landbruksavis", "tema": "Marked", "sprak": "da",
       "tittel": "Overskuddet mere end halveret: Priskrig i supermarkederne presser økologisk mejeri",
       "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/business/127026/priskrig-i-supermarkederne-presser-oekologisk-mejeri",
