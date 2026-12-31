@@ -1,15 +1,6 @@
 {
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
-  "saker": [
-    {
-      "type": "nyhet", "lagt_inn": "2026-12-28", "dato": "2026-12-22", "omrade": "Internasjonalt", "hvor": "USA", "kilde": "USDA (Farm Service Agency)", "avsender": "offentlig etat", "tema": "Politikk og støtte", "sprak": "en",
-      "tittel": "USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey",
-      "url": "https://fsa.usda.gov/news-events/news/12-22-2026/usda-announces-state-organic-certification-cost-share-application",
-      "omtale": "Det amerikanske landbruksdepartementet (USDA) tar imot søknader om refusjon av sertifiseringskostnader fra økologiske produsenter og foredlere for programårene 2025 og 2026, med frist 31. mars 2027. Ordningen dekker inntil 75 prosent av kostnadene, høyst 750 dollar for hvert sertifiseringsområde, og delstatene har frist 20. januar 2027 for sine søknader. Samme pressemelding omtaler et forslag om en obligatorisk kostnadsundersøkelse i meieriindustrien.",
-      "hvorfor": "USDA er en offentlig etat i gruppe B. Pressemeldingen har to deler: den ene om tilskudd til økologisk sertifisering, den andre om meieriindustrien. Den økologiske delen er en kunngjøring av søknadsfrister for en amerikansk tilskuddsordning, og det er usikkert om den hører inn under relevansregelen for internasjonale saker. Hele teksten lot seg lese. Den samme pressemeldingen ligger også på usda.gov.",
-      "raad": "Forkast. Søknadsfrister for en nasjonal ordning i USA gir lite nytt for norske lesere. Publiser hvis du vil ha med amerikanske støtteordninger."
-    }
-  ],
+  "saker": [],
   "forkastet": [
     {
       "forkastet": "2026-12-21", "kilde": "Pro Luomu",
@@ -70,6 +61,16 @@
       "forkastet": "2026-12-26", "kilde": "Effektivt Landbrug",
       "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/markedsfokus/126982/oekologien-flytter-ud-af-danmark",
       "grunn": "Redaktøren forkastet saken. Markedsanalyse der det meste lå bak betalingsmur."
+    },
+    {
+      "forkastet": "2026-12-31", "kilde": "USDA (Farm Service Agency)",
+      "url": "https://fsa.usda.gov/news-events/news/12-22-2026/usda-announces-state-organic-certification-cost-share-application",
+      "grunn": "Redaktøren forkastet saken. Søknadsfrister for en amerikansk tilskuddsordning for økologisk sertifisering."
+    },
+    {
+      "forkastet": "2026-12-31", "kilde": "USDA",
+      "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/22/usda-announces-state-organic-certification-cost-share-application-deadline-proposes-mandatory-dairy",
+      "grunn": "Samme pressemelding som den redaktøren forkastet 31.12.2026, lagt ut på usda.gov."
     }
   ]
 }
