@@ -1,6 +1,15 @@
 {
   "forklaring": "Saker som venter på redaktørens vurdering. De vises ikke på nettsiden. Saker som ikke er vurdert innen tre uker etter «lagt_inn», tas bort av agenten. Lenkene under «forkastet» har redaktøren vurdert og sagt nei til. De skal ikke legges inn igjen, og kan tas bort tre uker etter datoen i «forkastet». Se dashbord/NYHETSAGENT.md.",
-  "saker": [],
+  "saker": [
+    {
+      "type": "nyhet", "lagt_inn": "2027-01-01", "dato": "2026-12-21", "omrade": "Danmark", "kilde": "Innovationscenter for Økologisk Landbrug", "avsender": "innovasjonssenter", "tema": "Forskning og kunnskap", "sprak": "da",
+      "tittel": "Optimal gødskning og podning af lupin, hestebønne og markært",
+      "url": "https://icoel.dk/planteavl/optimal-goedskning-og-podning-af-lupin-hesteboenne-og-markaert/",
+      "omtale": "Tre års økologiske forsøk med åkerbønne, åkerert og lupin i de danske Landsforsøgene viste store avlingsforskjeller mellom steder og år. Plantedekke og ugraspress forklarte mer av avlingen enn gjødslingen gjorde. Bløtgjødsel ga generelt ingen meravling, 40 kg kalium per hektar ga 300 kg mer åkerbønne per hektar på jord med lavt kaliumtall, og verken svovel eller poding av lupin ga utslag på avlingen.",
+      "hvorfor": "Fra åpent nettsøk (gruppe C). Innovationscenter for Økologisk Landbrug (icoel.dk) er et dansk senter som arbeider med utvikling av økologisk landbruk. Kilden står ikke på kildelisten. Hele teksten lot seg lese, og saken er datert 21.12.2026. At forsøkene er økologiske, står i sidens beskrivelse; selve teksten sier bare «3 års forsøg».",
+      "raad": "Publiser hvis fagartikler med forsøksresultater fra dette senteret skal med; saken handler bare om økologisk planteproduksjon. Forkast hvis nyhetsfanen ikke skal ha fagartikler fra kilder utenfor listen."
+    }
+  ],
   "forkastet": [
     {
       "forkastet": "2026-12-21", "kilde": "Pro Luomu",
